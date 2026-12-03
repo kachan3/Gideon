@@ -8,7 +8,7 @@
 
 Los arquetipos de **mago, guerrero y pícaro** surgen de las elecciones del personaje. La Senda aporta una identidad y una fuente de poder desde las cuales se construyen distintos estilos de juego. Un Berserker puede desarrollarse como mago, guerrero, ladrón o una combinación de ellos, según las capacidades en las que invierta.
 
-Las elecciones de capacidades permiten desarrollar esas competencias desde distintas Sendas. [Conocimiento Técnico](Dotes/Conocimiento_Tecnico.md) es un dote con la etiqueta Origen: se obtiene mediante una fuente que lo conceda expresamente y no tiene coste propio en XP.
+Las elecciones de capacidades permiten desarrollar esas competencias desde distintas Sendas. [Conocimiento Técnico](Rasgos/Conocimiento_Tecnico.md) es un rasgo de Origen: se obtiene mediante una fuente que lo conceda expresamente y no tiene coste propio en XP.
 
 > Principio de diseño ratificado por Hassan el 2026-11-30.
 

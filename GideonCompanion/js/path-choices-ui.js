@@ -62,7 +62,7 @@ export function devotionSheet(character) {
       <div class="player-description">${markup({id:'accion-'+a.id,texto:a.descripcion})}</div><small>${esc(a.fuentes.join(', '))}</small>
     </details>`;
   }).join('');
-  return `<section class="panel"><h2>${(character.sendas??[]).some(s=>s.nombre==='Senda del Hierofante')?'Devoción':'Elección de Poder Tétrico'}</h2>${choices}
+  return `<section class="panel"><h2>${(character.sendas??[]).some(s=>s.nombre==='Senda del Hierofante')?'Devoción':'Artes Sombrías'}</h2>${choices}
     ${prayers.length || actions.length ? '<p class="hint">Resuelve estas capacidades y sus costes en la mesa.</p>' : ''}
     ${prayerList ? `<h3>Plegarias</h3>${prayerList}` : ''}
     ${actions.some(a => a.tipo === 'Intervención') ? `<h3>Intervenciones</h3>${actionList('Intervención')}` : ''}

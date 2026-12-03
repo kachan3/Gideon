@@ -1,12 +1,12 @@
-import {selectedPathFeats} from './path-grants.js';
-// Core: Dotes/Conocimiento_Tecnico.md — concesión de Origen.
+import {selectedPathTraits} from './path-grants.js';
+// Core: Rasgos/Conocimiento_Tecnico.md — concesión de Origen.
 export const TECHNICAL_SKILLS=[
  ['Cerrajería','cerrajeria','Abrir cerraduras, desarmar trampas mecánicas y manipular mecanismos de seguridad.'],
  ['Alquimia','alquimia','Preparar sustancias, venenos, antídotos y compuestos químicos.'],
  ['Disfraz','disfraz','Alterar la apariencia física y suplantar una identidad visual.'],
  ['Falsificación','falsificacion','Crear documentos falsos, réplicas de sellos e imitaciones de escritura y firmas.']
 ];
-export const hasTechnicalKnowledge=(c,d)=>[...selectedPathFeats(c,d)].some(id=>c.dotes?.find(f=>f.id===id)?.nombre==='Conocimiento Técnico');
+export const hasTechnicalKnowledge=(c,d)=>[...selectedPathTraits(c,d)].some(id=>c.rasgos?.find(f=>f.id===id)?.nombre==='Conocimiento Técnico');
 export function technicalAllocations(c,d,{strict=false}={}){
  const values=d.conocimiento_tecnico??{};
  if(!values||typeof values!=='object'||Array.isArray(values))throw Error('Reparto de Conocimiento Técnico inválido.');

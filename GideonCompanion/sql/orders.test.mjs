@@ -64,7 +64,7 @@ test('Legacy migration preserves stored sheets and does not assign an order or r
   ensureOrders(db);ensureOrders(db);
   assert.equal(JSON.stringify(db.prepare('SELECT * FROM personajes').all()),before);
   assert.equal(db.prepare('SELECT count(*) n FROM personajes_ordenes').get().n,0);
-  assert.equal(db.prepare('SELECT MAX(version) n FROM schema_migrations').get().n,41);
+  assert(db.prepare('SELECT 1 FROM schema_migrations WHERE version=41').get());
   assert.deepEqual(db.prepare('PRAGMA foreign_key_check').all(),[]);
  }finally{db.close();}
 });

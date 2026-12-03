@@ -64,6 +64,8 @@ function documents(db) {
     const draft=file.startsWith('_esqueleto_');
     if (!draft || existing.has(key(file.replace(/^_esqueleto_/,'').slice(0,-3)))) add(content+'Dotes/'+file,'Dotes',!draft);
   }
+  for(const file of readdirSync(new URL(content+'Rasgos/',root)).filter(n=>n.endsWith('.md')))add(content+'Rasgos/'+file,'Rasgos de Origen');
+  docs.delete(content+'Dotes/Conocimiento_Tecnico.md');
   return [...docs.values()].map(parse);
 }
 
@@ -78,6 +80,7 @@ export function coreTexts(db) {
     if (!atoms.has(id)||replace) atoms.set(id,{id,kind,nombre:name,texto:text,source:doc.id,aliases:new Set([name,...aliases].filter(Boolean))});
     return atoms.get(id);
   }
+  for(const trait of shadowContent.catalogo_rasgos??[])add('rasgo',trait.nombre,trait.descripcion,{id:trait.fuente},[],true);
   for(const feat of shadowContent.catalogo_dotes)add('dote',feat.nombre,feat.descripcion,{id:feat.fuente},[],true);
   const find = filename => docs.find(d=>d.id.endsWith('/'+filename+'.md'));
   const section = (doc,pattern) => doc.sections.find(s=>pattern.test(s.name));
@@ -285,6 +288,7 @@ export function coreTexts(db) {
     }
   }
   for(const combo of orderContent.combos)add('dote',combo.nombre,'Cada ejecución cuesta 1 Stamina. '+combo.descripcion,{id:combo.fuente},[],true);
+  atoms.delete('dote-conocimiento-tecnico');
   for(const a of atoms.values())a.texto=playerText(a.texto);
   for(const [id,a] of atoms)if(!a.texto)atoms.delete(id);
   const allowedPathFiles=/_(?:01_Habilidades_Insignia|01_Ira_y_Trance|01_Atributo_Honor|02_Juramento_Declarado|03_Compromiso_Solemne|01bis_Mecanica_de_Olvido|02_Artes_Tetricas|02_Dogmas_del_Bien_Mayor)\.md$/;

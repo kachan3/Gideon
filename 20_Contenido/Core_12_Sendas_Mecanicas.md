@@ -164,7 +164,7 @@ Los dotes pueden formar cadenas con requisitos de clase o de dotes previos. Para
 > **Rasgos iniciales** *(Hassan, 2026-11-11)*:
 > - **Acciones de Presteza** — Gasta una Reacción disponible, hasta una vez por turno enemigo. Requiere que el Silente esté libre de Sorpresa. Ver `Senda_Sombra/Sombra_01_Habilidades_Insignia.md`.
 >
-> **Rasgos de progresión.** Al acumular **5 XP dedicados a Sombra**, el Silente obtiene **Artes Sombrías**, que le permite elegir una rama para empezar a aprenderla, y **Sentidos Tétricos**, un Sentido Preciso a través de sombras conectadas en un radio de **2 × Bono de Instinto**. Ver `Senda_Sombra/Sombra_01_Habilidades_Insignia.md` y `Senda_Sombra/Sombra_02_Artes_Tetricas.md`.
+> **Artes Sombrías:** Rasgo de Origen inicial que permite elegir entre Hechicería, Arma imbuida y Acupuntura. Conocimiento Técnico es otro Rasgo de Origen, concedido por las dos últimas combinaciones; no es nato de Sombra. Consultá la consolidación vigente para sus concesiones.
 >
 > - **Olvido:** su progresión vigente está en la consolidación enlazada. [Disolución](Dotes/_esqueleto_Disolucion.md) es un dote opcional que requiere 100 de Olvido.
 >

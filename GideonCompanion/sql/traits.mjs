@@ -1,3 +1,4 @@
+import {optionTraits} from './shadow.mjs';
 import {readFileSync} from 'node:fs';
 import {TRAIT_TYPES,TRAIT_CONDITIONS} from '../js/trait-rules.js';
 const rows=(db,q,...a)=>db.prepare(q).all(...a),one=(db,q,...a)=>db.prepare(q).get(...a),run=(db,q,...a)=>db.prepare(q).run(...a);
@@ -55,8 +56,8 @@ export function activeTraits(db,p){
  for(const r of pathTraits)grant(r.rasgo_id,r.senda);
  for(const question of p.elecciones_senda??[]){
   const option=question.opciones.find(o=>o.id===question.opcion_id);
-  if(option)grant(option.rasgo_id,question.texto);
+  if(option){grant(option.rasgo_id,question.texto);for(const r of optionTraits(db,option.id))grant(r.id,option.nombre,'Origen');}
  }
  for(const r of rows(db,'SELECT * FROM personajes_rasgos WHERE personaje_id=?',p.id))grant(r.rasgo_id,r.fuente);
- return [...ids].map(([id,sources])=>{const r=one(db,"SELECT * FROM rasgos WHERE id=? AND tipo='Capacidad'",id);return r?{...r,fuentes:[...sources],origenes:[...(origins.get(id)??[])],sendas:pathTraits.filter(t=>t.rasgo_id===id).map(t=>({clase_id:t.clase_id,nombre:t.senda,xp_requerida:t.xp_requerida??t.xp_clase_requerida,xp_dedicada:t.xp_dedicada??0,inicial:Boolean(t.es_insignia)})),modificadores:rows(db,'SELECT * FROM rasgos_modificadores WHERE rasgo_id=?',id),acciones:rows(db,'SELECT a.* FROM acciones a JOIN rasgos_acciones ra ON ra.accion_id=a.id WHERE ra.rasgo_id=?',id)}:null;}).filter(Boolean);
+ return [...ids].map(([id,sources])=>{const r=one(db,"SELECT * FROM rasgos WHERE id=? AND tipo='Capacidad'",id);return r?{...r,fuentes:[...sources],origenes:[...(origins.get(id)??[])],sendas:pathTraits.filter(t=>t.rasgo_id===id).map(t=>({clase_id:t.clase_id,nombre:t.senda,xp_requerida:t.xp_requerida??t.xp_clase_requerida,xp_dedicada:t.xp_dedicada??0,inicial:Boolean(t.es_insignia)})),etiquetas:one(db,"SELECT 1 FROM sqlite_schema WHERE name='rasgos_tags'")?rows(db,'SELECT r.nombre FROM rasgos_tags t JOIN rasgos r ON r.id=t.etiqueta_id WHERE t.rasgo_id=?',id).map(r=>r.nombre):[],modificadores:rows(db,'SELECT * FROM rasgos_modificadores WHERE rasgo_id=?',id),acciones:rows(db,'SELECT a.* FROM acciones a JOIN rasgos_acciones ra ON ra.accion_id=a.id WHERE ra.rasgo_id=?',id)}:null;}).filter(Boolean);
 }

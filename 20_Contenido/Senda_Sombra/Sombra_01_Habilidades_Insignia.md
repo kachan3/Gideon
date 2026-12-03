@@ -50,18 +50,7 @@ La percepción atraviesa muros, puertas y otras barreras físicas cuando una som
 
 ### Artes Sombrías
 
-**Umbral de desbloqueo: 5 XP dedicados a Sombra.** Al obtener este Rasgo, el Silente elige una de las tres Grandes Artes Sombrías para empezar a aprenderla.
-
-#### 1. Acupuntura Sombría
-- Empleo de estuches con hasta 20 elementos de punción (agujas, clavos, barbs; Calidad LV 1–10). Se ejecuta como una actividad de **2 Acciones**:
-  - **Marcar Puntos:** Arroja o clava agujas (alcance 5 unidades). La penetración ($\text{NE} + \text{LV} + \text{Nivel de Instinto} + \text{Nivel de Agilidad}$) debe igualar o superar la defensa enemiga para anclarse. La primera aguja clavada fija el **Núcleo de la Telaraña** (localización de *body parts*).
-  - **Dequi:** Activa hasta 3 agujas clavadas a coste de **1 Maná por aguja**, causando en la zona marcada un daño por aguja igual a $\max(\text{Nivel de Voluntad}, \text{Nivel de Olvido})$, capaz de producir Heridas Graves o Mortales. *(Ver `Sombra_02_Artes_Tetricas.md`)*.
-
-#### 2. Venomancia
-- Maestría absoluta en la concepción, síntesis e inoculación de toxinas con target específico (*mamíferos, daemonis, ángeles, espíritus, etc.*), conforme a las [*Reglas de Venenos y Antídotos*](../../10_Reglas/Reglas_de_Venenos_y_Antidotos.md). Permite envenenar armas, proyectiles y aplicar venenos de contacto o inhalación mediante sombras. *(Ver `Sombra_02_Artes_Tetricas.md`)*.
-
-#### 3. Murder (Asesinato)
-- Especialización en la letalidad quirúrgica inmediata: técnicas de ejecución silenciosa, anulación de centros de mando y multiplicación del daño letal al impactar objetivos vulnerables o desprevenidos. *(Ver `Sombra_02_Artes_Tetricas.md`)*.
+**Rasgo de Origen, disponible desde el inicio.** Permite elegir una de tres combinaciones: Hechicería (Lanzador de Conjuros, una Epifanía y Shadow Fueled Spells), Arma imbuida (Conocimiento Técnico y Blade in the Dark) o Acupuntura (Conocimiento Técnico y Acupuntura Sombría). Conocimiento Técnico es un Rasgo de Origen concedido por las dos últimas combinaciones; no es un rasgo nato de Sombra. Las otras capacidades indicadas son Dotes. Las concesiones iniciales no gastan XP. Ver la [consolidación vigente](Sombra_04_Consolidacion_Oscuridad.md).
 
 ---
 

@@ -41,7 +41,7 @@ try{
   ['Senda del Berserker',['Pool de Ira','Furia Desatada','Desquite','Trance','Fuerza Aliota','Enemigo Declarado']],
   ['Senda del Hierofante',['Manifestación Celestial','Elegir un Dogma','Regalo de Demesteria','¡Fe, Protégeme!']],
   ['Senda del Honor',['Atributo Honor','Juramento Declarado','Compromiso Solemne']],
-  ['Senda de la Oscuridad',['Acciones de Presteza','Feed by Darkness','Elección de Poder Tétrico']],
+  ['Senda de la Oscuridad',['Acciones de Presteza','Feed by Darkness','Artes Sombrías']],
   ['Senda del Valor',['Danza de Golpes','Nervios de Acero','Entrenamiento Superior','As Marcial']]
  ];
  for(const [name,features] of reviewedPaths){

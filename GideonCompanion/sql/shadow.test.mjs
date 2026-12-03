@@ -22,14 +22,17 @@ function draft(c,kind){
 test('tres Rasgos; cada opción concede Dotes sin XP y sin conceder las otras opciones',()=>{
  const db=openDatabase(':memory:');try{
   const c=catalogue(db),cls=c.clases.find(s=>s.nombre==='Senda de la Oscuridad');
-  assert.deepEqual(c.clases_rasgos.filter(r=>r.clase_id===cls.id).map(r=>r.nombre).sort(),['Acciones de Presteza','Elección de Poder Tétrico','Feed by Darkness']);
+  assert.deepEqual(c.clases_rasgos.filter(r=>r.clase_id===cls.id).map(r=>r.nombre).sort(),['Acciones de Presteza','Artes Sombrías','Feed by Darkness']);
+  assert(!c.dotes.some(d=>d.nombre==='Conocimiento Técnico'));
+  assert(!c.clases_rasgos.some(r=>r.clase_id===cls.id&&r.nombre==='Conocimiento Técnico'));
+  const art=c.rasgos.find(r=>r.nombre==='Artes Sombrías');assert(c.rasgos_tags.some(t=>t.rasgo_id===art.id&&c.rasgos.find(r=>r.id===t.etiqueta_id)?.nombre==='Origen'));
   for(const kind of ['Hechicería de las sombras','Arma imbuida','Acupuntura']){
    const b=draft(c,kind),p=transaction(db,()=>createCharacter(db,b));
    const names=p.adquisiciones.map(a=>a.elemento?.nombre);
    assert.equal(p.xp_gastada,0);assert.equal(p.oscuridad.xp_dotes,0);assert.equal(p.oscuridad.poder_tetrico,null);
    assert(p.oscuridad.olvido>=22&&p.oscuridad.olvido<=40);
-   if(kind.startsWith('Hechicería')){assert(names.includes('Lanzador de Conjuros'));assert(names.includes('Shadow Fueled Spells'));assert(!names.includes('Conocimiento Técnico'));assert(p.adquisiciones.some(a=>a.epifania_id));assert(p.acciones.some(a=>/spellweave/i.test(a.nombre)));}
-   else{assert(names.includes('Conocimiento Técnico'));assert(names.includes(kind==='Acupuntura'?'Acupuntura Sombría':'Blade in the Dark'));assert(!names.includes('Shadow Fueled Spells'));}
+   if(kind.startsWith('Hechicería')){assert(names.includes('Lanzador de Conjuros'));assert(names.includes('Shadow Fueled Spells'));assert(!names.includes('Conocimiento Técnico'));assert(!p.rasgos.some(r=>r.nombre==='Conocimiento Técnico'));assert(p.adquisiciones.some(a=>a.epifania_id));assert(p.acciones.some(a=>/spellweave/i.test(a.nombre)));}
+   else{assert(!names.includes('Conocimiento Técnico'));assert(p.rasgos.some(r=>r.nombre==='Conocimiento Técnico'&&r.etiquetas.includes('Origen')));assert(names.includes(kind==='Acupuntura'?'Acupuntura Sombría':'Blade in the Dark'));assert(!names.includes('Shadow Fueled Spells'));}
    assert(!p.rasgos_senda.some(r=>['Blade in the Dark','Acupuntura Sombría','Lanzador de Conjuros'].includes(r.nombre)));
   }
   assert.equal(db.prepare('PRAGMA foreign_key_check').all().length,0);
@@ -76,5 +79,22 @@ test('Spellweave aplica asistencia y cobra la sustitución de Maná sólo al com
   for(let i=0;i<4&&character(db,p.id).magia.activa;i++)result=transaction(db,()=>spellOperation(db,character(db,p.id),{accion:'Tejer',canalizacion_id:id,componentes_disponibles:true,cubierto_sombras:true},()=>0));
   after=character(db,p.id);assert.equal(result.completado,true);assert.equal(after.oscuridad.poder_tetrico,1);assert.equal(after.mana_consumido,plan.coste_mana);
   assert.equal(result.poder_tetrico_pagado,1);assert.equal(result.ne,10);
+ }finally{db.close();}
+});
+
+test('la corrección de Origen conserva respuestas, habilidades y reserva de fichas anteriores',()=>{
+ const db=openDatabase(':memory:');try{
+  let p=transaction(db,()=>createCharacter(db,draft(catalogue(db),'Arma imbuida')));
+  changeShadow(db,p,{accion:'Registrar',cantidad:2});p=character(db,p.id);
+  const before={answers:JSON.stringify(p.elecciones_senda.map(q=>[q.id,q.opcion_id])),skills:JSON.stringify(p.skills),state:JSON.stringify(p.oscuridad)};
+  db.prepare("UPDATE clases_rasgos SET nombre='Elección de Poder Tétrico' WHERE nombre='Artes Sombrías'").run();
+  db.prepare("UPDATE rasgos SET nombre='Elección de Poder Tétrico' WHERE nombre='Artes Sombrías'").run();
+  db.prepare("INSERT INTO rasgos(nombre,tipo,descripcion) VALUES('Artes Sombrías','Capacidad','Definición heredada')").run();
+  const id=Number(db.prepare("INSERT INTO dotes(nombre,tipo,costo_xp,descripcion,solo_concesion_senda) VALUES('Conocimiento Técnico','Origen',0,'Anterior',1)").run().lastInsertRowid);
+  db.prepare("INSERT INTO progresion(personaje_id,change,tipo,dote_id,valor,xp_gastada,origen) VALUES(?,'Add','Adquisicion',?,1,0,'Elección de Poder Tétrico')").run(p.id,id);
+  ensureShadow(db);const count=db.prepare('SELECT COUNT(*) n FROM progresion').get().n;ensureShadow(db);
+  p=character(db,p.id);assert.equal(JSON.stringify(p.elecciones_senda.map(q=>[q.id,q.opcion_id])),before.answers);assert.equal(JSON.stringify(p.skills),before.skills);assert.equal(JSON.stringify(p.oscuridad),before.state);
+  assert(p.rasgos.some(r=>r.nombre==='Conocimiento Técnico'&&r.etiquetas.includes('Origen')));assert(!p.adquisiciones.some(a=>a.dote_id===id));assert.equal(db.prepare('SELECT COUNT(*) n FROM progresion').get().n,count);
+  assert.equal(p.xp_gastada,0);assert.equal(db.prepare('PRAGMA foreign_key_check').all().length,0);
  }finally{db.close();}
 });

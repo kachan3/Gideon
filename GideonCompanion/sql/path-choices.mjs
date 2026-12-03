@@ -1,4 +1,4 @@
-import {optionFeats,initializeShadow} from './shadow.mjs';
+import {optionFeats,optionTraits,initializeShadow} from './shadow.mjs';
 import {readFileSync} from 'node:fs';
 import {createTrait} from './traits.mjs';
 import {linkPathTrait} from './path-traits.mjs';
@@ -64,7 +64,7 @@ export function pathQuestions(db, characterId) {
     ...question,
     opciones: rows(db, `SELECT o.id, r.id AS rasgo_id, r.nombre, r.descripcion
       FROM opciones_rasgos_senda o JOIN rasgos r ON r.id=o.rasgo_id
-      WHERE o.pregunta_id=? ORDER BY o.id`, question.id).map(o=>({...o,dote_ids:optionFeats(db,o.id).map(d=>d.id)}))
+      WHERE o.pregunta_id=? ORDER BY o.id`, question.id).map(o=>({...o,dote_ids:optionFeats(db,o.id).map(d=>d.id),rasgo_ids:optionTraits(db,o.id).map(r=>r.id)}))
   }));
 }
 
@@ -88,7 +88,7 @@ export function recordPathChoice(db, characterId, {pregunta_id, opcion_id}) {
   run(db, 'INSERT INTO personajes_elecciones_senda VALUES(?,?,?)', characterId, pregunta_id, opcion_id);
   for(const feat of optionFeats(db,opcion_id)){
     if(!one(db,'SELECT 1 FROM v_adquisiciones_activas WHERE personaje_id=? AND dote_id=?',characterId,feat.id))
-      run(db,"INSERT INTO progresion(personaje_id,change,tipo,dote_id,valor,xp_gastada,clase_id,origen) VALUES(?,'Add','Adquisicion',?,1,0,?,'Elección de Poder Tétrico')",characterId,feat.id,question.clase_id);
+      run(db,"INSERT INTO progresion(personaje_id,change,tipo,dote_id,valor,xp_gastada,clase_id,origen) VALUES(?,'Add','Adquisicion',?,1,0,?,'Artes Sombrías')",characterId,feat.id,question.clase_id);
   }
   initializeShadow(db,characterId);
 }

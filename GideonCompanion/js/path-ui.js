@@ -1,9 +1,9 @@
-import {selectedPathFeats} from './path-grants.js';
+import {selectedPathFeats,selectedPathTraits} from './path-grants.js';
 import {playerDescription} from './player-text.js';
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const xpLabel=i=>i.nombre==='As Marcial'?' XP en dotes de Valor':' XP dedicadas';
 function traitList(items){
- return items.map(i=>'<details class="list-item"><summary>'+esc(i.nombre)+(i.xp_requerida>0?' · '+i.xp_requerida+xpLabel(i):'')+'</summary>'+playerDescription(i.descripcion)+'</details>').join('');
+ return items.map(i=>'<details class="list-item"><summary>'+esc(i.nombre)+(i.etiquetas?.includes('Origen')?' · Rasgo de Origen':'')+(i.xp_requerida>0?' · '+i.xp_requerida+xpLabel(i):'')+'</summary>'+playerDescription(i.descripcion)+'</details>').join('');
 }
 export function pathSummary(c,d){
  const path=c.clases.find(p=>p.id===d.clase_id);
@@ -11,10 +11,12 @@ export function pathSummary(c,d){
  const traits=(c.clases_rasgos??[]).filter(r=>r.clase_id===path.id&&r.es_insignia);
  const progression=(c.clases_rasgos??[]).filter(r=>r.clase_id===path.id&&!r.es_insignia);
  const grants=[...selectedPathFeats(c,d)].map(id=>c.dotes.find(d=>d.id===id)).filter(Boolean);
+ const grantedTraits=[...selectedPathTraits(c,d)].map(id=>c.rasgos.find(r=>r.id===id)).filter(Boolean);
  const origin=(c.clases_origen??[]).find(o=>o.clase_id===path.id);
  const choices=origin?JSON.parse(origin.elecciones):[],notes=origin?JSON.parse(origin.notas):[];
  return '<section class="path-summary"><h3>'+esc(path.nombre)+'</h3><p>'+esc(path.descripcion)+'</p>'+
-  '<h4>Rasgos iniciales</h4>'+traitList(traits)+
+  '<h4>Rasgos iniciales</h4>'+traitList(traits.map(r=>({...r,etiquetas:(c.rasgos_tags??[]).filter(t=>t.rasgo_id===r.rasgo_id).map(t=>c.rasgos.find(r=>r.id===t.etiqueta_id)?.nombre)})))+
+  (grantedTraits.length?'<h4>Rasgos de Origen de la combinación</h4>'+traitList(grantedTraits):'')+
   (grants.length?'<h4>Dotes iniciales</h4>'+traitList(grants):'')+
   (progression.length?'<h4>Progresión de Senda</h4>'+traitList(progression)+'<p class="hint">Estos rasgos se reciben al alcanzar la XP dedicada requerida, sin coste adicional.</p>':'')+
   (choices.length?'<h4>Elecciones iniciales</h4><ul>'+choices.map(v=>'<li>'+esc(v)+'</li>').join('')+'</ul>':'')+

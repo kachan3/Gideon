@@ -41,8 +41,8 @@ test('Oscuridad separa sus tres Rasgos iniciales de los Dotes de la opción',()=
  const c=catalogue(db),path=c.clases.find(s=>s.nombre==='Senda de la Oscuridad'),b=body(c,path);
  const q=c.preguntas_senda.find(q=>q.clase_id===path.id);b.elecciones_senda={[q.id]:q.opciones.find(o=>o.nombre.endsWith('Arma imbuida')).id};
  const p=transaction(db,()=>createCharacter(db,b));
- assert.deepEqual(p.rasgos_clase.map(r=>r.nombre).sort(),['Acciones de Presteza','Elección de Poder Tétrico','Feed by Darkness']);
- assert(p.adquisiciones.some(a=>a.elemento?.nombre==='Blade in the Dark'));assert(p.adquisiciones.some(a=>a.elemento?.nombre==='Conocimiento Técnico'));assert.equal(p.xp_gastada,0);
+ assert.deepEqual(p.rasgos_clase.map(r=>r.nombre).sort(),['Acciones de Presteza','Artes Sombrías','Feed by Darkness']);
+ assert(p.adquisiciones.some(a=>a.elemento?.nombre==='Blade in the Dark'));assert(p.rasgos.some(r=>r.nombre==='Conocimiento Técnico'));assert.equal(p.xp_gastada,0);
  }finally{db.close();}
 });
 

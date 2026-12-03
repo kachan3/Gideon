@@ -25,9 +25,12 @@ Las fichas con prefijo _esqueleto contienen elementos pendientes. Cada propuesta
 - [Danza Dragón](Danza_Dragon.md)
 - [Golpe Dual](Golpe_Dual.md)
 
-## Origen
+## Rasgos de Origen relacionados
 
-- [Conocimiento Técnico](Conocimiento_Tecnico.md)
+- [Artes Sombrías](../Rasgos/Artes_Sombrias.md)
+- [Conocimiento Técnico](../Rasgos/Conocimiento_Tecnico.md)
+
+Estas capacidades son Rasgos, no Dotes.
 
 ## Generales y otros
 

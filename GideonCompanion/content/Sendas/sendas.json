@@ -170,10 +170,11 @@
           "fuente": "20_Contenido/Senda_Sombra/Sombra_04_Consolidacion_Oscuridad.md"
         },
         {
-          "nombre": "Elección de Poder Tétrico",
-          "descripcion": "Elegí una opción inicial. Este Rasgo concede los Dotes de la opción elegida sin gastar XP: Hechicería, Arma imbuida o Acupuntura.",
+          "nombre": "Artes Sombrías",
+          "descripcion": "Rasgo de Origen. Elegí una de tres combinaciones iniciales: Hechicería, Arma imbuida o Acupuntura. Recibís los Dotes y, cuando corresponda, el rasgo de Origen Conocimiento Técnico de esa combinación sin gastar XP.",
           "xp_requerida": 0,
-          "fuente": "20_Contenido/Senda_Sombra/Sombra_04_Consolidacion_Oscuridad.md"
+          "fuente": "20_Contenido/Rasgos/Artes_Sombrias.md",
+          "origen": true
         }
       ],
       "dotes": [],

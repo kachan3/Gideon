@@ -243,8 +243,8 @@ export function openDatabase(path=resolve(SQL,'gideon_companion.db')) {
     const backup=path+'.before-core-references.bak';
     if(!existsSync(backup)) db.prepare('VACUUM INTO ?').run(backup);
   }
-  if(path!==':memory:'&&!one(db,'SELECT 1 FROM schema_migrations WHERE version=41')){
-    const backup=path+'.before-shadow-2026-12-03.bak';if(!existsSync(backup))db.prepare('VACUUM INTO ?').run(backup);
+  if(path!==':memory:'&&!one(db,'SELECT 1 FROM schema_migrations WHERE version=42')){
+    const backup=path+'.before-shadow-origin-2026-12-03.bak';if(!existsSync(backup))db.prepare('VACUUM INTO ?').run(backup);
   }
   transaction(db,()=>{
     if(!one(db,'SELECT 1 FROM schema_migrations WHERE version=40'))migrateBerserker(db);
@@ -391,6 +391,8 @@ export function catalogue(db) {
     result.elecciones_rasgos=traitChoiceCatalogue(db);
     result.dotes_tags=rows(db,'SELECT * FROM dotes_tags');
   }
+  if(one(db,"SELECT 1 FROM sqlite_schema WHERE name='rasgos_tags'"))result.rasgos_tags=rows(db,'SELECT * FROM rasgos_tags');
+  result.dotes=result.dotes.filter(d=>d.nombre!=='Conocimiento Técnico');
   result.ordenes_y_juramento=orderCatalogue(db);
   result.regalos_perjuicios=[];
   return result;

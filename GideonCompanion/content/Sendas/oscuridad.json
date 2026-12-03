@@ -17,10 +17,11 @@
       "fuente": "20_Contenido/Senda_Sombra/Sombra_04_Consolidacion_Oscuridad.md"
     },
     {
-      "nombre": "Elección de Poder Tétrico",
-      "descripcion": "Elegí una opción inicial. Este Rasgo concede los Dotes de la opción elegida sin gastar XP: Hechicería, Arma imbuida o Acupuntura.",
+      "nombre": "Artes Sombrías",
+      "descripcion": "Rasgo de Origen. Elegí una de tres combinaciones iniciales: Hechicería, Arma imbuida o Acupuntura. Recibís los Dotes y, cuando corresponda, el rasgo de Origen Conocimiento Técnico de esa combinación sin gastar XP.",
       "xp_requerida": 0,
-      "fuente": "20_Contenido/Senda_Sombra/Sombra_04_Consolidacion_Oscuridad.md"
+      "fuente": "20_Contenido/Rasgos/Artes_Sombrias.md",
+      "origen": true
     }
   ],
   "dotes": [],
@@ -55,13 +56,6 @@
       "xp": 2,
       "descripcion": "# Susurro Tétrico\n\n**Etiqueta:** Sombra. **Tipo:** Técnica Negra.\n\n**Coste de adquisición:** 2 XP.\n\nDurante un **Spellweave**, podés gastar **1 Poder Tétrico** para reducir sus **componentes verbales a susurros**.",
       "fuente": "20_Contenido/Dotes/Susurro_Tetrico.md"
-    },
-    {
-      "nombre": "Conocimiento Técnico",
-      "origen": true,
-      "concesion": true,
-      "descripcion": "# Conocimiento Técnico\n\n**Etiqueta:** Origen.\n\n**Obtención:** Se recibe mediante una fuente que lo conceda expresamente, conforme a la etiqueta Origen. **No tiene coste propio en XP.** Las opciones iniciales de arma imbuida y Acupuntura de la Senda de la Oscuridad lo conceden.\n\nDistribuí **100 puntos** entre **Cerrajería, Alquimia, Disfraz y Falsificación**, en cualquier combinación. Estos puntos se suman al valor existente de cada habilidad y quedan sujetos a los límites aplicables al personaje.\n\n| Habilidad | Aplicación |\n|---|---|\n| Cerrajería | Abrir cerraduras, desarmar trampas mecánicas y manipular mecanismos de seguridad. |\n| Alquimia | Preparar sustancias, venenos, antídotos y compuestos químicos. |\n| Disfraz | Alterar la apariencia física y suplantar una identidad visual. |\n| Falsificación | Crear documentos falsos, réplicas de sellos e imitaciones de escritura y firmas. |",
-      "fuente": "20_Contenido/Dotes/Conocimiento_Tecnico.md"
     }
   ],
   "opciones": [
@@ -72,15 +66,18 @@
       "dotes": [
         "Lanzador de Conjuros",
         "Shadow Fueled Spells"
-      ]
+      ],
+      "rasgos": []
     },
     {
       "codigo": "arma",
       "nombre": "Arma imbuida",
       "descripcion": "Recibís Conocimiento Técnico y Blade in the Dark. Distribuí 100 puntos entre Cerrajería, Alquimia, Disfraz y Falsificación. Imbuí un arma melee Cortante o Punzante con 1 de Oscuridad por cada Poder Tétrico consumido.",
       "dotes": [
-        "Conocimiento Técnico",
         "Blade in the Dark"
+      ],
+      "rasgos": [
+        "Conocimiento Técnico"
       ]
     },
     {
@@ -88,9 +85,20 @@
       "nombre": "Acupuntura",
       "descripcion": "Recibís Conocimiento Técnico y Acupuntura Sombría. Las agujas se clavan consumiendo Poder Tétrico. Deki activa una técnica por una acción y un Maná por aguja activada.",
       "dotes": [
-        "Conocimiento Técnico",
         "Acupuntura Sombría"
+      ],
+      "rasgos": [
+        "Conocimiento Técnico"
       ]
+    }
+  ],
+  "catalogo_rasgos": [
+    {
+      "nombre": "Conocimiento Técnico",
+      "origen": true,
+      "concesion": true,
+      "descripcion": "# Conocimiento Técnico\n\n**Tipo:** Rasgo de Origen. **Etiqueta:** Origen.\n\n**Obtención:** Se recibe mediante una fuente que lo conceda expresamente, conforme a la etiqueta Origen. **No tiene coste propio en XP.** Las opciones iniciales de arma imbuida y Acupuntura de la Senda de la Oscuridad lo conceden.\n\nDistribuí **100 puntos** entre **Cerrajería, Alquimia, Disfraz y Falsificación**, en cualquier combinación. Estos puntos se suman al valor existente de cada habilidad y quedan sujetos a los límites aplicables al personaje.\n\n| Habilidad | Aplicación |\n|---|---|\n| Cerrajería | Abrir cerraduras, desarmar trampas mecánicas y manipular mecanismos de seguridad. |\n| Alquimia | Preparar sustancias, venenos, antídotos y compuestos químicos. |\n| Disfraz | Alterar la apariencia física y suplantar una identidad visual. |\n| Falsificación | Crear documentos falsos, réplicas de sellos e imitaciones de escritura y firmas. |",
+      "fuente": "20_Contenido/Rasgos/Conocimiento_Tecnico.md"
     }
   ]
 }

@@ -45,9 +45,9 @@ Estar **fuera de la vista** también permite recuperar Poder Tétrico. Al comien
 
 ## Técnicas Negras y elecciones iniciales
 
-**Clasificación para el Companion — Hassan, 2026-12-03.** Presteza, Feed by Darkness y la elección de Poder Tétrico son **Rasgos**. Las capacidades que concede la opción elegida —Lanzador de Conjuros, Shadow Fueled Spells, Blade in the Dark, Acupuntura Sombría y Conocimiento Técnico, según corresponda— se registran como **Dotes**. Las concesiones iniciales no gastan XP.
+**Clasificación para el Companion — corrección de Hassan, 2026-12-03.** Presteza y Feed by Darkness son Rasgos iniciales. **Artes Sombrías es un Rasgo de Origen** que permite elegir una de las tres combinaciones siguientes. Lanzador de Conjuros, Shadow Fueled Spells, Blade in the Dark y Acupuntura Sombría son **Dotes**. **Conocimiento Técnico es un Rasgo de Origen**, concedido únicamente por las combinaciones de Arma imbuida y Acupuntura; no es un rasgo nato de la Senda. Las concesiones iniciales no gastan XP.
 
-Las **Técnicas Negras son dotes de clase**. Al comenzar, el Silente elige una de estas tres opciones:
+Las **Técnicas Negras son dotes de clase**. Al comenzar, el Rasgo de Origen **Artes Sombrías** permite elegir una de estas tres combinaciones:
 
 | Opción | Capacidades concedidas |
 |---|---|
@@ -55,7 +55,7 @@ Las **Técnicas Negras son dotes de clase**. Al comenzar, el Silente elige una d
 | Arma imbuida | Conocimiento Técnico y Blade in the Dark |
 | Acupuntura | Acupuntura y Conocimiento Técnico |
 
-[Conocimiento Técnico](../Dotes/Conocimiento_Tecnico.md) conserva la etiqueta **Origen** y no tiene coste propio de XP. Estas opciones iniciales son fuentes que lo conceden expresamente.
+[Conocimiento Técnico](../Rasgos/Conocimiento_Tecnico.md) conserva la etiqueta **Origen** y no tiene coste propio de XP. Estas opciones iniciales son fuentes que lo conceden expresamente.
 
 [ESQUELETO: Costes de adquisición y requisitos posteriores de las Técnicas Negras aún no definidos en sus fichas. Las opciones iniciales conceden sus capacidades sin gasto de XP.]
 
