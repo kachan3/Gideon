@@ -12,13 +12,14 @@ function choiceField(question, selected) {
   </label><div class="player-description" data-path-choice-description="${question.id}">${descriptionMarkup(question.opciones.find(o=>o.id===selected))}</div>`;
 }
 
-export function bindPathChoices(root,catalog,draft){
+export function bindPathChoices(root,catalog,draft,onChange=()=>{}){
  for(const question of (catalog.preguntas_senda??[]).filter(q=>q.clase_id===draft.clase_id&&q.es_insignia)){
   const select=root.querySelector(`[name="respuesta_senda_${question.id}"]`);if(!select)continue;
   select.onchange=()=>{
    const option=question.opciones.find(o=>String(o.id)===select.value);
    if(option)(draft.elecciones_senda??={})[question.id]=option.id;else if(draft.elecciones_senda)delete draft.elecciones_senda[question.id];
    root.querySelector(`[data-path-choice-description="${question.id}"]`).innerHTML=descriptionMarkup(option);
+   onChange();
   };
  }
 }
@@ -61,7 +62,7 @@ export function devotionSheet(character) {
       <div class="player-description">${markup({id:'accion-'+a.id,texto:a.descripcion})}</div><small>${esc(a.fuentes.join(', '))}</small>
     </details>`;
   }).join('');
-  return `<section class="panel"><h2>Devoción</h2>${choices}
+  return `<section class="panel"><h2>${(character.sendas??[]).some(s=>s.nombre==='Senda del Hierofante')?'Devoción':'Elección de Poder Tétrico'}</h2>${choices}
     ${prayers.length || actions.length ? '<p class="hint">Resuelve estas capacidades y sus costes en la mesa.</p>' : ''}
     ${prayerList ? `<h3>Plegarias</h3>${prayerList}` : ''}
     ${actions.some(a => a.tipo === 'Intervención') ? `<h3>Intervenciones</h3>${actionList('Intervención')}` : ''}

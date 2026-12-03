@@ -1,16 +1,17 @@
-// Core: Sombra_01_Habilidades_Insignia.md, Conocimiento Técnico.
+import {selectedPathFeats} from './path-grants.js';
+// Core: Dotes/Conocimiento_Tecnico.md — concesión de Origen.
 export const TECHNICAL_SKILLS=[
  ['Cerrajería','cerrajeria','Abrir cerraduras, desarmar trampas mecánicas y manipular mecanismos de seguridad.'],
  ['Alquimia','alquimia','Preparar sustancias, venenos, antídotos y compuestos químicos.'],
  ['Disfraz','disfraz','Alterar la apariencia física y suplantar una identidad visual.'],
  ['Falsificación','falsificacion','Crear documentos falsos, réplicas de sellos e imitaciones de escritura y firmas.']
 ];
-export const hasTechnicalKnowledge=(c,d)=>c.clases.find(p=>p.id===d.clase_id)?.nombre==='Senda de la Sombra';
+export const hasTechnicalKnowledge=(c,d)=>[...selectedPathFeats(c,d)].some(id=>c.dotes?.find(f=>f.id===id)?.nombre==='Conocimiento Técnico');
 export function technicalAllocations(c,d,{strict=false}={}){
  const values=d.conocimiento_tecnico??{};
  if(!values||typeof values!=='object'||Array.isArray(values))throw Error('Reparto de Conocimiento Técnico inválido.');
  const skills=TECHNICAL_SKILLS.map(([name])=>c.skills.find(s=>s.nombre===name)).filter(Boolean);
- if(Object.keys(values).length&&!hasTechnicalKnowledge(c,d))throw Error('Conocimiento Técnico requiere Senda de la Sombra.');
+ if(Object.keys(values).length&&!hasTechnicalKnowledge(c,d))throw Error('La opción elegida no concede Conocimiento Técnico.');
  if(Object.keys(values).some(id=>!skills.some(s=>String(s.id)===id)))throw Error('Habilidad de Conocimiento Técnico inválida.');
  for(const value of Object.values(values))if(!Number.isSafeInteger(value)||value<0||value>100)throw Error('Asigná entre 0 y 100 puntos por habilidad técnica.');
  if(strict&&hasTechnicalKnowledge(c,d)&&Object.values(values).reduce((sum,n)=>sum+n,0)!==100)throw Error('Repartí los 100 puntos de Conocimiento Técnico.');

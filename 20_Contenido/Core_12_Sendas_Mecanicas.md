@@ -150,7 +150,9 @@ Los dotes pueden formar cadenas con requisitos de clase o de dotes previos. Para
 > - ~~**Recuperación Superior**~~ — **En cuarentena.**
 > - ~~**Expansión de Entendimiento**~~ — **Descartado.** Referenciaba proficiencia "Novicio", obsoleta en el sistema 00-99.
 
-### 12.7 Sombra (Los Silentes)
+### 12.7 Senda de la Oscuridad (Los Silentes)
+
+> **Definiciones vigentes de la nueva estructura:** [Consolidación de la Senda de la Oscuridad](Senda_Sombra/Sombra_04_Consolidacion_Oscuridad.md). Tiene prioridad para Olvido, Feed by Darkness, Técnicas Negras y opciones iniciales. El resumen previo siguiente queda como antecedente en revisión.
 **Lore.** Senda de agentes encubiertos y especialistas. Seguidos por el legado de su Patriarca **Valin** *(alias póstumo: Theledar)*, se especializan en mantener operaciones en secreto absoluto, contraespionaje y asegurar que los grupos a los que pertenecen lleguen rápidos, seguros y salvos a su destino. Emplean Sigilo, Engaño y trucos para sortear laberintos, desarmar trampas y abrir puertas cerradas. En combate operan como el "veneno invisible": selección rigurosa de objetivos de alto valor estratégico para que cada golpe cuente, sin florituras ni conjuros vistosos.
 
 **Fuente canónica de poder y dicotomía (Hassan 2026-05-28 / 2026-09-02 / 2026-09-10).** Los adeptos de la senda — **los Silentes** — obtienen sus **Artes Tétricas** de **la forma actual del primigenio Valin**: lo que mora en las sombras tras su tránsito al **No Ser** (ver §2.4). La senda carga con la trágica dicotomía de Valin: un ser tímido, amable y deseoso de hermandad, devorado por las sombras al no poder soportar la culpa de guardar el Secreto solo; en el fondo desearía poder contarlo a todos y ser comprendido. Sus artes se transmiten esotéricamente en un proto-lenguaje intraducible que ni novatos ni expertos pueden compartir, disolviéndose con el tiempo la intención de hacerlo. Las **máscaras rituales** (porcelana, madera, hierro, tela) son principio temático central de la Senda.
@@ -160,12 +162,11 @@ Los dotes pueden formar cadenas con requisitos de clase o de dotes previos. Para
 > **Módulo canónico completo en `20_Contenido/Senda_Sombra/`** (desarrollo completo creado el 2026-09-02). Esta sección es un resumen de acceso rápido; ante cualquier discrepancia, la carpeta dedicada tiene autoridad canónica.
 >
 > **Rasgos iniciales** *(Hassan, 2026-11-11)*:
-> - **Conocimiento Técnico** — 100 puntos entre Cerrajería, Alquimia, Disfraz y Falsificación.
 > - **Acciones de Presteza** — Gasta una Reacción disponible, hasta una vez por turno enemigo. Requiere que el Silente esté libre de Sorpresa. Ver `Senda_Sombra/Sombra_01_Habilidades_Insignia.md`.
 >
 > **Rasgos de progresión.** Al acumular **5 XP dedicados a Sombra**, el Silente obtiene **Artes Sombrías**, que le permite elegir una rama para empezar a aprenderla, y **Sentidos Tétricos**, un Sentido Preciso a través de sombras conectadas en un radio de **2 × Bono de Instinto**. Ver `Senda_Sombra/Sombra_01_Habilidades_Insignia.md` y `Senda_Sombra/Sombra_02_Artes_Tetricas.md`.
 >
-> - **Olvido (Feat de Entrenamiento)** — Sacrifica 2 puntos de atributos para ganar 1 Punto de Olvido (1 XP, máx. 10/sesión). Desbloquea la etiqueta **`Tétrica`** (usar Stat Olvido en tiradas asociadas). Ningún stat puede superar $100 - \text{Olvido}$. Si alcanza 100 de Olvido, el personaje se pierde para siempre en el No Ser (máximo jugable: 99). Ver `Senda_Sombra/Sombra_01bis_Mecanica_de_Olvido.md`.
+> - **Olvido:** su progresión vigente está en la consolidación enlazada. [Disolución](Dotes/_esqueleto_Disolucion.md) es un dote opcional que requiere 100 de Olvido.
 >
 > Dotes de Senda y adaptación de rasgos clásicos (*Sintonía con la oscuridad*, *Identidad Falsa*, *Agilidad Evasiva*) en `Senda_Sombra/Sombra_03_Dotes_de_Senda.md`. Filosofía de diseño en `Senda_Sombra/Sombra_00_Filosofia_de_Diseño.md`.
 

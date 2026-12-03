@@ -1,5 +1,5 @@
 {
-  "revision": "2026-11-25",
+  "revision": "2026-12-03",
   "sendas": [
     {
       "nombre": "Senda del Arcanista",
@@ -153,41 +153,35 @@
       ]
     },
     {
-      "nombre": "Senda de la Sombra",
-      "descripcion": "Los Silentes sirven al secreto y al orden. Perciben a través de sombras conectadas y actúan en los huecos de la iniciativa enemiga.",
-      "fuente": "20_Contenido/Senda_Sombra/Sombra_01_Habilidades_Insignia.md",
+      "nombre": "Senda de la Oscuridad",
+      "fuente": "20_Contenido/Senda_Sombra/Sombra_04_Consolidacion_Oscuridad.md",
+      "descripcion": "Secretos, poder oscuro y pérdida de identidad. Administrás Poder Tétrico mediante sombras y ocultamiento, y actuás fuera de turno con Presteza. Elegís cómo expresar la oscuridad mediante armas, conjuros o Acupuntura.",
       "rasgos": [
         {
-          "nombre": "Sentidos Tétricos",
-          "descripcion": "La penumbra te permite percibir ubicaciones, siluetas y movimientos como un Sentido Preciso, en un radio de 2 × Bono de Instinto. Dentro de ese alcance podés ubicar amenazas sin las penalizaciones de ceguera.\n\nLa percepción atraviesa muros y puertas si una sombra continua conecta ambos espacios. Una fuente de luz intensa que interrumpa la continuidad corta el alcance en esa dirección.",
-          "xp_requerida": 5,
-          "fuente": "20_Contenido/Senda_Sombra/Sombra_01_Habilidades_Insignia.md"
-        },
-        {
           "nombre": "Acciones de Presteza",
-          "descripcion": "Una vez por turno enemigo, si tenés una Reacción disponible y no estás Sorprendido, podés declarar Presteza cuando ese enemigo comienza su turno, declara una acción o termina su turno.\n\nGastás 1 de tus Reacciones. En esa misma Reacción podés desplazarte hasta tu Velocidad de Movimiento, realizar un ataque con un arma Veloz que portes y ejecutar Acciones Gratuitas.",
+          "descripcion": "Una vez por turno enemigo, si tenés una Reacción disponible y no estás Sorprendido, podés declarar Presteza cuando ese enemigo comienza su turno, declara una acción o termina su turno. Gastás 1 Reacción. En ella podés desplazarte hasta tu Velocidad de Movimiento, atacar con un arma Veloz que portes y ejecutar Acciones Gratuitas.",
           "xp_requerida": 0,
-          "fuente": "20_Contenido/Senda_Sombra/Sombra_01_Habilidades_Insignia.md"
+          "fuente": "20_Contenido/Senda_Sombra/Sombra_04_Consolidacion_Oscuridad.md"
         },
         {
-          "nombre": "Conocimiento Técnico",
-          "descripcion": "Distribuí 100 puntos entre Cerrajería, Alquimia, Disfraz y Falsificación, en cualquier combinación. Se suman a los valores que ya tengas.\n\nEstos valores están sujetos al Techo Inverso de Olvido: ningún atributo o stat puede superar 100 − Olvido.",
+          "nombre": "Feed by Darkness",
+          "descripcion": "Al inicio de tu turno comprobá las condiciones en las que estás en ese momento. Recuperás 1 Poder Tétrico en sombra ligera o 2 en oscuridad pesada o total, incluida la sombra completa de un objeto sólido. Si no sos detectado, recuperás 1 adicional, incluso sin sombra. Si no cumplís ninguna condición, generás 0. Tu reserva máxima es tu Nivel de Olvido. Olvido comienza en 20 + 2d10 y gana 3 puntos por cada XP invertida en Dotes Sombra.",
           "xp_requerida": 0,
-          "fuente": "20_Contenido/Senda_Sombra/Sombra_01_Habilidades_Insignia.md"
+          "fuente": "20_Contenido/Senda_Sombra/Sombra_04_Consolidacion_Oscuridad.md"
         },
         {
-          "nombre": "Artes Sombrías",
-          "descripcion": "Al obtener este rasgo, elegí una rama para empezar a aprenderla: Acupuntura Sombría, Venomancia o Asesinato.\n\nAcupuntura Sombría emplea estuches de hasta 20 agujas de Nivel 1 a 10. Su actividad requiere 2 acciones. Primero, clavá o arrojá las agujas hasta 5 unidades usando Melee a una mano o Proyectiles (Arrojar). Para anclarlas, NE + Nivel de la aguja + Nivel de Instinto + Nivel de Agilidad debe igualar o superar la defensa. No infligen daño al anclarse; la primera fija la zona corporal a la que quedan vinculadas las demás.\n\nDespués, Dequi permite activar hasta 3 agujas ancladas, pagando 1 PM por aguja. Cada una inflige daño igual al mayor entre tu Nivel de Voluntad y tu Nivel de Olvido; todo el daño se concentra en la zona marcada.\n\nVenomancia se especializa en elaborar e inocular toxinas para presas concretas. Asesinato se especializa en emboscadas y ataques precisos contra objetivos vulnerables.",
-          "xp_requerida": 5,
-          "fuente": "20_Contenido/Senda_Sombra/Sombra_01_Habilidades_Insignia.md"
+          "nombre": "Elección de Poder Tétrico",
+          "descripcion": "Elegí una opción inicial. Este Rasgo concede los Dotes de la opción elegida sin gastar XP: Hechicería, Arma imbuida o Acupuntura.",
+          "xp_requerida": 0,
+          "fuente": "20_Contenido/Senda_Sombra/Sombra_04_Consolidacion_Oscuridad.md"
         }
       ],
       "dotes": [],
       "elecciones": [
-        "Repartir los 100 puntos de Conocimiento Técnico entre sus cuatro habilidades de profesión."
+        "Elegí Hechicería, Arma imbuida o Acupuntura."
       ],
       "notas": [
-        "Olvido es un entrenamiento repetible de 1 XP. Cada 2 puntos de atributos permanentes sacrificados otorgan 1 punto de Olvido, hasta 10 puntos por sesión. El techo de tus atributos y stats es 100 − Olvido. Las tiradas con la etiqueta Tétrica pueden usar Olvido. Con Olvido 100, perdés definitivamente al personaje."
+        "Olvido: 20 + 2d10 inicial, más 3 por cada XP invertida en Dotes Sombra. Las concesiones iniciales no generan XP invertida."
       ]
     },
     {

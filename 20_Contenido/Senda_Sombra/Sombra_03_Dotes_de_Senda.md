@@ -6,6 +6,12 @@ Los Dotes de Senda son talentos específicos que los Silentes adquieren mediante
 
 ---
 
+## Técnicas Negras
+
+- [Susurro Tétrico](../Dotes/Susurro_Tetrico.md) — 2 XP.
+
+- [Blade in the Dark](../Dotes/Blade_in_the_Dark.md).
+
 ## 1. Dotes de Escalado de Habilidades Insignia
 
 ### Dotes de Acupuntura Sombría
@@ -15,6 +21,10 @@ Talentos destinados a perfeccionar la punción y la detonación interna de aguja
 ### Dotes de Presteza
 Talentos que amplían el margen de maniobra fuera del turno del personaje.
 - `[ESQUELETO: Dotes que otorgan reacciones adicionales dedicadas exclusivamente a Presteza o reducen penalizaciones al operar fuera de turno.]`
+
+### Disolución
+
+- [Disolución](../Dotes/_esqueleto_Disolucion.md): dote opcional con etiqueta Sombra. Requiere **100 de Olvido**.
 
 ### Dotes de Olvido
 Talentos para Silentes que se consagran enteramente a la disolución de su identidad a cambio de potencia sombría.

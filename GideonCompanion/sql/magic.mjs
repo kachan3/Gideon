@@ -1,3 +1,4 @@
+import {changeShadow} from './shadow.mjs';
 import {markTraining} from './training.mjs';
 import {randomInt,randomUUID} from 'node:crypto';
 import {resolveRoll,rollIndex} from '../js/roll-rules.js';
@@ -111,16 +112,18 @@ export function spellOperation(db,p,b,random100=()=>randomInt(100),replaying=fal
   if(!state.repetible||state.repetible.id!==b.tirada_id||!state.libro_disponible)fail('La repetición del Libro no está disponible en este turno');
   const snapshot=JSON.parse(db.prepare('SELECT repeticion FROM lanzador_turnos WHERE personaje_id=?').get(p.id).repeticion);
   const current=db.prepare('SELECT mana_consumido,dano_cronico,omen_actual FROM personajes WHERE id=?').get(p.id);
+  if(snapshot.shadowAfter!==undefined&&(p.oscuridad?.poder_tetrico??null)!==snapshot.shadowAfter)fail('El Poder Tétrico cambió después de la tirada');
   if(Object.keys(current).some(k=>current[k]!==snapshot.after[k]))fail('Los recursos cambiaron después de esta tirada; no se puede reemplazar su resultado');
   const activeNow=magicState(db,p.id).activa;
   if(activeNow&&activeNow.id!==snapshot.active.id)fail('Ya comenzaste otro conjuro');
   if(snapshot.request.herramienta==='Sin herramienta'||snapshot.active.plan.config.herramienta==='Sin herramienta')fail('El Libro debe usarse como herramienta');
   checkSpend(p,'Stamina',1);
   run(db,'UPDATE personajes SET mana_consumido=?,dano_cronico=?,omen_actual=? WHERE id=?',snapshot.before.mana_consumido,snapshot.before.dano_cronico,snapshot.before.omen_actual,p.id);
+  if(snapshot.shadowBefore!==undefined)run(db,'UPDATE personajes_oscuridad SET poder_tetrico=? WHERE personaje_id=?',snapshot.shadowBefore,p.id);
   if(snapshot.training_new)run(db,'DELETE FROM entrenamiento_marcas WHERE personaje_id=? AND skill_id=?',p.id,snapshot.training_skill);
   run(db,"UPDATE canalizaciones SET progreso=?,tiradas=?,estado='Canalizando',ultimo_resultado=? WHERE id=?",snapshot.active.progreso,snapshot.active.tiradas,snapshot.active.ultimo_resultado?JSON.stringify(snapshot.active.ultimo_resultado):null,snapshot.active.id);
   spendResource(db,p,'Stamina',1);
-  const restored={...p,...snapshot.before,stamina_gastada:p.stamina_gastada+1,derivados:{...p.derivados,mana_max:p.derivados.mana_base-snapshot.before.dano_cronico,mana_actual:p.derivados.mana_base-snapshot.before.dano_cronico-snapshot.before.mana_consumido,stamina:p.derivados.stamina-1}};
+  const restored={...p,...snapshot.before,oscuridad:p.oscuridad?{...p.oscuridad,poder_tetrico:snapshot.shadowBefore??p.oscuridad.poder_tetrico}:null,stamina_gastada:p.stamina_gastada+1,derivados:{...p.derivados,mana_max:p.derivados.mana_base-snapshot.before.dano_cronico,mana_actual:p.derivados.mana_base-snapshot.before.dano_cronico-snapshot.before.mana_consumido,stamina:p.derivados.stamina-1}};
   const result=spellOperation(db,restored,{...snapshot.request,accion:'Tejer',canalizacion_id:snapshot.active.id,decenas_extra:0},random100,true);
   run(db,"UPDATE tiradas SET resultado=json_set(resultado,'$.reemplazada_por',?) WHERE id=?",result.id,snapshot.roll_id);
   run(db,'UPDATE lanzador_turnos SET libro_turno=turno,repeticion=NULL WHERE personaje_id=?',p.id);
@@ -139,9 +142,9 @@ export function spellOperation(db,p,b,random100=()=>randomInt(100),replaying=fal
  if(b.accion==='Interrumpir'){run(db,"UPDATE canalizaciones SET estado='Interrumpido',actualizada=CURRENT_TIMESTAMP WHERE id=?",active.id);return null;}
  if(b.accion!=='Tejer')fail('Acción de lanzamiento inválida');
  if(b.componentes_disponibles!==true||p.derivados.estado!=='Activo'||p.estados.some(s=>/Aturdido|Dormido/i.test(s.nombre))){run(db,"UPDATE canalizaciones SET estado='Interrumpido',actualizada=CURRENT_TIMESTAMP WHERE id=?",active.id);return {aviso:'Canalización interrumpida por el estado o la falta de componentes. Sin gasto de maná.'};}
- let plan;try{plan=spellPlan(p,active.plan.config);}catch{run(db,"UPDATE canalizaciones SET estado='Interrumpido',actualizada=CURRENT_TIMESTAMP WHERE id=?",active.id);return {aviso:'Canalización interrumpida: sus componentes o su inversión de PL ya no cumplen las reglas del catálogo.'};}
+ let plan;try{plan=spellPlan(p,{...active.plan.config,...(b.cubierto_sombras!==undefined?{cubierto_sombras:b.cubierto_sombras}:{})});}catch{run(db,"UPDATE canalizaciones SET estado='Interrumpido',actualizada=CURRENT_TIMESTAMP WHERE id=?",active.id);return {aviso:'Canalización interrumpida: sus componentes o su inversión de PL ya no cumplen las reglas del catálogo.'};}
  checkSpend(p,'Mana',plan.coste_mana);
- const options=rollOptions(b),penalty=plan.config.herramienta==='Sin herramienta',mods={ne:penalty?-5:0,nf:penalty?5:0},dice=rollDice(db,p,b,'Spellweave '+active.id,random100);
+ const options=rollOptions(b),penalty=plan.config.herramienta==='Sin herramienta'&&!plan.asistencia_sombras,mods={ne:penalty?-5:0,nf:penalty?5:0},dice=rollDice(db,p,b,'Spellweave '+active.id,random100);
  if(dice.elegir)return dice;
  const {dado}=dice,result=resolveRoll(dado,plan.valor,{...options,...mods});
  const trainingSkill=plan.escuelas.map(name=>schoolSkill(p,name)).find(s=>s?.valor===plan.valor);
@@ -149,14 +152,14 @@ export function spellOperation(db,p,b,random100=()=>randomInt(100),replaying=fal
  spendOmen(db,p,options);
  if(!result.exito)markTraining(db,p,plan.escuelas.map(name=>schoolSkill(p,name)).find(s=>s?.valor===plan.valor));
  const delta=result.exito?result.ne:Math.min(0,plan.nivel_inteligencia-result.nf),progress=Math.max(0,active.progreso+delta),complete=progress>=plan.pl;
- if(complete)spendResource(db,p,'Mana',plan.coste_mana);
- const roll=saveRoll(db,p,'Spellweave · '+plan.nombre,{...result,nombre:'Spellweave · '+plan.nombre,alternativas:dice.alternativas,normal:resolveRoll(dado,plan.valor,{...options,...mods,circunstancia:'Normal'}),indice:rollIndex(dado,plan.valor,{...options,...mods}),progreso:progress,pl:plan.pl,delta,completado:complete,mana_pagado:complete?plan.coste_mana:0});
+ if(complete){spendResource(db,p,'Mana',plan.coste_mana);if(plan.coste_tetrico)changeShadow(db,p,{accion:'Gastar',cantidad:plan.coste_tetrico});}
+ const roll=saveRoll(db,p,'Spellweave · '+plan.nombre,{...result,nombre:'Spellweave · '+plan.nombre,alternativas:dice.alternativas,normal:resolveRoll(dado,plan.valor,{...options,...mods,circunstancia:'Normal'}),indice:rollIndex(dado,plan.valor,{...options,...mods}),progreso:progress,pl:plan.pl,delta,completado:complete,mana_pagado:complete?plan.coste_mana:0,poder_tetrico_pagado:complete?(plan.coste_tetrico??0):0});
  run(db,'UPDATE canalizaciones SET plan=?,progreso=?,tiradas=tiradas+1,estado=?,ultimo_resultado=?,actualizada=CURRENT_TIMESTAMP WHERE id=?',JSON.stringify(plan),progress,complete?'Completado':'Canalizando',JSON.stringify(roll),active.id);
  if(!replaying){
   const state=casterToolState(db,p);
   if(state.nombre==='Libro de Conjuros'&&plan.config.herramienta!=='Sin herramienta'){
    const after=db.prepare('SELECT mana_consumido,dano_cronico,omen_actual FROM personajes WHERE id=?').get(p.id);
-   run(db,'UPDATE lanzador_turnos SET repeticion=? WHERE personaje_id=?',JSON.stringify({turno:state.turno,roll_id:roll.id,active,request:b,before:{mana_consumido:p.mana_consumido,dano_cronico:p.dano_cronico,omen_actual:p.omen_actual},after,training_skill:trainingSkill?.id??null,training_new:!hadTraining&&!result.exito}),p.id);
+   run(db,'UPDATE lanzador_turnos SET repeticion=? WHERE personaje_id=?',JSON.stringify({turno:state.turno,roll_id:roll.id,active,request:b,...(p.oscuridad?{shadowBefore:p.oscuridad.poder_tetrico,shadowAfter:db.prepare('SELECT poder_tetrico FROM personajes_oscuridad WHERE personaje_id=?').get(p.id)?.poder_tetrico??null}:{}),before:{mana_consumido:p.mana_consumido,dano_cronico:p.dano_cronico,omen_actual:p.omen_actual},after,training_skill:trainingSkill?.id??null,training_new:!hadTraining&&!result.exito}),p.id);
   }
  }
  return roll;

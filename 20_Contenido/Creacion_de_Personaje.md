@@ -4,6 +4,16 @@
 
 ---
 
+## Sendas y estilos de juego
+
+Los arquetipos de **mago, guerrero y pícaro** surgen de las elecciones del personaje. La Senda aporta una identidad y una fuente de poder desde las cuales se construyen distintos estilos de juego. Un Berserker puede desarrollarse como mago, guerrero, ladrón o una combinación de ellos, según las capacidades en las que invierta.
+
+Las elecciones de capacidades permiten desarrollar esas competencias desde distintas Sendas. [Conocimiento Técnico](Dotes/Conocimiento_Tecnico.md) es un dote con la etiqueta Origen: se obtiene mediante una fuente que lo conceda expresamente y no tiene coste propio en XP.
+
+> Principio de diseño ratificado por Hassan el 2026-11-30.
+
+---
+
 ## Flujo de Creación y Techo Numérico
 
 > **El techo de creación de las habilidades es 80.** Se verifica tras aplicar los puntos y bonos de creación. La excepción que permite a los Regalos superar ese techo es intencional y queda suspendida mientras Regalos y Perjuicios estén en cuarentena.

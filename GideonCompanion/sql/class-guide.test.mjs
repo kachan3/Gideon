@@ -37,14 +37,15 @@ test('la vista de clase permite preparar el Dote Marcial y elegir Orden y Combo'
 test('Sombra reparte 100 puntos técnicos, respeta valores previos y no gasta XP',()=>{
  const db=openDatabase(':memory:');try{
   const c=catalogue(db),attrs=c.skills.filter(s=>s.tipo==='Atributo').sort((a,b)=>ATTRIBUTE_ORDER.indexOf(a.nombre)-ATTRIBUTE_ORDER.indexOf(b.nombre));
-  const draft={nombre:'Técnica de Sombra',clase_id:c.clases.find(s=>s.nombre==='Senda de la Sombra').id,linaje_id:c.linajes.find(l=>l.codigo==='hijos_del_sol').id,dedicacion_id:c.dedicaciones.find(d=>d.nombre==='Soldado').id,nacimiento_id:c.nacimientos[0].id,atributos:Object.fromEntries(attrs.map((a,i)=>[a.id,FIXED_VALUES[i]])),pools:{}};
+  const draft={nombre:'Técnica de Sombra',clase_id:c.clases.find(s=>s.nombre==='Senda de la Oscuridad').id,linaje_id:c.linajes.find(l=>l.codigo==='hijos_del_sol').id,dedicacion_id:c.dedicaciones.find(d=>d.nombre==='Soldado').id,nacimiento_id:c.nacimientos[0].id,atributos:Object.fromEntries(attrs.map((a,i)=>[a.id,FIXED_VALUES[i]])),pools:{}};
   c.skills.filter(s=>s.tipo==='Habilidad'&&s.combate).slice(0,4).forEach((s,i)=>draft.pools[s.id]=[20,15,10,5][i]);c.skills.filter(s=>s.tipo==='Habilidad'&&!s.combate).slice(0,3).forEach((s,i)=>draft.pools[s.id]=[20,20,10][i]);
+  const question=c.preguntas_senda.find(q=>q.clase_id===draft.clase_id);draft.elecciones_senda={[question.id]:question.opciones.find(o=>o.nombre.endsWith('Arma imbuida')).id};
   const skills=technicalAllocations(c,draft);assert.equal(skills.length,4);
   draft.conocimiento_tecnico=Object.fromEntries(skills.map(({skill})=>[skill.id,25]));assert.doesNotThrow(()=>technicalAllocations(c,draft,{strict:true}));
   const p=transaction(db,()=>createCharacter(db,draft));assert.equal(p.xp_gastada,0);
   for(const {skill} of skills)assert.equal(character(db,p.id).skills.find(s=>s.id===skill.id).valor,25);
   assert.equal(p.historial.filter(h=>h.origen==='Conocimiento Técnico').length,4);
-  assert.throws(()=>technicalAllocations(c,{...draft,clase_id:c.clases[0].id},{strict:true}),/requiere Senda/);
+  assert.throws(()=>technicalAllocations(c,{...draft,clase_id:c.clases[0].id},{strict:true}),/no concede/);
   const count=db.prepare('SELECT COUNT(*) n FROM personajes').get().n;
   assert.throws(()=>transaction(db,()=>createCharacter(db,{...draft,conocimiento_tecnico:{[skills[0].skill.id]:99}})),/100 puntos/);
   assert.equal(db.prepare('SELECT COUNT(*) n FROM personajes').get().n,count);

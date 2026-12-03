@@ -1,0 +1,11 @@
+sql/*.log
+sql/*.png
+sql/*.bak
+sql/__pycache__/
+
+sql/*.db
+sql/*.db-*
+sql/*.initial-character-tokens.json
+sql/*.initial-character-tokens-*.json
+
+sql/dm-access.local.json

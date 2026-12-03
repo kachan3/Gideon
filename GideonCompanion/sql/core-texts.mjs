@@ -1,3 +1,4 @@
+import {shadowContent} from './shadow.mjs';
 import {playerText,playerPathDocument} from '../js/player-text.js';
 import {pathContent} from './paths.mjs';
 import {orderContent} from './orders.mjs';
@@ -53,7 +54,7 @@ function documents(db) {
   }
   const content='20_Contenido/';
   for (const dir of readdirSync(new URL(content,root)).filter(n=>n.startsWith('Senda_'))) {
-    for (const file of readdirSync(new URL(content+dir+'/',root)).filter(n=>n.endsWith('.md')&&!n.includes('_00_'))) add(content+dir+'/'+file,dir.replace('_',' '));
+    for (const file of readdirSync(new URL(content+dir+'/',root)).filter(n=>n.endsWith('.md')&&!n.includes('_00_')&&(dir!=='Senda_Sombra'||n==='Sombra_04_Consolidacion_Oscuridad.md'))) add(content+dir+'/'+file,dir.replace('_',' '));
   }
   for (const file of ['Herramientas_del_Lanzador','Accion_Denme_Algo_de_Tiempo']) add(content+file+'.md','Magia y referencias');
   add(content+'Ordenes_de_Caballeria.md','Órdenes y afiliaciones');
@@ -68,6 +69,8 @@ function documents(db) {
 
 export function coreTexts(db) {
   const docs=documents(db), atoms=new Map(), extraFields=[];
+  const acupuncture=shadowContent.catalogo_dotes.find(d=>d.nombre==='Acupuntura Sombría');
+  docs.push({id:acupuncture.fuente,titulo:acupuncture.nombre,grupo:'Dotes Sombra',texto:acupuncture.descripcion,publish:true,sections:[],items:[],rows:[]});
   function add(kind,name,text,doc,aliases=[],replace=false) {
     name=name.trim(); text=clean(text);
     if (!name || !text || !key(name)) return;
@@ -75,6 +78,7 @@ export function coreTexts(db) {
     if (!atoms.has(id)||replace) atoms.set(id,{id,kind,nombre:name,texto:text,source:doc.id,aliases:new Set([name,...aliases].filter(Boolean))});
     return atoms.get(id);
   }
+  for(const feat of shadowContent.catalogo_dotes)add('dote',feat.nombre,feat.descripcion,{id:feat.fuente},[],true);
   const find = filename => docs.find(d=>d.id.endsWith('/'+filename+'.md'));
   const section = (doc,pattern) => doc.sections.find(s=>pattern.test(s.name));
   const textRow = r => r.cells.slice(1).map((v,i)=>r.cells.length===2?v:r.header[i+1]+': '+v).filter(Boolean).join('\n');
@@ -291,8 +295,8 @@ export function coreTexts(db) {
       const path=pathContent.sendas.find(p=>p.fuente===d.id||p.rasgos.some(r=>r.fuente===d.id));
       if(path && /_(?:01_Habilidades_Insignia|01_Ira_y_Trance)\.md$/.test(d.id))d.texto=playerPathDocument(path);
       if(d.id.endsWith('/Sombra_02_Artes_Tetricas.md')){
-        const shadow=pathContent.sendas.find(p=>p.nombre==='Senda de la Sombra');
-        d.texto='# Artes Sombrías\n\n'+shadow.rasgos.find(r=>r.nombre==='Artes Sombrías').descripcion;
+        d.publish=false;
+        d.texto='';
       }
       if(d.id.endsWith('/Arcanista_03_Epifanias_y_Artefactos.md')){
         d.publish=true;d.titulo='Artefactos arcanos iniciales';
@@ -303,6 +307,11 @@ export function coreTexts(db) {
     if(d.id.endsWith('/Core_12_Sendas_Mecanicas.md')){
       d.texto='# Sendas\n\n'+pathContent.sendas.map(playerPathDocument).join('\n\n---\n\n');
     }
+    if(d.id.endsWith('/Sombra_04_Consolidacion_Oscuridad.md')){
+      const shadow=pathContent.sendas.find(p=>p.nombre==='Senda de la Oscuridad');
+      d.publish=true;d.texto=playerPathDocument(shadow);
+    }
+    if(d.id.endsWith('/Venomancia_EN_PAUSA.md')){d.publish=false;d.texto='';}
     d.texto=playerText(d.texto,{keepLinks:true});
     d.titulo=playerText(d.titulo);
     if(!d.texto)d.publish=false;

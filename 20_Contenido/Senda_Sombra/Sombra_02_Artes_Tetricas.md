@@ -14,9 +14,11 @@ Las **Artes Tétricas o Sombrías** no son conjuros tradicionales ni hechizos de
 
 ## 2. Las Tres Grandes Ramas de Especialización
 
-Al alcanzar **5 XP dedicados a Sombra**, el Silente obtiene el Rasgo **Artes Sombrías** y elige una de las tres ramas para empezar a aprenderla.
+El acceso inicial vigente se define mediante las opciones de la [consolidación de la Senda de la Oscuridad](Sombra_04_Consolidacion_Oscuridad.md). Los desarrollos de este archivo se conservan como antecedentes para integrar las Técnicas Negras; sus costes y condiciones no se adaptan automáticamente.
 
 ### Rama I — Acupuntura Sombría (Marcar Puntos & Dequi)
+
+> Antecedente mecánico. El diseño actual en revisión está en el [boceto de Acupuntura de Hassan, 2026-12-02](../../30_Propuestas_No_Ratificadas/Boceto_Acupuntura_2026-12-02.md), todavía sin carácter de regla definitiva.
 Arte marcial y esotérica que canaliza la fineza letal de las sombras mediante puntos de presión, canales de flujo vital y proyectiles de punción ultra-finos:
 
 #### Equipo Especial: Herramientas de Acupuntura
@@ -44,11 +46,8 @@ Se ejecuta mediante una actividad combinada de **2 Acciones**:
    - `[ESQUELETO: Dotes de Acupuntura para aumentar el número de agujas arrojadas por acción y el límite de agujas activadas con Dequi.]`
 
 ### Rama II — Venomancia
-Dominio magistral de las toxinas esotéricas conforme al [*Sistema Canónico de Venenos y Antídotos*](../../10_Reglas/Reglas_de_Venenos_y_Antidotos.md):
-- **Formulación por Target:** Capacidad de sintetizar venenos especializados para presas concretas (*mamíferos, bestias, insectos, daemonis, ángeles, aberraciones, espíritus*).
-- **Inoculación en Sombra:** Métodos para aplicar veneno en armas ágiles, dardos o mediante vapores inodoros transmitidos a través de sombras conectadas.
-- **Superación de Inmunidades Fenotípicas ("Lo Específico vence a lo General"):** Capacidad de formular toxinas diseñadas para burlar o anular rasgos defensivos extremos (como el hipermetabolismo celular).
-- `[ESQUELETO: Catálogo de fórmulas arcanas de venenos, costes de ingredientes y técnicas de inoculación rápida.]`
+
+Desarrollo apartado en [Venomancia — en pausa](Venomancia_EN_PAUSA.md).
 
 ### Rama III — Murder (Asesinato)
 La culminación de la letalidad física y quirúrgica sin artificios:

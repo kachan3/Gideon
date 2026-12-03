@@ -1,3 +1,4 @@
+import {ensureShadow,shadowState,initializeShadow,changeShadow} from './shadow.mjs';
 import {ensureTechnicalSkills,grantTechnicalKnowledge} from './technical-choices.mjs';
 import {ensureOrders,orderCatalogue,validateOrderCreation,recordOrderCreation,orderState,oathState,saveOath} from './orders.mjs';
 import {purchase,assignGear,finishEquipment} from './market.mjs';
@@ -242,10 +243,14 @@ export function openDatabase(path=resolve(SQL,'gideon_companion.db')) {
     const backup=path+'.before-core-references.bak';
     if(!existsSync(backup)) db.prepare('VACUUM INTO ?').run(backup);
   }
+  if(path!==':memory:'&&!one(db,'SELECT 1 FROM schema_migrations WHERE version=41')){
+    const backup=path+'.before-shadow-2026-12-03.bak';if(!existsSync(backup))db.prepare('VACUUM INTO ?').run(backup);
+  }
   transaction(db,()=>{
     if(!one(db,'SELECT 1 FROM schema_migrations WHERE version=40'))migrateBerserker(db);
     ensureOrders(db);
     ensureTechnicalSkills(db);
+    ensureShadow(db);
     synchronizeCore(db);
   });
   return db;
@@ -451,6 +456,7 @@ export function createCharacter(db,b,internal=false){
     for(const e of initial)recordTraitChoice(db,character(db,id),{codigo:e.codigo,valor:b.elecciones_rasgos[e.codigo]},v=>log(db,id,v));
   }
   if(one(db,"SELECT 1 FROM sqlite_schema WHERE name='personajes_ordenes'"))recordOrderCreation(db,id,b,v=>log(db,id,v));
+  initializeShadow(db,id);
   const created=character(db,id);
   if(one(db,"SELECT name FROM sqlite_master WHERE name='personajes_accesos'"))created.token_acceso=issueCharacterToken(db,id);
   return created;
@@ -512,6 +518,7 @@ export function character(db,id){
   p.magia=one(db,'SELECT 1 FROM schema_migrations WHERE version=7')?magicState(db,id):{activa:null,historial:[],tiradas:[]};
   if(one(db,'SELECT 1 FROM schema_migrations WHERE version=31'))p.elecciones_rasgos=traitChoiceState(db,p);
   if(one(db,'SELECT 1 FROM schema_migrations WHERE version=37'))p.herramienta_lanzador=casterToolState(db,p);
+  p.oscuridad=shadowState(db,p);
   return p;
 }
 function requirements(db,p,d){const reasons=[];if(d.linaje_requerido_id&&d.linaje_requerido_id!==p.linaje_id)reasons.push('Linaje exclusivo');if(d.solo_concesion_inicial)reasons.push('Concesión inicial del linaje; no se compra');if(d.solo_concesion_senda)reasons.push('Dote insignia de origen; no se compra desde este catálogo');for(const r of rows(db,'SELECT * FROM requisitos_dotes WHERE dote_id=?',d.id)){
@@ -642,7 +649,8 @@ export function makeServer(db,{random100,catalogueToken=process.env.GIDEON_CATAL
         if(body.cantidad===0&&one(db,'SELECT id FROM v_adquisiciones_activas WHERE personaje_id=? AND item_id=?',personId,itemId))addProgress(db,personId,{tipo:'Retiro',item_id:itemId});
         changeInventory(db,personId,itemId,body);return character(db,personId);
       }));
-      const match=path.match(/^\/api\/personajes\/(\d+)(?:\/(entrenamiento|progresion|estado|inventario|artefactos|autorizar|xp|dano|tiradas|conjuros|recursos|trucos|descanso|acciones|elecciones-senda))?$/);if(!match)return send(404,{error:'Ruta inexistente'});const id=Number(match[1]);if(!get(db,'personajes',id))return send(404,{error:'Personaje no encontrado'});
+      const match=path.match(/^\/api\/personajes\/(\d+)(?:\/(entrenamiento|progresion|estado|inventario|artefactos|autorizar|xp|dano|tiradas|conjuros|recursos|trucos|descanso|acciones|elecciones-senda|oscuridad))?$/);if(!match)return send(404,{error:'Ruta inexistente'});const id=Number(match[1]);if(!get(db,'personajes',id))return send(404,{error:'Personaje no encontrado'});
+      if(req.method==='POST'&&match[2]==='oscuridad')return send(200,transaction(db,()=>{changeShadow(db,character(db,id),body);return character(db,id);}));
       if(req.method==='GET'&&!match[2])return send(200,character(db,id));
       if(req.method==='POST'&&match[2]==='elecciones-senda')return send(200,transaction(db,()=>{
         recordPathChoice(db,id,body);

@@ -1,3 +1,4 @@
+import {selectedPathFeats} from './path-grants.js';
 import {playerDescription} from './player-text.js';
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const xpLabel=i=>i.nombre==='As Marcial'?' XP en dotes de Valor':' XP dedicadas';
@@ -9,7 +10,7 @@ export function pathSummary(c,d){
  if(!path)return '<p class="muted">Elegí una Senda para conocer sus rasgos y capacidades.</p>';
  const traits=(c.clases_rasgos??[]).filter(r=>r.clase_id===path.id&&r.es_insignia);
  const progression=(c.clases_rasgos??[]).filter(r=>r.clase_id===path.id&&!r.es_insignia);
- const grants=(c.clases_dotes??[]).filter(g=>g.clase_id===path.id).map(g=>c.dotes.find(d=>d.id===g.dote_id)).filter(Boolean);
+ const grants=[...selectedPathFeats(c,d)].map(id=>c.dotes.find(d=>d.id===id)).filter(Boolean);
  const origin=(c.clases_origen??[]).find(o=>o.clase_id===path.id);
  const choices=origin?JSON.parse(origin.elecciones):[],notes=origin?JSON.parse(origin.notas):[];
  return '<section class="path-summary"><h3>'+esc(path.nombre)+'</h3><p>'+esc(path.descripcion)+'</p>'+

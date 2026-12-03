@@ -20,6 +20,7 @@ export function manaCost(p,pl){
  const efficiency=[...p.rasgos_clase,...p.adquisiciones.filter(a=>a.dote_id).map(a=>a.elemento)].some(x=>['Eficiencia','Herencia Arcana'].includes(x?.nombre));
  return efficiency?pl-Math.floor(pl/3):pl;
 }
+export const hasShadowSpells=p=>p.adquisiciones.some(a=>a.dote_id&&a.elemento?.nombre==='Shadow Fueled Spells');
 export function spellPlan(p,b){
  if(!canWeave(p))throw Error('El personaje no tiene la acción Spellweave');
  const find=(table,id)=>{const c=p.componentes[table].find(c=>c.id===id);if(!c)throw Error('Componente desconocido: '+table);return c;};
@@ -43,5 +44,10 @@ export function spellPlan(p,b){
  if(!['Herramienta','Sin herramienta','Hechicero'].includes(b.herramienta))throw Error('Indica cómo canalizas');
  if(b.herramienta==='Hechicero'&&![...p.tags,...p.adquisiciones.map(a=>a.elemento)].some(t=>/hechicero/i.test(t?.nombre??'')))throw Error('Requiere el rasgo Hechicero');
  const pl=effectPL+durationPL+mediumPL+shapePL+mods.reduce((n,m)=>n+m.pl,0);
- return {nombre:effect.nombre,efecto:effect,medium,shape,mods,escuelas:schools,valor:Math.min(...skills.map(s=>s.valor)),habilidad:skills.map(s=>s.nombre).join(' / '),pl,coste_mana:manaCost(p,pl),nivel_inteligencia:limit,config:{efecto_id:effect.id,medium_id:medium.id,shape_id:shape.id,mods:mods.map(m=>({id:m.id,pl:m.pl})),efecto_pl:effectPL,medium_pl:mediumPL,shape_pl:shapePL,duracion_pl:durationPL,herramienta:b.herramienta}};
+ const shadow=hasShadowSpells(p),tetrico=b.poder_tetrico??0,covered=b.cubierto_sombras===true;
+ if(!Number.isSafeInteger(tetrico)||tetrico<0||tetrico>Math.floor(pl/3))throw Error('Sustituí como máximo un Maná por cada tres puntos del coste');
+ if((tetrico||covered)&&!shadow)throw Error('Requiere Shadow Fueled Spells');
+ if(tetrico&&manaCost(p,pl)!==pl)throw Error('La combinación de Eficiencia y Shadow Fueled Spells requiere resolución de la mesa');
+ if(tetrico>(p.oscuridad?.poder_tetrico??0))throw Error('Poder Tétrico insuficiente');
+ return {nombre:effect.nombre,efecto:effect,medium,shape,mods,escuelas:schools,valor:Math.min(...skills.map(s=>s.valor)),habilidad:skills.map(s=>s.nombre).join(' / '),pl,coste_mana:manaCost(p,pl)-tetrico,coste_tetrico:tetrico,asistencia_sombras:shadow&&covered,nivel_inteligencia:limit,config:{efecto_id:effect.id,medium_id:medium.id,shape_id:shape.id,mods:mods.map(m=>({id:m.id,pl:m.pl})),efecto_pl:effectPL,medium_pl:mediumPL,shape_pl:shapePL,duracion_pl:durationPL,herramienta:b.herramienta,poder_tetrico:tetrico,cubierto_sombras:covered}};
 }

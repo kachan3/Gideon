@@ -8,6 +8,8 @@ Si dominas al menos una herramienta, puedes utilizar todas para canalizar, pero 
 
 Lanzar sin herramienta impone **Desventaja 5** a cada tirada de Spellweave: resta **5 NE** y suma **5 NF**, conforme a [Modificadores a las Tiradas](../10_Reglas/Modificadores_a_las_Tiradas.md). Se mantiene la excepción del rasgo **Hechicero**, propia de los lanzadores natos.
 
+[Shadow Fueled Spells](Senda_Sombra/Sombra_04_Consolidacion_Oscuridad.md#shadow-fueled-spells) concede una excepción a la penalización por lanzar sin herramienta mientras su poseedor está cubierto por las sombras.
+
 ## Libro de Conjuros
 
 **Una vez por turno**, al realizar la acción **Spellweave**, puedes gastar **1 Stamina** para repetir una tirada de habilidades de **Arcana** realizada como parte de esa acción. Debes utilizar el nuevo resultado.

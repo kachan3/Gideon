@@ -6,6 +6,8 @@
 
 **Rasgos de Senda** *(Hassan, 2026-11-05).* Se usa la misma entidad Rasgo para los beneficios iniciales y los de progresión. Su relación con la Senda registra la **XP dedicada requerida**: 0 para los iniciales; el umbral ratificado para los posteriores. La inversión en dotes y objetos asociados a esa Senda alimenta el requisito. Al alcanzar el umbral, el Rasgo **se otorga automáticamente**, sin elección ni coste adicional. Ver §12.
 
+**Etiqueta `Origen`.** Los dotes con esta etiqueta solo están disponibles mediante los medios o fuentes que los concedan expresamente. **No tienen coste propio en XP** y se identifican con la etiqueta **`Origen`**. [Conocimiento Técnico](Dotes/Conocimiento_Tecnico.md) pertenece a esta categoría. *(Hassan, 2026-11-30.)*
+
 **Etiqueta `General`.** Cualquier personaje puede comprar un dote con esta etiqueta **en cualquier momento**, siempre que cumpla sus **requisitos de obtención** y pague su **coste en XP**. Se conserva como etiqueta propia. *(Canónico — Hassan, 2026-11-03.)*
 
 **Especializaciones.** Consultá [Atributos y Habilidades](../10_Reglas/Atributos_y_Habilidades.md#especializaciones).

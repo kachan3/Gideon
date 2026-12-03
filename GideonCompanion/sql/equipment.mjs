@@ -11,7 +11,7 @@ const number=(v,min=0,max=100000)=>{if(typeof v!=='number'||!Number.isFinite(v)|
 const integer=(v,min=0,max=100000)=>{number(v,min,max);if(!Number.isInteger(v))fail('Se requiere un número entero');return v;};
 const bool=v=>v===true||v===1?1:0;
 const TARGETS={arma_id:'armas',armadura_id:'armaduras',item_magico_id:'items_magicos',artefacto_id:'artefactos_arcanos',item_base_id:'items_base'};
-const DAMAGE=['Cortante','Punzante','Contundente','Fuego','Frío','Rayo','Ácido','Necrótico','Radiante','Sónico','Espiritual','Psíquico','Verdadero','Toxinas'];
+const DAMAGE=['Cortante','Punzante','Contundente','Fuego','Frío','Rayo','Ácido','Necrótico','Radiante','Sónico','Espiritual','Psíquico','Verdadero','Toxinas','Oscuridad'];
 export const ARMOR={Ligera:{base:0.5,puntos:1},Mediana:{base:1,puntos:2},Pesada:{base:1.5,puntos:3}};
 export function migrateEquipment(db){
  db.exec('PRAGMA foreign_keys=OFF; PRAGMA legacy_alter_table=ON; BEGIN IMMEDIATE;');

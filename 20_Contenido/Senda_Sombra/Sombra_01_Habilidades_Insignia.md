@@ -1,3 +1,5 @@
+> **Actualización:** La [consolidación de la Senda de la Oscuridad](Sombra_04_Consolidacion_Oscuridad.md) tiene prioridad para Feed by Darkness, las opciones iniciales y la progresión de Olvido. Presteza se concede desde el inicio como Rasgo de Clase; la integración de Sentidos Tétricos sigue pendiente.
+
 > **Módulo canónico** — Senda de la Sombra (Los Silentes). Actualizado el 2026-09-14 con las directivas canónicas de Hassan.
 
 # Rasgos de Senda — Sombra (Los Silentes)
@@ -9,6 +11,8 @@
 *(Hassan, 2026-11-11.)*
 
 ### Acciones de Presteza
+
+**Rasgo de Clase inicial.** Se obtiene al comenzar en la Senda. *(Hassan, 2026-12-01.)*
 
 > *"El adversario cree tener la iniciativa; el Silente le demuestra que su turno le pertenece."*
 
@@ -27,29 +31,6 @@ Al activar Presteza, el Silente puede ejecutar en esa misma reacción:
 1. **Desplazamiento:** Moverse **hasta el total de su Velocidad de Movimiento**.
 2. **Ataque Veloz:** Realizar un ataque con un **arma con propiedad Veloz** que esté portando.
 3. **Acciones Gratuitas:** Ejecutar cualquier interacción o destreza catalogada como **Acción Gratuita (Free Action)**.
-
----
-
-### Conocimiento Técnico
-
-> *"Valin no era solo un guerrero de las sombras; era el que abría cada puerta, preparaba cada brebaje y falsificaba cada documento que Naya'il necesitaba."*
-
-#### Herencia operativa
-La competencia técnica del Silente es herencia directa del rol de Valin como confidente, asistente y secretario de Naya'il. Su sagacidad, precisión y vocación de servicio se traducen en dominio inmediato de las artes operativas necesarias para mantener el secreto y la eficiencia.
-
-#### Mecánica
-Al elegir la Senda de la Sombra, el personaje recibe **100 puntos** para distribuir libremente entre las siguientes **habilidades de profesión**:
-
-| Habilidad | Aplicación Operativa |
-|---|---|
-| **Cerrajería** | Abrir cerraduras, desarmar trampas mecánicas, manipular mecanismos de seguridad |
-| **Alquimia** | Preparación de sustancias, venenos, antídotos y compuestos químicos |
-| **Disfraz** | Alteración de apariencia física, suplantación de identidad visual |
-| **Falsificación** | Creación de documentos falsos, réplicas de sellos, imitación de escritura y firmas |
-
-- Los 100 puntos pueden distribuirse en **cualquier combinación** entre las cuatro habilidades (ej: 50 Cerrajería + 50 Alquimia, o 25 en cada una, o 100 en una sola).
-- Estos puntos se **suman** al valor existente de la habilidad (si el personaje ya tenía puntos en alguna de ellas).
-- Están sujetos a la **Regla del Techo Inverso** ($100 - \text{Olvido}$) como cualquier otro stat.
 
 ---
 
@@ -84,12 +65,6 @@ La percepción atraviesa muros, puertas y otras barreras físicas cuando una som
 
 ---
 
-### Progresión separada: El Olvido *(Ver detalle en `Sombra_01bis_Mecanica_de_Olvido.md`)*
+### Olvido
 
-* **El Feat de Entrenamiento: Olvido:**
-  * Compra repetible a coste de **1 XP**.
-  * Permite **sacrificar 2 puntos de Atributos permanentes para ganar 1 Punto de Olvido**.
-  * **Límite:** Se puede ganar un máximo de **10 Puntos de Olvido por sesión** (sacrificando hasta 20 puntos de atributos).
-* **Tag de Habilidad `Tétrica`:** Toda habilidad o técnica con la etiqueta **`Tétrica`** permite resolver la tirada utilizando directamente el **Stat de Olvido (00–99)** en sustitución del atributo o habilidad ordinaria.
-* **La Regla del Techo Inverso ($100 - \text{Olvido}$):** Ningún atributo del Silente puede superar el valor de **$100 - \text{Olvido}$** (si tienes 50 de Olvido, ningún stat puede pasar de 50; a 70 de Olvido, el techo es 30).
-* **Pérdida Definitiva al llegar a 100:** El límite máximo operativo es **99 de Olvido**. Si el personaje alcanza **100 de Olvido**, su alma y su identidad son devoradas completamente por el No Ser y **se pierde para siempre**, dejando de ser jugable.
+Consultá la [consolidación de la Senda de la Oscuridad](Sombra_04_Consolidacion_Oscuridad.md) para su progresión vigente y las reglas anteriores pendientes de integración.

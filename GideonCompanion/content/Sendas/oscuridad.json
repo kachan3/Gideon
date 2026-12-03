@@ -1,0 +1,96 @@
+{
+  "nombre": "Senda de la Oscuridad",
+  "alias": "Senda de la Sombra",
+  "fuente": "20_Contenido/Senda_Sombra/Sombra_04_Consolidacion_Oscuridad.md",
+  "descripcion": "Secretos, poder oscuro y pérdida de identidad. Administrás Poder Tétrico mediante sombras y ocultamiento, y actuás fuera de turno con Presteza. Elegís cómo expresar la oscuridad mediante armas, conjuros o Acupuntura.",
+  "rasgos": [
+    {
+      "nombre": "Acciones de Presteza",
+      "descripcion": "Una vez por turno enemigo, si tenés una Reacción disponible y no estás Sorprendido, podés declarar Presteza cuando ese enemigo comienza su turno, declara una acción o termina su turno. Gastás 1 Reacción. En ella podés desplazarte hasta tu Velocidad de Movimiento, atacar con un arma Veloz que portes y ejecutar Acciones Gratuitas.",
+      "xp_requerida": 0,
+      "fuente": "20_Contenido/Senda_Sombra/Sombra_04_Consolidacion_Oscuridad.md"
+    },
+    {
+      "nombre": "Feed by Darkness",
+      "descripcion": "Al inicio de tu turno comprobá las condiciones en las que estás en ese momento. Recuperás 1 Poder Tétrico en sombra ligera o 2 en oscuridad pesada o total, incluida la sombra completa de un objeto sólido. Si no sos detectado, recuperás 1 adicional, incluso sin sombra. Si no cumplís ninguna condición, generás 0. Tu reserva máxima es tu Nivel de Olvido. Olvido comienza en 20 + 2d10 y gana 3 puntos por cada XP invertida en Dotes Sombra.",
+      "xp_requerida": 0,
+      "fuente": "20_Contenido/Senda_Sombra/Sombra_04_Consolidacion_Oscuridad.md"
+    },
+    {
+      "nombre": "Elección de Poder Tétrico",
+      "descripcion": "Elegí una opción inicial. Este Rasgo concede los Dotes de la opción elegida sin gastar XP: Hechicería, Arma imbuida o Acupuntura.",
+      "xp_requerida": 0,
+      "fuente": "20_Contenido/Senda_Sombra/Sombra_04_Consolidacion_Oscuridad.md"
+    }
+  ],
+  "dotes": [],
+  "elecciones": [
+    "Elegí Hechicería, Arma imbuida o Acupuntura."
+  ],
+  "notas": [
+    "Olvido: 20 + 2d10 inicial, más 3 por cada XP invertida en Dotes Sombra. Las concesiones iniciales no generan XP invertida."
+  ],
+  "catalogo_dotes": [
+    {
+      "nombre": "Blade in the Dark",
+      "xp": 3,
+      "exclusivo": true,
+      "descripcion": "# Blade in the Dark\n\n**Etiqueta:** Sombra. **Tipo:** Técnica Negra.\n\n**Coste de adquisición:** 3 XP.\n\n**Requisito:** Ser seguidor de la Senda de la Oscuridad (Sombra).\n\nImbuís un **arma melee de daño Cortante o Punzante** con una pulsación de energía oscura. Podés hacerlo como **Acción Gratuita** o **como parte del ataque**.\n\nAl imbuir el arma, elegís cuántos puntos de **Poder Tétrico invertir y consumir de tu reserva**. El arma suma **1 punto de Daño de Oscuridad por cada punto invertido**. Este daño se añade al daño del arma.\n\nRecuperás el Poder Tétrico gastado mediante Feed by Darkness, estando en las sombras o fuera de la vista.\n\nLa infusión dura **1 minuto o hasta que el arma impacte a un objetivo**, lo que ocurra primero.",
+      "fuente": "20_Contenido/Dotes/Blade_in_the_Dark.md"
+    },
+    {
+      "nombre": "Acupuntura Sombría",
+      "xp": 5,
+      "descripcion": "# Acupuntura Sombría\n\n\n\n## Agujas de acupuntura\n\nSon **armas marciales con Nivel de Equipo**, como las demás armas, y tienen las propiedades:\n\n- **Arrojadizas**.\n- **Piercing (X)**.\n- **Especial: No causan heridas**. Al ser impactada por una aguja, una **criatura voluntaria puede permitir que se le clave sin recibir daño**.\n- **Ligeras**.\n- **Ágiles**.\n\n## Elegir técnica y clavar una aguja\n\nAl atacar mediante Acupuntura, elegís qué técnica vas a utilizar.\n\nAtacás con una aguja de acupuntura y gastás **1 Poder Tétrico**. Si el ataque hubiera causado daño, la aguja **queda clavada sin causarlo**.\n\nSi el objetivo es **voluntario**, podés clavarle la aguja **cuerpo a cuerpo con 1 acción, sin tirada de ataque**. A distancia, debés **tener éxito en un ataque a distancia de Arrojar**, aunque el objetivo sea voluntario. En ambos casos, la aguja se clava sin causar daño y pagás igualmente **1 Poder Tétrico**.\n\nUn objetivo **Mediano** con **una mano libre** puede gastar **1 acción** para retirarse la aguja, pero recibe **una herida menor** al hacerlo.\n\n## Deki\n\n**Coste de acciones:** 1 acción.\n\nAl usar Deki, elegís un objetivo **que puedas ver** y **una sola técnica** entre las asociadas a las agujas clavadas en él. Activás las agujas correspondientes a esa técnica y gastás **1 Maná por cada aguja activada**. Cada aguja conserva la técnica elegida al clavarla.\n\nPara ejecutar Tortura y Adormecedora se requieren **dos usos separados de Deki**, cada uno con su coste de una acción y el Maná de las agujas activadas.\n\n### Agujas dormidas\n\nDespués de activarse, las agujas **siguen clavadas, pero quedan dormidas** al perder su energía tétrica. Para volver a utilizarlas, debés **recogerlas y volver a insertarlas**, aplicando de nuevo el procedimiento y el coste de Poder Tétrico del anclaje.\n\n## Técnica básica: Tortura\n\nEs una técnica funcional y directa, orientada a aniquilar enemigos duros.\n\n**Deki — Tortura:** cada aguja activada inflige **Daño de Oscuridad** igual al mayor entre tu **Nivel de Voluntad** y tu **Nivel de Olvido**, **ignorando la Dureza (Toughness) de la víctima**.\n\n**Daño = agujas de Tortura activadas × máximo entre Nivel de Voluntad y Nivel de Olvido.**\n\nTodo el daño se centraliza en la **zona de impacto de la primera aguja**.\n\n## Técnica de demo: Adormecedora\n\n**Deki — Adormecedora:** aplica **Slowed (1)** durante **tantos turnos como agujas de Adormecedora activadas**.\n\n## Adquisición\n\nObtener **Acupuntura Sombría por otros métodos cuesta 5 XP**. La opción inicial de la Senda conserva su concesión de Acupuntura y Conocimiento Técnico. Por el momento, las técnicas descritas son **Tortura y Adormecedora**.",
+      "fuente": "30_Propuestas_No_Ratificadas/Boceto_Acupuntura_2026-12-02.md"
+    },
+    {
+      "nombre": "Shadow Fueled Spells",
+      "concesion": true,
+      "descripcion": "Cuando gastás Maná en Spellweave, por cada grupo de 3 puntos podés reemplazar 1 por 1 Poder Tétrico. Mientras estás cubierto por las sombras, Theledar asiste tu lanzamiento: no sufrís las penalizaciones por carecer de herramienta del lanzador.",
+      "fuente": "20_Contenido/Senda_Sombra/Sombra_04_Consolidacion_Oscuridad.md"
+    },
+    {
+      "nombre": "Susurro Tétrico",
+      "xp": 2,
+      "descripcion": "# Susurro Tétrico\n\n**Etiqueta:** Sombra. **Tipo:** Técnica Negra.\n\n**Coste de adquisición:** 2 XP.\n\nDurante un **Spellweave**, podés gastar **1 Poder Tétrico** para reducir sus **componentes verbales a susurros**.",
+      "fuente": "20_Contenido/Dotes/Susurro_Tetrico.md"
+    },
+    {
+      "nombre": "Conocimiento Técnico",
+      "origen": true,
+      "concesion": true,
+      "descripcion": "# Conocimiento Técnico\n\n**Etiqueta:** Origen.\n\n**Obtención:** Se recibe mediante una fuente que lo conceda expresamente, conforme a la etiqueta Origen. **No tiene coste propio en XP.** Las opciones iniciales de arma imbuida y Acupuntura de la Senda de la Oscuridad lo conceden.\n\nDistribuí **100 puntos** entre **Cerrajería, Alquimia, Disfraz y Falsificación**, en cualquier combinación. Estos puntos se suman al valor existente de cada habilidad y quedan sujetos a los límites aplicables al personaje.\n\n| Habilidad | Aplicación |\n|---|---|\n| Cerrajería | Abrir cerraduras, desarmar trampas mecánicas y manipular mecanismos de seguridad. |\n| Alquimia | Preparar sustancias, venenos, antídotos y compuestos químicos. |\n| Disfraz | Alterar la apariencia física y suplantar una identidad visual. |\n| Falsificación | Crear documentos falsos, réplicas de sellos e imitaciones de escritura y firmas. |",
+      "fuente": "20_Contenido/Dotes/Conocimiento_Tecnico.md"
+    }
+  ],
+  "opciones": [
+    {
+      "codigo": "hechiceria",
+      "nombre": "Hechicería de las sombras",
+      "descripcion": "Recibís Lanzador de Conjuros, una Epifanía y Shadow Fueled Spells. Podés sustituir parte del Maná por Poder Tétrico y conjurar sin penalización por falta de herramienta mientras estás cubierto por las sombras.",
+      "dotes": [
+        "Lanzador de Conjuros",
+        "Shadow Fueled Spells"
+      ]
+    },
+    {
+      "codigo": "arma",
+      "nombre": "Arma imbuida",
+      "descripcion": "Recibís Conocimiento Técnico y Blade in the Dark. Distribuí 100 puntos entre Cerrajería, Alquimia, Disfraz y Falsificación. Imbuí un arma melee Cortante o Punzante con 1 de Oscuridad por cada Poder Tétrico consumido.",
+      "dotes": [
+        "Conocimiento Técnico",
+        "Blade in the Dark"
+      ]
+    },
+    {
+      "codigo": "acupuntura",
+      "nombre": "Acupuntura",
+      "descripcion": "Recibís Conocimiento Técnico y Acupuntura Sombría. Las agujas se clavan consumiendo Poder Tétrico. Deki activa una técnica por una acción y un Maná por aguja activada.",
+      "dotes": [
+        "Conocimiento Técnico",
+        "Acupuntura Sombría"
+      ]
+    }
+  ]
+}

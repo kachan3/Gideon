@@ -25,6 +25,10 @@ Las fichas con prefijo _esqueleto contienen elementos pendientes. Cada propuesta
 - [Danza Dragón](Danza_Dragon.md)
 - [Golpe Dual](Golpe_Dual.md)
 
+## Origen
+
+- [Conocimiento Técnico](Conocimiento_Tecnico.md)
+
 ## Generales y otros
 
 - [Traumatólogo de campo](Traumatologo_de_campo.md)
@@ -82,6 +86,12 @@ Las fichas con prefijo _esqueleto contienen elementos pendientes. Cada propuesta
 - [Afinidad Pétrea](_esqueleto_Afinidad_Petrea.md)
 
 ## Sombra
+
+- [Susurro Tétrico](Susurro_Tetrico.md) — Sombra — 2 XP
+
+- [Blade in the Dark](Blade_in_the_Dark.md) — Sombra — 3 XP
+
+- [Disolución](_esqueleto_Disolucion.md)
 
 - [Sintonía con la Oscuridad](_esqueleto_Sintonia_con_la_Oscuridad.md)
 - [Identidad Falsa](_esqueleto_Identidad_Falsa.md)

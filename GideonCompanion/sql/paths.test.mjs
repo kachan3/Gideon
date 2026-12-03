@@ -36,27 +36,13 @@ test('sólo seis Sendas disponibles y conserva sus Rasgos y Dotes de inicio',()=
  }finally{db.close();}
 });
 
-test('Sombra comienza con dos Rasgos y desbloquea Artes y Sentidos con 5 XP dedicados',()=>{
- const db=openDatabase(':memory:');
- try{
-  const c=catalogue(db),path=c.clases.find(s=>s.nombre==='Senda de la Sombra');
-  const p=transaction(db,()=>createCharacter(db,body(c,path)));
-  const initial=['Acciones de Presteza','Conocimiento Técnico'];
-  const all=[...initial,'Artes Sombrías','Sentidos Tétricos'];
-  const active=()=>character(db,p.id).rasgos_clase.map(r=>r.nombre).sort();
-  assert.deepEqual(active(),initial);
-  assert.match(p.rasgos_clase.find(r=>r.nombre==='Acciones de Presteza').descripcion,/no est[aá]s Sorprendido/);
-  db.prepare('UPDATE personajes SET xp_total=20 WHERE id=?').run(p.id);
-  assert.deepEqual(active(),initial);
-  const insert=db.prepare("INSERT INTO dotes(nombre,descripcion,clase_id,costo_xp) VALUES(?,'Prueba',?,?)");
-  const acquire=(name,cost)=>{
-   const id=Number(insert.run(name,path.id,cost).lastInsertRowid);
-   transaction(db,()=>addProgress(db,p.id,{tipo:'Adquisicion',dote_id:id}));
-  };
-  acquire('Prueba Sombra 4 XP',4);
-  assert.deepEqual(active(),initial);
-  acquire('Prueba Sombra 1 XP',1);
-  assert.deepEqual(active(),all.sort());
+test('Oscuridad separa sus tres Rasgos iniciales de los Dotes de la opción',()=>{
+ const db=openDatabase(':memory:');try{
+ const c=catalogue(db),path=c.clases.find(s=>s.nombre==='Senda de la Oscuridad'),b=body(c,path);
+ const q=c.preguntas_senda.find(q=>q.clase_id===path.id);b.elecciones_senda={[q.id]:q.opciones.find(o=>o.nombre.endsWith('Arma imbuida')).id};
+ const p=transaction(db,()=>createCharacter(db,b));
+ assert.deepEqual(p.rasgos_clase.map(r=>r.nombre).sort(),['Acciones de Presteza','Elección de Poder Tétrico','Feed by Darkness']);
+ assert(p.adquisiciones.some(a=>a.elemento?.nombre==='Blade in the Dark'));assert(p.adquisiciones.some(a=>a.elemento?.nombre==='Conocimiento Técnico'));assert.equal(p.xp_gastada,0);
  }finally{db.close();}
 });
 

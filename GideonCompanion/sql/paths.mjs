@@ -5,7 +5,7 @@ const insert=(db,t,v)=>Number(run(db,`INSERT INTO ${t}(${Object.keys(v).join(','
 export function reconcilePaths(db){
  const structured=Boolean(one(db,"SELECT 1 FROM sqlite_master WHERE type='trigger' AND name='rasgo_senda_definicion_insert'"));
  for(const path of pathContent.sendas){
-  const id=one(db,'SELECT id FROM clases WHERE nombre=?',path.nombre)?.id;if(!id)throw Error('Senda no encontrada: '+path.nombre);
+  const id=one(db,'SELECT id FROM clases WHERE nombre IN (?,?)',path.nombre,path.nombre==='Senda de la Oscuridad'?'Senda de la Sombra':path.nombre)?.id;if(!id)throw Error('Senda no encontrada: '+path.nombre);
   const legacyActions=rows(db,'SELECT accion_id FROM clases_rasgos_acciones WHERE clase_rasgo_id IN (SELECT id FROM clases_rasgos WHERE clase_id=?)',id).map(r=>r.accion_id);
   // El historial de progresión es inmutable: se conserva cualquier concesión
   // histórica, pero se retira el vínculo de base para personajes nuevos.
@@ -14,7 +14,7 @@ export function reconcilePaths(db){
   run(db,'DELETE FROM personajes_clases_rasgos WHERE clase_rasgo_id IN (SELECT id FROM clases_rasgos WHERE clase_id=?)',id);
   run(db,'DELETE FROM clases_rasgos WHERE clase_id=?',id);
   run(db,'DELETE FROM clases_origen WHERE clase_id=?',id);
-  run(db,'UPDATE clases SET disponible_demo=1,descripcion=? WHERE id=?',path.descripcion,id);
+  run(db,'UPDATE clases SET nombre=?,disponible_demo=1,descripcion=? WHERE id=?',path.nombre,path.descripcion,id);
   insert(db,'clases_origen',{clase_id:id,fuente:path.fuente,elecciones:JSON.stringify(path.elecciones),notas:JSON.stringify(path.notas)});
   run(db,'INSERT OR REPLACE INTO contenido_fuentes VALUES(?,?,?,0)','clases',id,path.fuente);
   for(const feat of path.dotes??[]){
@@ -63,6 +63,7 @@ export function migrateValor(db){
  for(const trait of path.rasgos.filter(t=>t.xp_requerida===0)){
   const link=getLink(trait.nombre)??(trait.nombre==='Danza de Golpes'?legacyDanza:null);
   if(link){
+   if(!link)continue;
    run(db,'UPDATE rasgos SET nombre=?,descripcion=? WHERE id=?',trait.nombre,trait.descripcion,link.rasgo_id);
    run(db,'UPDATE clases_rasgos SET nombre=?,descripcion=? WHERE id=?',trait.nombre,trait.descripcion,link.id);
    continue;
@@ -96,7 +97,7 @@ export function migrateValor(db){
 }
 
 export function migrateSombra(db){
- const path=pathContent.sendas.find(s=>s.nombre==='Senda de la Sombra');
+ const path=pathContent.sendas.find(s=>['Senda de la Sombra','Senda de la Oscuridad'].includes(s.nombre));
  const {id:claseId}=one(db,'SELECT id FROM clases WHERE nombre=?',path.nombre);
  const legacyNames={'Sentidos Tétricos':'Sentidos Nulos','Artes Sombrías':'Arte Sombría inicial'};
  for(const trait of path.rasgos){

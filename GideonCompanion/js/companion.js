@@ -1,3 +1,4 @@
+import {shadowSheet,bindShadow} from './shadow-ui.js';
 import {technicalEditor,bindTechnicalEditor,technicalAllocations} from './technical-choices.js';
 import {classGuide,epiphanyRecommendations,markRecommendedSkills,arcanistSheet} from './class-guide.js';
 import {creationOrders,bindCreationOrders,validateCreationOrders,ordersSheet,bindOrdersSheet} from './orders-ui.js';
@@ -118,7 +119,7 @@ function renderSheet(){
  ${lineageSheet(p)}
  ${professionsSheet(p)}
  ${traitSheet(p,catalog)}
- ${pathTraitsSheet(p)}${ordersSheet(p)}
+ ${pathTraitsSheet(p)}${shadowSheet(p)}${ordersSheet(p)}
  ${devotionSheet(p)}${traitChoicesSheet(p)}${arcanistSheet(catalog,p)}
  <div class="layout"><div>
  <section class="panel"><h2>Atributos y habilidades</h2><div class="skill-grid">${groups.map(attr=>{const val=p.skills.find(s=>s.id===attr.id)?.valor??0;return `<div class="skill-group"><button type="button" class="skill-title skill-roll" data-roll-skill="${attr.id}" aria-label="Tirar ${esc(attr.nombre)} ${val}"><span>${esc(attr.nombre)}</span><span>${val} · Nv ${Math.floor(val/10)}</span></button>${p.skills.filter(s=>s.padre_id===attr.id).map(s=>`<button type="button" class="skill-row skill-roll" data-roll-skill="${s.id}" aria-label="Tirar ${esc(s.nombre)} ${s.valor}"><span>${esc(s.nombre)}</span><strong>${s.valor}</strong></button>`).join('')}</div>`;}).join('')}</div><h3 style="margin-top:20px">Skills extra y especiales</h3>${p.skills.filter(s=>['Extra','Especial'].includes(s.tipo)).map(s=>`<button type="button" class="skill-row skill-roll" data-roll-skill="${s.id}" aria-label="Tirar ${esc(s.nombre)} ${s.valor}"><span>${esc(s.nombre)}</span><strong>${s.valor}</strong></button>`).join('')||'<p class="muted">Sin habilidades extra registradas.</p>'}<details><summary>Registrar cambio de habilidad</summary><form id="skill-form" class="stack"><label>Habilidad<select name="skill_id" required>${options(catalog.skills,null)}</select></label><div class="grid"><label>Cambio<select name="change"><option>Add</option><option>Subtract</option></select></label><label>Puntos<input name="valor" type="number" min="1" max="99" value="5" required></label><label>XP gastada<input name="xp_gastada" type="number" min="0" max="${p.xp_disponible}" value="0" required></label></div><button>Registrar</button></form><p class="muted">El narrador determina el coste y las mejoras permitidas.</p></details></section>
@@ -163,6 +164,7 @@ function renderSheet(){
  $('#open-spells').onclick=()=>{updateMagic();show('spells');};
  document.querySelectorAll('[data-rule]').forEach(b=>b.onclick=guard(()=>rulesView('10_Reglas/'+b.dataset.rule+'.md')));
  bindResources(p,{mutate,error,damageTypes:catalog.tipos_dano});
+ bindShadow($('#character-content'),mutate,error);
  bindTraitChoicesSheet($('#character-content'),p,mutate,error);
  if(p.equipo.inventario.some(i=>i.artefacto_id&&i.elemento.demo)){
   $('#character-content').insertAdjacentHTML('beforeend',artifactEquipment(p,{}));
@@ -192,7 +194,7 @@ function renderWizard(){
   const refresh=()=>{
    $('#class-guide').innerHTML=classGuide(catalog,draft);
    $('#class-path-choices').innerHTML=creationPathChoices(catalog,draft);
-   bindPathChoices($('#class-path-choices'),catalog,draft);
+   bindPathChoices($('#class-path-choices'),catalog,draft,()=>{delete draft.conocimiento_tecnico;draft.elecciones_rasgos={};refresh();});
    $('#class-trait-choices').innerHTML=creationTraitChoices(catalog,draft,{phase:'class'});
    bindCreationTraitChoices($('#class-trait-choices'),catalog,draft);
    $('#class-technical-choices').innerHTML=technicalEditor(catalog,draft);bindTechnicalEditor($('#class-technical-choices'),catalog,draft);

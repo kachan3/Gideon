@@ -1,3 +1,4 @@
+import {selectedPathFeats} from './path-grants.js';
 import {creationSkills} from './creation-rules.js';
 import {lineageBonuses} from './lineage-rules.js';
 import {creationTraitModifiers,originTraits} from './trait-rules.js';
@@ -16,7 +17,7 @@ function martialRequirements(c,option){
 }
 export function initialTraitChoices(c,d){
  const traits=new Set([...originTraits(c,d).map(r=>r.id),...(c.clases_rasgos??[]).filter(r=>r.clase_id===d.clase_id&&r.es_insignia).map(r=>r.rasgo_id)]);
- const feats=new Set([...(c.clases_dotes??[]).filter(r=>r.clase_id===d.clase_id),...(c.linajes_dotes??[]).filter(r=>r.linaje_id===d.linaje_id)].map(r=>r.dote_id));
+ const feats=new Set([...selectedPathFeats(c,d),...(c.linajes_dotes??[]).filter(r=>r.linaje_id===d.linaje_id).map(r=>r.dote_id)]);
  const dedication=c.dedicaciones.find(r=>r.id===d.dedicacion_id)?.dote_otorgado_id;
  if(dedication)feats.add(dedication);
  for(const link of c.dotes_rasgos??[])if(feats.has(link.dote_id))traits.add(link.rasgo_id);

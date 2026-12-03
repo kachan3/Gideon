@@ -46,6 +46,7 @@ Cada amenaza que inflige daño indica su **categoría de fuente**, su **medio de
 12. **Ácido**
 13. **Psíquico**
 14. **Toxinas**
+15. **Oscuridad** *(Daño de Oscuridad; la resistencia a este tipo es muy rara)*
 
 Para el daño de Toxinas, la amenaza concreta determina el medio de ataque y la categoría de fuente. Los efectos particulares de cada veneno se describen en su ficha según las [reglas de venenos y antídotos](Reglas_de_Venenos_y_Antidotos.md).
 
@@ -66,6 +67,7 @@ Para el daño de Toxinas, la amenaza concreta determina el medio de ataque y la 
 | **Espiritual** | **Nivel de Voluntad** | Vitalidad **NO** protege; sólo la fuerza del alma |
 | **Psíquico** | **Nivel de Inteligencia** | Vitalidad **NO** protege; sólo la fuerza de la mente |
 | **Toxinas** | Sin mitigación general especificada | Consultá la ficha del efecto. |
+| **Oscuridad** | Aplicá las reglas generales de daño, defensas y modificadores. | Interactúa como los demás tipos de daño. La resistencia a Oscuridad es muy rara. |
 | **Verdadero** | **Ninguna mitigación** | Daño plano. Ignora Dureza, armadura y resistencias. |
 
 > La tabla indica cuándo protege Vitalidad. El daño Espiritual depende de Voluntad y el Psíquico de Inteligencia.
