@@ -27,7 +27,7 @@ export function initialTraitChoices(c,d){
 function field(e,value,{planning=false}={}){return `<div class="trait-choice" data-trait-choice="${esc(e.codigo)}"><h3>${esc(e.fuente)}</h3><label>${esc(e.titulo)}<select name="rasgo_${esc(e.codigo)}" required><option value="">Seleccionar…</option>${e.opciones.filter(o=>!(/placeholder/i.test(o.descripcion))).map(o=>`<option value="${esc(o.id)}" ${String(o.id)===String(value)?'selected':''} ${(planning&&e.tipo==='Marcial'?o.poseida:o.bloqueada)?'disabled':''}>${esc(o.nombre)}${o.bloqueada?' · Requisitos pendientes':''}</option>`).join('')}</select></label><div class="description" data-choice-description>${choiceDescription(e,e.opciones.find(o=>String(o.id)===String(value)))}</div></div>`;}
 function choiceDescription(e,option){
  if(!option)return '';
- if(e.tipo==='Epifania')return epiphanyDetails({id:option.referencia_id??option.id,nombre:option.nombre,escuela:option.escuela??'',descripcion:option.descripcion},{open:true});
+ if(e.tipo==='Epifania')return epiphanyDetails({...option,id:option.referencia_id??option.id},{open:true,initial:true});
  return markup({id:'eleccion-'+e.codigo,texto:playerText(option.descripcion)})+(option.requisitos_texto?`<p class="hint" data-martial-requirements>Requiere: ${esc(option.requisitos_texto)}</p>`:'');
 }
 export function creationTraitChoices(c,d,{review=false,phase='all'}={}){
@@ -51,11 +51,12 @@ export function traitChoicesSheet(p){
    return `<div class="trait-choice"><h3>As Marcial</h3><p>${e.asignados} / ${e.puntos} puntos asignados · ${e.xp} XP en Dotes Valor</p>${saved.map(a=>`<p>${esc(p.skills.find(s=>s.id===a.skill_id)?.nombre)} · +${a.puntos} NE</p>`).join('')}${e.puntos>e.asignados?eligible.length?`<form data-ace class="row-form"><label>Habilidad marcial<select name="skill_id" required>${eligible.map(o=>`<option value="${o.id}">${esc(o.nombre)} · ${o.porcentaje}%</option>`).join('')}</select></label><label>Puntos adicionales<input name="puntos" type="number" min="1" max="${Math.min(5,e.puntos-e.asignados)}" value="1" required></label><button>Asignar puntos</button></form>`:'<p class="muted">Necesitás una habilidad marcial de al menos 80% y con menos de 5 puntos de As.</p>':'<p class="muted">Ganás un punto por cada 3 XP invertidos en Dotes Valor.</p>'}</div>`;
   }
   const option=e.opciones.find(o=>o.id===e.valor);
-  return option?`<div class="list-item"><strong>${esc(e.fuente)}</strong><p>${esc(option.nombre)}</p>${option.descripcion?`<p class="description">${esc(option.descripcion)}</p>`:''}</div>`:`<form data-trait-answer="${esc(e.codigo)}" class="stack">${field(e)}<button>Guardar elección</button></form>`;
+  return option?`<div class="list-item"><strong>${esc(e.fuente)}</strong><p>${esc(option.nombre)}</p>${choiceDescription(e,option)}</div>`:`<form data-trait-answer="${esc(e.codigo)}" class="stack">${field(e)}<button>Guardar elección</button></form>`;
  }).join('')}</section>`;
 }
 export function bindTraitChoicesSheet(root,p,mutate,error){
  const guard=fn=>async ev=>{ev.preventDefault();const buttons=[...ev.target.querySelectorAll('button')];buttons.forEach(b=>b.disabled=true);try{await fn(ev);}catch(e){error(e);}finally{buttons.forEach(b=>b.disabled=false);}};
+ root.querySelectorAll('[data-trait-answer] select').forEach(select=>select.onchange=()=>{const e=p.elecciones_rasgos.find(e=>e.codigo===select.closest('[data-trait-answer]').dataset.traitAnswer);select.closest('[data-trait-choice]').querySelector('[data-choice-description]').innerHTML=choiceDescription(e,e.opciones.find(o=>String(o.id)===select.value));});
  root.querySelectorAll('[data-trait-answer]').forEach(form=>form.onsubmit=guard(()=>{const e=p.elecciones_rasgos.find(e=>e.codigo===form.dataset.traitAnswer),value=form.querySelector('select').value;return mutate('elecciones-rasgos','POST',{codigo:e.codigo,valor:e.opciones.find(o=>String(o.id)===value)?.id});}));
  root.querySelector('[data-ace]')?.addEventListener('submit',guard(ev=>{const form=ev.target,e=p.elecciones_rasgos.find(e=>e.tipo==='As'),skill_id=Number(form.elements.skill_id.value),points=Number(form.elements.puntos.value),valor=(e.valor??[]).map(a=>({...a})),old=valor.find(a=>a.skill_id===skill_id);if(old)old.puntos+=points;else valor.push({skill_id,puntos:points});return mutate('elecciones-rasgos','POST',{codigo:e.codigo,valor});}));
 }

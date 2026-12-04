@@ -1,3 +1,4 @@
+import {epiphanyCatalogue} from './epiphany-catalogue.mjs';
 import {ensureShadow,shadowState,initializeShadow,changeShadow} from './shadow.mjs';
 import {ensureTechnicalSkills,grantTechnicalKnowledge} from './technical-choices.mjs';
 import {ensureOrders,orderCatalogue,validateOrderCreation,recordOrderCreation,orderState,oathState,saveOath} from './orders.mjs';
@@ -363,6 +364,7 @@ function seed(db) {
 export function catalogue(db) {
   const tables=['linajes','clases','dedicaciones','nacimientos','regalos_perjuicios','dotes','epifanias','items_magicos','rasgos','requisitos_dotes','linajes_skills','dedicaciones_skills'];
   const result=Object.fromEntries(tables.map(t=>[t,rows(db,`SELECT * FROM ${t}`)]));result.skills=rows(db,"SELECT * FROM all_skills WHERE nombre NOT IN ('CombatSkillPlaceholder','ProyectilesPlaceholder')");result.ejemplos=rows(db,'SELECT * FROM contenido_fuentes');
+  result.epifanias=epiphanyCatalogue(db);
   // Los dotes secretos se ofrecen solamente desde una ficha autorizada.
   result.dotes_narrador=result.dotes.filter(d=>d.condicion_especial);
   result.dotes=result.dotes.filter(d=>!d.condicion_especial);

@@ -1,3 +1,4 @@
+import {epiphanyCatalogue} from './epiphany-catalogue.mjs';
 import {readFileSync} from 'node:fs';
 import {addInventory} from './equipment.mjs';
 import {toolNames} from './caster-tools.mjs';
@@ -23,7 +24,7 @@ export function traitChoiceCatalogue(db){
   if(e.tipo==='Marcial')opciones=rows(db,`SELECT DISTINCT d.id,d.nombre,d.descripcion FROM dotes d LEFT JOIN dotes_tags t ON t.dote_id=d.id LEFT JOIN rasgos r ON r.id=t.rasgo_id WHERE (d.tipo='Marcial' OR r.nombre='Marcial') AND d.condicion_especial=0 AND d.solo_concesion_inicial=0 AND d.solo_concesion_senda=0`);
   if(e.tipo==='Herramienta')opciones=toolNames.map(nombre=>({id:nombre,nombre,descripcion:casterToolDescription(db,nombre)??''}));
   if(e.tipo==='Epifania'){
-   opciones=rows(db,'SELECT id,nombre,descripcion FROM epifanias');
+   opciones=epiphanyCatalogue(db);
    for(const nombre of ['Memento Mori','Sintonía con la Llama','Emaptomancia','Telekinesis','Virtud Anima','Primera Paradoja','Eyes for the Ages / Ojos para las Eras']){
     const implemented=opciones.find(o=>o.nombre===nombre);
     if(implemented){implemented.referencia_id=implemented.id;implemented.id='pendiente:'+nombre;}

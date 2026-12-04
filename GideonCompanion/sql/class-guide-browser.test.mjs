@@ -23,6 +23,10 @@ export async function checkArcanistCreation(browser,url){
    const description=page.locator('[data-trait-choice=epifania] [data-choice-description]');
    assert((await description.textContent()).includes(effect),name);
    assert.equal(await description.locator('.epiphany-detail[open]').count(),1);
+   assert(await description.locator('.epiphany-effect').count()>0);
+   assert.match(await description.textContent(),/Coste mínimo del efecto/);
+   assert.match(await description.textContent(),/Escalado/);
+   assert.match(await description.textContent(),/Sin gasto de XP/);
    await page.locator('#next').click();
    assert.match(await page.locator('[data-epiphany-advice]').textContent(),new RegExp(flow));
    assert.equal(await page.locator('.epiphany-recommended select').count(),1);

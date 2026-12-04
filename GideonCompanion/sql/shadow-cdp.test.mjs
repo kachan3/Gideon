@@ -41,6 +41,15 @@ test('Chrome: Oscuridad, opciones, Dotes, reserva y recarga', {timeout:60000},as
  await click('#nav-create');await evaluate("document.querySelector('[name=nombre]').value='Sombra visual'");await select('[name=linaje_id]',c.linajes.find(l=>l.codigo==='hijos_del_sol').id);await click('#next');await select('[name=clase_id]',shadow.id);
  await select(choose,q.opciones.find(o=>o.nombre.endsWith('Hechicería de las sombras')).id);
  assert.equal(await evaluate("document.querySelectorAll('[data-technical]').length"),0);assert.equal(await evaluate("!!document.querySelector('[name=rasgo_epifania]')"),true);assert.equal(await evaluate("!!document.querySelector('[name=rasgo_herramienta]')"),false);assert.match(await content('.path-summary'),/Lanzador de Conjuros/);
+ await call('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true},sessionId);
+ for(const ep of c.epifanias.filter(e=>e.catalogo_inicial)){
+  await select('[name=rasgo_epifania]','pendiente:'+ep.nombre);
+  const preview=await content('[data-trait-choice=epifania] [data-choice-description]');
+  assert(preview.includes(ep.nombre));assert(preview.includes('Sin gasto de XP'));
+  for(const effect of ep.efectos){assert(preview.includes(effect.nombre));assert(preview.includes(effect.pl_minimo+' PL'));}
+  assert.equal(await evaluate("document.documentElement.scrollWidth<=innerWidth"),true);
+ }
+ await select('[name=rasgo_epifania]','');
  await select(choose,q.opciones.find(o=>o.nombre.endsWith('Acupuntura')).id);assert.equal(await evaluate("document.querySelectorAll('[data-technical]').length"),4);assert.match(await content('.path-summary'),/Acupuntura Sombría/);
  await select(choose,q.opciones.find(o=>o.nombre.endsWith('Arma imbuida')).id);assert.equal(await evaluate("!!document.querySelector('[name=rasgo_epifania]')"),false);
  await evaluate("document.querySelectorAll('[data-technical]').forEach(e=>{e.value=25;e.dispatchEvent(new Event('input',{bubbles:true}));})");

@@ -1,6 +1,5 @@
+import {epiphanyDetails} from './epiphany-card.js';
 import {pathSummary} from './path-ui.js';
-import {playerText} from './player-text.js';
-import {markup} from './rulebook.js';
 import {schoolSkill} from './magic-rules.js';
 
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -24,11 +23,7 @@ const paths={
 export function flowGuide(){
  return `<section class="flow-guide"><h3>Los seis flujos arcanos</h3><p class="muted">Cada flujo representa un aspecto del mundo. Tus Epifanías determinan qué efectos, trucos y místicas podés usar.</p><dl class="flow-grid">${FLOWS.map(([name,text])=>`<div><dt>${name}</dt><dd>${text}</dd></div>`).join('')}</dl></section>`;
 }
-export function epiphanyDetails(ep,{open=false,owned=false}={}){
- if(!ep)return '';
- const text=playerText(ep.descripcion).replace(/\s*[—–-]\s*canónico[^\n]*/gi,'');
- return `<details class="list-item epiphany-detail" data-epiphany="${ep.id}" ${open?'open':''}><summary>${esc(ep.nombre)} · ${esc(ep.escuela)}${owned?' · Aprendida':''}</summary><article class="epiphany-rules">${markup({id:'epifania-'+ep.id,texto:text})}</article></details>`;
-}
+export {epiphanyDetails} from './epiphany-card.js';
 export function selectedEpiphany(c,d){
  const value=d.elecciones_rasgos?.epifania;
  const option=c.elecciones_rasgos?.find(e=>e.tipo==='Epifania')?.opciones.find(o=>String(o.id)===String(value));
