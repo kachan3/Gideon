@@ -43,10 +43,13 @@ test('older collections receive readable text without replacing character, equip
   const tables=db.prepare("SELECT name FROM sqlite_schema WHERE type='table' AND (name LIKE 'personajes%' OR name IN ('progresion','inventario','tiradas')) ORDER BY name").all();
   const snapshot=()=>tables.map(t=>db.prepare('SELECT * FROM '+t.name+' ORDER BY rowid').all());
   const before=snapshot();
+  db.prepare("UPDATE efectos SET efecto_base='Esfera; Velocidad × 1,5',escalado_texto='Resumen antiguo' WHERE nombre='Acelerar'").run();
   // A fresh build may assign different numeric IDs; names and kinds still match.
   for(const f of copy.fields)f.id+=10000;
   transaction(db,()=>applyPlayerCopy(db,copy));
   assert.deepEqual(snapshot(),before);
+  const effect=db.prepare("SELECT efecto_base,escalado_texto FROM efectos WHERE nombre='Acelerar'").get();
+  assert.match(effect.efecto_base,/^Creás una esfera/);assert(!effect.escalado_texto.includes('Resumen antiguo'));
   assert.equal(db.prepare('SELECT descripcion FROM rasgos WHERE id=?').get(custom).descripcion,'Conservar texto propio');
   assert(!internal.test(pathTraitsSheet(character(db,1))));
   assert(!internal.test(pathSummary(catalogue(db),{clase_id:2})));

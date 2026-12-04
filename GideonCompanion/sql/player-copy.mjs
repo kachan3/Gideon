@@ -31,7 +31,7 @@ export function ensurePathTraits(db, paths) {
 
 const textTables=['clases','clases_rasgos','rasgos','dotes','acciones','epifanias','efectos','misticas','trucos','hierophant_passives'];
 export function exportPlayerCopy(db, paths) {
-  return {version:1,paths,shadow:shadowContent,fields:textTables.flatMap(table=>db.prepare('SELECT * FROM '+table).all().map(r=>({table,id:r.id,nombre:r.nombre,descripcion:r.descripcion,...('tipo' in r?{tipo:r.tipo}:{}),...('clase_id' in r?{clase_id:r.clase_id}:{})}))),
+  return {version:1,paths,shadow:shadowContent,fields:textTables.flatMap(table=>db.prepare('SELECT * FROM '+table).all().map(r=>({table,id:r.id,nombre:r.nombre,descripcion:r.descripcion,...(table==='efectos'?{efecto_base:r.efecto_base,escalado_texto:r.escalado_texto}:{}),...('tipo' in r?{tipo:r.tipo}:{}),...('clase_id' in r?{clase_id:r.clase_id}:{})}))),
     definitions:db.prepare('SELECT * FROM reglas_atomicas').all(),aliases:db.prepare('SELECT * FROM alias_reglas').all(),documents:db.prepare('SELECT * FROM documentos_reglas').all()};
 }
 export function applyPlayerCopy(db, copy) {
@@ -45,7 +45,10 @@ export function applyPlayerCopy(db, copy) {
     const keys=['nombre',...('tipo' in field?['tipo']:[]),...('clase_id' in field?['clase_id']:[])];
     const where=keys.map(k=>k+' IS ?').join(' AND '),values=keys.map(k=>field[k]);
     const matches=db.prepare('SELECT id FROM '+field.table+' WHERE '+where).all(...values);
-    if(matches.length===1)db.prepare('UPDATE '+field.table+' SET descripcion=? WHERE id=?').run(field.descripcion,matches[0].id);
+    if(matches.length===1){
+      const columns=['descripcion',...(field.table==='efectos'?['efecto_base','escalado_texto'].filter(k=>typeof field[k]==='string'):[])];
+      db.prepare('UPDATE '+field.table+' SET '+columns.map(k=>k+'=?').join(',')+' WHERE id=?').run(...columns.map(k=>field[k]),matches[0].id);
+    }
   }
   for(const path of copy.paths){
     const parent=db.prepare('SELECT id FROM clases WHERE nombre=?').get(path.nombre);if(!parent)continue;
