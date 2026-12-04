@@ -1,7 +1,13 @@
 import assert from 'node:assert/strict';
 
 export async function checkSelectiveReferences(page) {
-  assert.equal(await page.locator('[data-rule-ref]').count(),0,'Unmarked Companion content must remain ordinary text');
+  // Lanzador now intentionally contains four explicit references. Ordinary text
+  // must still remain unannotated, including outside that feat's own entry.
+  const unexpected=await page.locator('[data-rule-ref]').evaluateAll(nodes=>nodes.filter(node=>
+    !['regla-spellweave-acumulacion-de-ne','regla-coste-en-acciones-de-spellweave','regla-calculo-de-pl-total-y-coste-de-mana','regla-fallo-en-spellweave-capacidad-de-salvamento'].includes(node.dataset.ruleRef)||
+    !node.closest('.list-item')?.textContent.includes('Lanzador de Conjuros')
+  ).map(node=>node.dataset.ruleRef));
+  assert.deepEqual(unexpected,[],'Unmarked Companion content must remain ordinary text');
   const base=new URL('./',page.url()).href;
   await page.evaluate(async base=>{
     const root=document.createElement('main');root.id='reference-test';document.body.append(root);
