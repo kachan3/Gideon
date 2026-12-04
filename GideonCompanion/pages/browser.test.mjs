@@ -74,6 +74,24 @@ try{
  await page.evaluate(()=>sessionStorage.clear());await page.reload();await page.locator('#pages-toolbar[data-ready=true]').waitFor();
  await page.getByRole('heading',{name:'Exploradora de Pages',exact:true}).waitFor();
  assert(await page.locator('#pages-status').textContent());
+ // Reproduce an existing browser collection from the immediately preceding release.
+ const oldCharacters=await page.evaluate(async()=>{
+  const lib=await import(new URL('runtime/library.js',location.href));
+  const library=await lib.openLibrary(),scope=new URL('.',location.href).pathname;
+  const saved=await lib.readCollection(library,localStorage.getItem('gideon.pages.active:'+scope));
+  const SQL=await globalThis.initSqlJs({locateFile:file=>new URL('vendor/'+file,location.href).href}),db=new SQL.Database(saved.bytes);
+  db.run('DELETE FROM schema_migrations WHERE version>41');
+  await lib.saveCollection(library,{...saved,revision:saved.revision+1,bytes:db.export(),manifest:{...saved.manifest,schemaVersion:41}},saved.revision);
+  db.close();library.close();return saved.characters;
+ });
+ await page.reload();await page.locator('#pages-toolbar[data-ready=true]').waitFor();
+ await page.getByRole('heading',{name:'Exploradora de Pages',exact:true}).waitFor();
+ const upgraded=await page.evaluate(async()=>{
+  const lib=await import(new URL('runtime/library.js',location.href)),library=await lib.openLibrary(),scope=new URL('.',location.href).pathname;
+  const saved=await lib.readCollection(library,localStorage.getItem('gideon.pages.active:'+scope));library.close();return {schema:saved.manifest.schemaVersion,characters:saved.characters};
+ });
+ assert.equal(upgraded.schema,42);assert.deepEqual(upgraded.characters,oldCharacters);
+
  const downloading=page.waitForEvent('download');downloading.catch(()=>{});
  await page.getByRole('button',{name:'Descargar copia',exact:true}).click({timeout:10000});
  const download=await downloading;

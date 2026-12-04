@@ -1,0 +1,4 @@
+// Only versions for which this application has an explicit upgrade path.
+export function canUpgradeSchema(from,to){
+ return [40,41,42].includes(from)&&[40,41,42].includes(to)&&from<=to;
+}

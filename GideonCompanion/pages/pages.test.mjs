@@ -7,6 +7,7 @@ import {DatabaseSync} from 'node:sqlite';
 import {createHash,randomBytes} from 'node:crypto';
 import {build,output} from './build.mjs';
 import * as browserCrypto from './runtime/crypto.js';
+import {canUpgradeSchema} from './runtime/schema.js';
 import {bytesToBase64,validateArchive} from './runtime/library.js';
 import {FIXED_VALUES,ATTRIBUTE_ORDER} from '../js/creation-rules.js';
 
@@ -58,4 +59,43 @@ test('el motor publicado crea fichas con las mismas reglas, sin un servidor HTTP
   const saved=await request('personajes/'+created.id,'GET',undefined,created.token_acceso);assert.equal(saved.nombre,draft.nombre);assert(saved.skills.length>10);
   assert.equal(db.prepare('SELECT COUNT(*) n FROM personajes').get().n,1);assert.deepEqual(db.prepare('PRAGMA foreign_key_check').all(),[]);
  }finally{db.close();await unlink(file);await rmdir(folder);}
+});
+
+
+test('guardados 40 y 41 migran a 42 sin reemplazar fichas, accesos, XP ni equipo',async()=>{
+ const {openDatabase}=await import('../sql/server.mjs');
+ const {upgradeStoredDatabase}=await import('./dist/runtime/migrations.js');
+ const manifest=JSON.parse(await readFile(join(output,'catalogue-manifest.json'),'utf8'));
+ const copy=JSON.parse(await readFile(join(output,'player-copy.json'),'utf8'));
+ const personal=['personajes','personajes_accesos','personajes_skills','progresion','inventario','personajes_elecciones_rasgos'];
+ for(const from of [40,41]){
+  const db=openDatabase(':memory:');try{
+   db.exec('DELETE FROM schema_migrations WHERE version>'+from);
+   db.exec('DROP TABLE rasgos_tags; DROP TABLE opciones_rasgos_concesiones;');
+   if(from===40)db.exec('DROP TABLE personajes_juramento; DROP TABLE personajes_ordenes;');
+   const before=personal.map(t=>JSON.stringify(db.prepare('SELECT * FROM '+t).all()));
+   const stored={...manifest,schemaVersion:from};
+   const archive={format:'gideon-pages-backup',version:1,manifest:stored,characters:[],database:bytesToBase64(new Uint8Array(await readFile(join(output,'catalogue.sqlite'))))};
+   assert.doesNotThrow(()=>validateArchive(archive,manifest));
+   const next=upgradeStoredDatabase(db,stored,manifest,copy);
+   assert.equal(next.schemaVersion,42);assert.equal(stored.schemaVersion,from);
+   for(let i=0;i<personal.length;i++)assert.equal(JSON.stringify(db.prepare('SELECT * FROM '+personal[i]).all()),before[i],personal[i]);
+   assert.equal(db.prepare('SELECT MAX(version) n FROM schema_migrations').get().n,42);
+   assert(db.prepare("SELECT 1 FROM sqlite_schema WHERE name='rasgos_tags'").get());
+   assert.deepEqual(db.prepare('PRAGMA foreign_key_check').all(),[]);
+  }finally{db.close();}
+ }
+ assert(!canUpgradeSchema(39,42));assert(!canUpgradeSchema(43,42));assert(!canUpgradeSchema(42,41));
+});
+
+test('una migración fallida revierte los cambios de la base',async()=>{
+ const {openDatabase}=await import('../sql/server.mjs'),{upgradeStoredDatabase}=await import('./dist/runtime/migrations.js');
+ const db=openDatabase(':memory:');try{
+  db.exec('DELETE FROM schema_migrations WHERE version>=41; DROP TABLE personajes_juramento; DROP TABLE personajes_ordenes;');
+  const before=JSON.stringify(db.prepare('SELECT * FROM personajes').all());
+  assert.throws(()=>upgradeStoredDatabase(db,{schemaVersion:40},{schemaVersion:42},{version:999}),/incompatible/);
+  assert.equal(db.prepare('SELECT MAX(version) n FROM schema_migrations').get().n,40);
+  assert(!db.prepare("SELECT 1 FROM sqlite_schema WHERE name='personajes_ordenes'").get());
+  assert.equal(JSON.stringify(db.prepare('SELECT * FROM personajes').all()),before);
+ }finally{db.close();}
 });
