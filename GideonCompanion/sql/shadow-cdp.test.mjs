@@ -39,7 +39,13 @@ test('Chrome: Oscuridad, opciones, Dotes, reserva y recarga', {timeout:60000},as
  const c=catalogue(db),shadow=c.clases.find(p=>p.nombre==='Senda de la Oscuridad'),q=c.preguntas_senda.find(q=>q.clase_id===shadow.id);
  const choose='[name=respuesta_senda_'+q.id+']';
  await click('#nav-create');await evaluate("document.querySelector('[name=nombre]').value='Sombra visual'");await select('[name=linaje_id]',c.linajes.find(l=>l.codigo==='hijos_del_sol').id);await click('#next');await select('[name=clase_id]',shadow.id);
+ assert.equal(await evaluate("document.querySelectorAll('[data-path-option]').length"),3);
+ assert.equal(await evaluate("document.querySelectorAll('.path-summary > p.hint').length"),0);
+ assert(!(await content('#wizard-body')).includes('Los requisitos del Dote Marcial se comprueban'));
+ assert(!(await content('.class-gameplay')).includes('Poder Tétrico'));
  await select(choose,q.opciones.find(o=>o.nombre.endsWith('Hechicería de las sombras')).id);
+ assert.deepEqual(await evaluate("[...document.querySelectorAll('[data-path-options] > li > ul > li')].map(n=>n.textContent)"),['Dote: Lanzador de Conjuros','Dote: Shadow Fueled Spells','Una Epifanía a elección.']);
+
  assert.equal(await evaluate("document.querySelectorAll('[data-technical]').length"),0);assert.equal(await evaluate("!!document.querySelector('[name=rasgo_epifania]')"),true);assert.equal(await evaluate("!!document.querySelector('[name=rasgo_herramienta]')"),false);assert.match(await content('.path-summary'),/Lanzador de Conjuros/);
  await wait("document.querySelector('[data-rule-ref=regla-spellweave-acumulacion-de-ne]')");
  await click('[data-rule-ref=regla-spellweave-acumulacion-de-ne]');
@@ -57,6 +63,7 @@ test('Chrome: Oscuridad, opciones, Dotes, reserva y recarga', {timeout:60000},as
  }
  await select('[name=rasgo_epifania]','');
  await select(choose,q.opciones.find(o=>o.nombre.endsWith('Acupuntura')).id);assert.equal(await evaluate("document.querySelectorAll('[data-technical]').length"),4);assert.match(await content('.path-summary'),/Acupuntura Sombría/);
+ assert.deepEqual(await evaluate("[...document.querySelectorAll('[data-path-options] > li > ul > li')].map(n=>n.textContent)"),['Dote: Acupuntura Sombría','Rasgo de Origen: Conocimiento Técnico']);
  await select(choose,q.opciones.find(o=>o.nombre.endsWith('Arma imbuida')).id);assert.equal(await evaluate("!!document.querySelector('[name=rasgo_epifania]')"),false);
  await evaluate("document.querySelectorAll('[data-technical]').forEach(e=>{e.value=25;e.dispatchEvent(new Event('input',{bubbles:true}));})");
  await click('#next');await click('#fill-attributes');await click('#next');await select('[name=dedicacion_id]',c.dedicaciones.find(d=>d.nombre==='Soldado').id);await select('[name=nacimiento_id]',c.nacimientos[0].id);await click('#next');

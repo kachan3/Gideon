@@ -17,7 +17,7 @@ const paths={
  'Senda del Berserker':['Berserker.jpg','Acumulás Ira al combatir y ante las heridas graves. Convertís esa Ira en daño y Vida Temporal; al entrar en Trance, el poder exige Maná y limita tus defensas.'],
  'Senda del Hierofante':['Hierophant.jpg','Elegís un Dogma y sostenés su Plegaria. Manifestás Intervenciones con Maná y Milagros con Maná y Omen.'],
  'Senda del Honor':['Honor.jpg','Tu Honor sostiene tus compromisos y capacidades. Elegís una Orden o el camino Herrante y podés preparar un Juramento para su futura progresión.'],
- 'Senda de la Oscuridad':['Silente.png','Recuperás Poder Tétrico según las sombras y el ocultamiento al inicio de tu turno. Usás Presteza para intervenir fuera de turno y elegís Dotes de hechicería, arma imbuida o Acupuntura.'],
+ 'Senda de la Oscuridad':['Silente.png','Dominás artes ocultas que te permiten actuar con sutileza, engaño o fuerza. Podés desarrollar un espía, un hechicero o un combatiente de técnicas prohibidas.'],
  'Senda del Valor':['Valor.jpg','Combinás ataques con Danza de Golpes, resistís el Miedo con Nervios de Acero y elegís un Dote Marcial con Entrenamiento Superior.']
 };
 export function flowGuide(){

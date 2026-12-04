@@ -28,9 +28,7 @@
   "elecciones": [
     "Elegí Hechicería, Arma imbuida o Acupuntura."
   ],
-  "notas": [
-    "Olvido: 20 + 2d10 inicial, más 3 por cada XP invertida en Dotes Sombra. Las concesiones iniciales no generan XP invertida."
-  ],
+  "notas": [],
   "catalogo_dotes": [
     {
       "nombre": "Blade in the Dark",
