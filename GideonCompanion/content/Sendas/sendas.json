@@ -28,7 +28,7 @@
       "dotes": [
         {
           "nombre": "Lanzador de Conjuros",
-          "descripcion": "Podés lanzar conjuros mediante Spellcasting Modular. Al obtener este dote, elegí una Epifanía que abra tu repertorio inicial de efectos, trucos y místicas.\n\nTambién pueden obtenerlo personajes de otras Sendas. Si ya recibiste una capacidad equivalente, este acceso no genera XP inicial ni una concesión adicional."
+          "descripcion": "Podés lanzar conjuros mediante Spellcasting Modular. Al obtener este dote, elegí una Epifanía que abra tu repertorio inicial de efectos, trucos y místicas.\n\nLas reglas de lanzamiento se consultan desde estas referencias:\n\n[[regla-spellweave-acumulacion-de-ne|Spellweave: tiradas y acumulación de NE]]\n\n[[regla-coste-en-acciones-de-spellweave|Acciones de canalización]]\n\n[[regla-calculo-de-pl-total-y-coste-de-mana|PL total y gasto de Maná]]\n\n[[regla-fallo-en-spellweave-capacidad-de-salvamento|Fallos y salvamento]]"
         },
         {
           "nombre": "La Herramienta Correcta",

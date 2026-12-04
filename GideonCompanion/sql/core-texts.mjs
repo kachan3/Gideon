@@ -248,6 +248,9 @@ export function coreTexts(db) {
     const d=find(file), s=section(d,pattern);
     if(s) add(kind,name,s.body,d,[],true);
   }
+  // Spellweave includes its subordinate procedure: keep the source section intact.
+  const weave=section(magic,/^Spellweave.*Acumulación de NE$/);
+  if(weave)add('regla','Spellweave — Acumulación de NE',weave.body,magic,[],true);
   const venom=find('Reglas_de_Venenos_y_Antidotos');
   const resistant=venom.rows.find(r=>r.name==='Resistente al Veneno');
   if(resistant) add('rasgo','Resistencia al veneno para dríades',textRow(resistant),venom);

@@ -1,5 +1,15 @@
 # Lanzador de Conjuros
 
-Otorga acceso pleno a las reglas de **Spellcasting Modular** (§13.6). Sin este dote, un personaje **no puede lanzar conjuros**. Al obtener este dote, el personaje debe elegir una **Epifanía** (ver [Epifanía Original](../Senda_Arcanista/Arcanista_01_Habilidades_Insignia.md)). La acción asociada se consulta en [Denme Algo de Tiempo](../Accion_Denme_Algo_de_Tiempo.md).
+Podés lanzar conjuros mediante Spellcasting Modular. Al obtener este dote, elegí una Epifanía que abra tu repertorio inicial de efectos, trucos y místicas.
 
-> El acceso a Spellcasting Modular forma parte de **Herencia Arcana**. Si otra fuente concede una capacidad equivalente, no genera XP inicial ni una concesión adicional.
+Las reglas de lanzamiento se consultan desde estas referencias:
+
+[[regla-spellweave-acumulacion-de-ne|Spellweave: tiradas y acumulación de NE]]
+
+[[regla-coste-en-acciones-de-spellweave|Acciones de canalización]]
+
+[[regla-calculo-de-pl-total-y-coste-de-mana|PL total y gasto de Maná]]
+
+[[regla-fallo-en-spellweave-capacidad-de-salvamento|Fallos y salvamento]]
+
+La acción asociada está en [Denme Algo de Tiempo](../Accion_Denme_Algo_de_Tiempo.md). Las reglas completas están en [Spellcasting Modular](../../10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md#136-spellcasting-modular).

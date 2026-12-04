@@ -39,3 +39,17 @@ test('el Core restaura el catálogo sin cambiar las fichas y mantiene referencia
     assert.deepEqual(all('PRAGMA foreign_key_check'),[]);
   } finally {db.close();}
 });
+
+
+test('Lanzador referencia las reglas originales de Spellweave, acciones, Maná y fallos',()=>{
+ const db=openDatabase(':memory:');try{
+  const feat=db.prepare("SELECT descripcion FROM dotes WHERE nombre='Lanzador de Conjuros'").get().descripcion;
+  assert(!/otras Sendas|capacidad equivalente|concesión adicional/.test(feat));
+  const match=referenceMatcher(db.prepare('SELECT * FROM alias_reglas').all()),resolved=match(feat);
+  const refs=[...resolved.matchAll(referencePattern)].map(r=>r[1]);
+  assert.deepEqual(refs,['regla-spellweave-acumulacion-de-ne','regla-coste-en-acciones-de-spellweave','regla-calculo-de-pl-total-y-coste-de-mana','regla-fallo-en-spellweave-capacidad-de-salvamento']);
+  const weave=db.prepare("SELECT texto FROM reglas_atomicas WHERE id='regla-spellweave-acumulacion-de-ne'").get().texto;
+  assert.match(weave,/Los NE obtenidos se acumulan/);assert.match(weave,/PL total/);
+  assert(!feat.includes('Los NE obtenidos se acumulan'));assert(!feat.includes('2 PA'));
+ }finally{db.close();}
+});
