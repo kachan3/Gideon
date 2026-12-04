@@ -23,7 +23,8 @@ export function pathSummary(c,d){
  const traits=(c.clases_rasgos??[]).filter(r=>r.clase_id===path.id&&r.es_insignia);
  const progression=(c.clases_rasgos??[]).filter(r=>r.clase_id===path.id&&!r.es_insignia);
  const grants=[...selectedPathFeats(c,d)].map(id=>c.dotes.find(d=>d.id===id)).filter(Boolean);
- const grantedTraits=[...selectedPathTraits(c,d)].map(id=>c.rasgos.find(r=>r.id===id)).filter(Boolean);
+ // Conocimiento Técnico uses its dedicated allocation editor below the summary.
+ const grantedTraits=[...selectedPathTraits(c,d)].map(id=>c.rasgos.find(r=>r.id===id)).filter(r=>r&&r.nombre!=='Conocimiento Técnico');
  const origin=(c.clases_origen??[]).find(o=>o.clase_id===path.id);
  const choices=origin?JSON.parse(origin.elecciones):[],notes=origin?JSON.parse(origin.notas):[];
  const combinations=combinationList(c,path.id,d.elecciones_senda);

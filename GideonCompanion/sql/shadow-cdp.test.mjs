@@ -65,6 +65,9 @@ test('Chrome: Oscuridad, opciones, Dotes, reserva y recarga', {timeout:60000},as
  await select(choose,q.opciones.find(o=>o.nombre.endsWith('Acupuntura')).id);assert.equal(await evaluate("document.querySelectorAll('[data-technical]').length"),4);assert.match(await content('.path-summary'),/Acupuntura Sombría/);
  assert.deepEqual(await evaluate("[...document.querySelectorAll('[data-path-options] > li > ul > li')].map(n=>n.textContent)"),['Dote: Acupuntura Sombría','Rasgo de Origen: Conocimiento Técnico']);
  await select(choose,q.opciones.find(o=>o.nombre.endsWith('Arma imbuida')).id);assert.equal(await evaluate("!!document.querySelector('[name=rasgo_epifania]')"),false);
+ assert.equal(await evaluate("[...document.querySelectorAll('.path-summary summary')].some(el=>el.textContent.includes('Conocimiento Técnico'))"),false);
+ assert.equal(await evaluate("document.querySelectorAll('[data-technical-choices]').length"),1);
+ assert.equal(await evaluate("document.querySelectorAll('[data-technical]').length"),4);
  await evaluate("document.querySelectorAll('[data-technical]').forEach(e=>{e.value=25;e.dispatchEvent(new Event('input',{bubbles:true}));})");
  await click('#next');await click('#fill-attributes');await click('#next');await select('[name=dedicacion_id]',c.dedicaciones.find(d=>d.nombre==='Soldado').id);await select('[name=nacimiento_id]',c.nacimientos[0].id);await click('#next');
  const skills=c.skills.filter(s=>s.tipo==='Habilidad'&&s.combate);for(let i=0;i<4;i++)await select('[data-combat-slot="'+[20,15,10,5][i]+'"]',skills[i].id);
