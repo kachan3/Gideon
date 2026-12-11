@@ -93,6 +93,8 @@ El catálogo suma diez objetos mundanos: mochila, cuerda de 10 m, yesquero, mant
 
 ## Reglas de mesa y Entrenamiento
 
+Los cinco Combos se cargan desde `10_Reglas/Combos.md` y sus fichas en `20_Contenido/Dotes/`, tanto para Honor como para Entrenamiento Superior de Valor y el catálogo de adquisiciones. Golpe Insistente, Multi Ataque, Golpe Poderoso y Danza Dragón cuestan 2 XP; sus concesiones iniciales siguen siendo gratuitas. Cada Combo adquirido o concedido muestra su acción, con 1 Stamina y el coste de PA correspondiente (2–3 PA en Golpe Poderoso). La corrección 043 conserva IDs, personajes, elecciones, equipo e historial; las bases anteriores reciben una copia `.before-combos.bak` antes de aplicarla. Golpe Dual conserva sus requisitos de DWE y Dual Wielding 85%.
+
 La solapa Reglas de mesa lee los módulos enlazados por `10_Reglas/Index.md` en el proyecto que contiene el Companion. Requiere conservar la estructura del repositorio al mover la aplicación. Los apartados de combate de la ficha abren el procedimiento escrito.
 
 La migración 024 conserva el historial. Los fallos registran marcas únicas y las heridas graves marcan Vitalidad. Una sesión cuesta 1 XP, admite cinco habilidades y dos atributos, y permite asegurar una mejora fallida por 1 XP adicional. Los incrementos se reflejan en las habilidades, sus hijas y el peso personal. Los modificadores circunstanciales, la gestión de rondas, los tratamientos y las excepciones de la escena se resuelven con la mesa.

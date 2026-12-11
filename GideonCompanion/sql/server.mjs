@@ -247,6 +247,9 @@ export function openDatabase(path=resolve(SQL,'gideon_companion.db')) {
   if(path!==':memory:'&&!one(db,'SELECT 1 FROM schema_migrations WHERE version=42')){
     const backup=path+'.before-shadow-origin-2026-12-03.bak';if(!existsSync(backup))db.prepare('VACUUM INTO ?').run(backup);
   }
+  if(path!==':memory:'&&!one(db,'SELECT 1 FROM schema_migrations WHERE version=43')){
+    const backup=path+'.before-combos.bak';if(!existsSync(backup))db.prepare('VACUUM INTO ?').run(backup);
+  }
   transaction(db,()=>{
     if(!one(db,'SELECT 1 FROM schema_migrations WHERE version=40'))migrateBerserker(db);
     ensureOrders(db);

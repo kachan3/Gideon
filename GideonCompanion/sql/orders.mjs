@@ -1,12 +1,14 @@
 import {readFileSync} from 'node:fs';
 import {randomInt} from 'node:crypto';
 import {playerText} from '../js/player-text.js';
+import {comboDefinitions,ensureCombos} from './combos.mjs';
 const content=JSON.parse(readFileSync(new URL('../content/Ordenes/ordenes.json',import.meta.url),'utf8'));
+content.combos=comboDefinitions;
 export const orderContent=content;
 const one=(db,sql,...args)=>db.prepare(sql).get(...args);
 const honorClass=db=>one(db,"SELECT id FROM clases WHERE nombre='Senda del Honor'")?.id;
 const hasHonor=(db,id)=>Boolean(one(db,'SELECT 1 FROM personajes_clases WHERE personaje_id=? AND clase_id=?',id,honorClass(db)));
-const combos=['Golpe Insistente','Multi Ataque','Golpe Poderoso','Danza Dragón','Golpe Dual'];
+const combos=comboDefinitions.map(c=>c.nombre);
 
 export function ensureOrders(db){
  db.exec(`CREATE TABLE IF NOT EXISTS personajes_ordenes(
@@ -18,9 +20,7 @@ export function ensureOrders(db){
  if(!one(db,"SELECT id FROM dotes WHERE nombre='Luchador de Escudo'"))
   db.prepare("INSERT INTO dotes(nombre,tipo,costo_xp,solo_concesion_inicial,descripcion) VALUES('Luchador de Escudo','Marcial',0,1,?)")
    .run('Dote inicial concedido por la Gran Orden Armada de Tolfan.');
- for(const combo of content.combos)if(!one(db,'SELECT id FROM dotes WHERE nombre=?',combo.nombre))
-  db.prepare("INSERT INTO dotes(nombre,tipo,costo_xp,solo_concesion_inicial,descripcion) VALUES(?,'Marcial',0,1,?)")
-   .run(combo.nombre,'Cada ejecución cuesta 1 Stamina. '+playerText(combo.descripcion).replace(/\*\*|`/g,''));
+ ensureCombos(db);
  db.prepare('INSERT OR IGNORE INTO schema_migrations(version) VALUES(41)').run();
 }
 export function orderCatalogue(db){

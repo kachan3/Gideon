@@ -1,4 +1,5 @@
 import {exportPlayerCopy} from '../sql/player-copy.mjs';
+import {comboDefinitions} from '../sql/combos.mjs';
 import {pathContent} from '../sql/paths.mjs';
 import {mkdir,readFile,writeFile,copyFile,readdir,access} from 'node:fs/promises';
 import {resolve,dirname,join} from 'node:path';
@@ -61,6 +62,7 @@ export async function build(){
  for(const e of await readdir(join(base,'sql'))){
   if(!e.endsWith('.mjs')||/\.test\.|character-token|check-market|init_and|http-fixture|update-weapons/.test(e))continue;
   let code=await readFile(join(base,'sql',e),'utf8');
+  if(e==='combos.mjs')code=code.replace(/const index=[\s\S]+?(?=export function ensureCombos)/,'export const comboDefinitions='+JSON.stringify(comboDefinitions)+';\n\n');
   if(e==='rulebook.mjs')code='export const rulebook='+JSON.stringify(rulebook)+';\nexport function updateGenericActions(){throw Error("El catálogo se actualiza al generar el sitio.");}\n';
   code=code.replaceAll(/from 'node:([a-z]+)'/g,(_,name)=>`from '../../runtime/${name}.js'`);
   code=code.replaceAll('import.meta.dirname',"new URL('.',import.meta.url).pathname");

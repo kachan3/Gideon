@@ -53,6 +53,11 @@ test('el motor publicado crea fichas con las mismas reglas, sin un servidor HTTP
   const {makeServer}=await import('./dist/engine/sql/server.mjs');const handler=makeServer(db,{catalogueToken:'',dmToken:'local-test'});
   async function request(path,method='GET',body,token){let status,result;await handler.handle({url:'/api/'+path,method,headers:{authorization:token?'Bearer '+token:''},socket:{remoteAddress:'test'},async *[Symbol.asyncIterator](){if(body)yield JSON.stringify(body);}},{writeHead(s){status=s;},end(text){result=JSON.parse(text);}});assert(status<400,JSON.stringify(result));return result;}
   const c=await request('catalogo'),attrs=c.skills.filter(s=>s.tipo==='Atributo').sort((a,b)=>ATTRIBUTE_ORDER.indexOf(a.nombre)-ATTRIBUTE_ORDER.indexOf(b.nombre));
+  const martial=c.elecciones_rasgos.find(e=>e.codigo==='entrenamiento_superior');
+  for(const name of ['Golpe Insistente','Multi Ataque','Golpe Poderoso','Danza Dragón']){
+   assert(martial.opciones.some(o=>o.nombre===name),name);
+   assert.equal(c.dotes.find(d=>d.nombre===name).costo_xp,2);
+  }
   const draft={nombre:'Visitante de Pages',linaje_id:c.linajes[0].id,clase_id:c.clases.find(s=>s.nombre==='Senda del Berserker').id,dedicacion_id:c.dedicaciones[0].id,nacimiento_id:c.nacimientos[0].id,atributos:Object.fromEntries(attrs.map((a,i)=>[a.id,FIXED_VALUES[i]])),pools:{}};
   c.skills.filter(s=>s.tipo==='Habilidad'&&s.combate).slice(0,4).forEach((s,i)=>draft.pools[s.id]=[20,15,10,5][i]);c.skills.filter(s=>s.tipo==='Habilidad'&&!s.combate).slice(0,3).forEach((s,i)=>draft.pools[s.id]=[20,20,10][i]);
   const created=await request('personajes','POST',draft);assert.equal(created.nombre,draft.nombre);assert.match(created.token_acceso,/^PJ_/);
@@ -62,25 +67,28 @@ test('el motor publicado crea fichas con las mismas reglas, sin un servidor HTTP
 });
 
 
-test('guardados 40 y 41 migran a 42 sin reemplazar fichas, accesos, XP ni equipo',async()=>{
+test('guardados 40, 41 y 42 reciben los Combos sin reemplazar fichas, accesos, XP ni equipo',async()=>{
  const {openDatabase}=await import('../sql/server.mjs');
  const {upgradeStoredDatabase}=await import('./dist/runtime/migrations.js');
  const manifest=JSON.parse(await readFile(join(output,'catalogue-manifest.json'),'utf8'));
  const copy=JSON.parse(await readFile(join(output,'player-copy.json'),'utf8'));
  const personal=['personajes','personajes_accesos','personajes_skills','progresion','inventario','personajes_elecciones_rasgos'];
- for(const from of [40,41]){
+ for(const from of [40,41,42]){
   const db=openDatabase(':memory:');try{
    db.exec('DELETE FROM schema_migrations WHERE version>'+from);
-   db.exec('DROP TABLE rasgos_tags; DROP TABLE opciones_rasgos_concesiones;');
+   if(from<42)db.exec('DROP TABLE rasgos_tags; DROP TABLE opciones_rasgos_concesiones;');
    if(from===40)db.exec('DROP TABLE personajes_juramento; DROP TABLE personajes_ordenes;');
+   db.exec("UPDATE dotes SET solo_concesion_inicial=1,costo_xp=0 WHERE nombre IN ('Golpe Insistente','Multi Ataque','Golpe Poderoso','Danza Dragón'); DELETE FROM dotes_acciones WHERE dote_id IN (SELECT id FROM dotes WHERE nombre IN ('Golpe Insistente','Multi Ataque','Golpe Poderoso','Danza Dragón'));");
    const before=personal.map(t=>JSON.stringify(db.prepare('SELECT * FROM '+t).all()));
    const stored={...manifest,schemaVersion:from};
    const archive={format:'gideon-pages-backup',version:1,manifest:stored,characters:[],database:bytesToBase64(new Uint8Array(await readFile(join(output,'catalogue.sqlite'))))};
    assert.doesNotThrow(()=>validateArchive(archive,manifest));
    const next=upgradeStoredDatabase(db,stored,manifest,copy);
-   assert.equal(next.schemaVersion,42);assert.equal(stored.schemaVersion,from);
+   assert.equal(next.schemaVersion,43);assert.equal(stored.schemaVersion,from);
    for(let i=0;i<personal.length;i++)assert.equal(JSON.stringify(db.prepare('SELECT * FROM '+personal[i]).all()),before[i],personal[i]);
-   assert.equal(db.prepare('SELECT MAX(version) n FROM schema_migrations').get().n,42);
+   assert.equal(db.prepare('SELECT MAX(version) n FROM schema_migrations').get().n,43);
+   const combos=db.prepare("SELECT d.costo_xp,d.solo_concesion_inicial,a.coste_stamina FROM dotes d JOIN dotes_acciones da ON da.dote_id=d.id JOIN acciones a ON a.id=da.accion_id WHERE d.nombre IN ('Golpe Insistente','Multi Ataque','Golpe Poderoso','Danza Dragón')").all();
+   assert.equal(combos.length,4);assert(combos.every(c=>c.costo_xp===2&&c.solo_concesion_inicial===0&&c.coste_stamina===1));
    assert(db.prepare("SELECT 1 FROM sqlite_schema WHERE name='rasgos_tags'").get());
    assert.deepEqual(db.prepare('PRAGMA foreign_key_check').all(),[]);
   }finally{db.close();}
