@@ -47,6 +47,8 @@ try{
  for(const [name,features] of reviewedPaths){
   await page.locator('[name=clase_id]').selectOption({label:name});
   const summary=page.locator('.path-summary');await summary.locator('h3').filter({hasText:name}).waitFor();
+  if(name==='Senda del Valor')for(const combo of ['Golpe Insistente','Multi Ataque','Golpe Poderoso','Danza Dragón'])
+   assert.equal(await page.locator('[name=rasgo_entrenamiento_superior] option').filter({hasText:combo}).count(),1,'Combo inicial de Valor: '+combo);
   const text=await summary.textContent();
   for(const feature of features)assert(text.includes(feature),name+': '+feature);
   assert(!/ESQUELETO|Hassan|\.md\b|placeholder|pendiente de ratific|versiones heredadas|Mecánicas completas/i.test(text),name);
@@ -90,7 +92,7 @@ try{
   const lib=await import(new URL('runtime/library.js',location.href)),library=await lib.openLibrary(),scope=new URL('.',location.href).pathname;
   const saved=await lib.readCollection(library,localStorage.getItem('gideon.pages.active:'+scope));library.close();return {schema:saved.manifest.schemaVersion,characters:saved.characters};
  });
- assert.equal(upgraded.schema,42);assert.deepEqual(upgraded.characters,oldCharacters);
+ assert.equal(upgraded.schema,43);assert.deepEqual(upgraded.characters,oldCharacters);
 
  const downloading=page.waitForEvent('download');downloading.catch(()=>{});
  await page.getByRole('button',{name:'Descargar copia',exact:true}).click({timeout:10000});
