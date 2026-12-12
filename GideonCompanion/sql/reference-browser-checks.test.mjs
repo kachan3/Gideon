@@ -30,7 +30,7 @@ export async function checkSelectiveReferences(page) {
   assert.equal(await root.locator('b,script').count(),0,'Source HTML remains escaped');
   const ref=root.locator('[data-rule-ref]').first(),card=page.locator('#reference-preview');
   await ref.hover();await card.waitFor();
-  assert.equal(await card.locator(':scope > strong').textContent(),'Aturdimiento');
+  assert.equal(await card.locator('.content-heading h4').textContent(),'Aturdimiento');
   await page.waitForFunction(()=>getComputedStyle(document.querySelector('#reference-preview')).opacity==='1');
   await card.hover();assert(await card.isVisible());
   await page.mouse.move(0,0);await card.waitFor({state:'hidden'});

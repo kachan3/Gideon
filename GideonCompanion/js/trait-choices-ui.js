@@ -1,10 +1,9 @@
+import {contentCard} from './content.js';
 import {selectedPathFeats} from './path-grants.js';
 import {creationSkills} from './creation-rules.js';
 import {lineageBonuses} from './lineage-rules.js';
 import {creationTraitModifiers,originTraits} from './trait-rules.js';
 import {professionGuarantees} from './profession-rules.js';
-import {playerText} from './player-text.js';
-import {markup} from './rulebook.js';
 import {epiphanyDetails} from './class-guide.js';
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function martialRequirements(c,option){
@@ -28,7 +27,7 @@ function field(e,value,{planning=false}={}){return `<div class="trait-choice" da
 function choiceDescription(e,option){
  if(!option)return '';
  if(e.tipo==='Epifania')return epiphanyDetails({...option,id:option.referencia_id??option.id},{open:true,initial:true});
- return markup({id:'eleccion-'+e.codigo,texto:playerText(option.descripcion)})+(option.requisitos_texto?`<p class="hint" data-martial-requirements>Requiere: ${esc(option.requisitos_texto)}</p>`:'');
+ return contentCard(option,{type:e.tipo==='Marcial'?'Dote':'Contenido',open:true})+(option.requisitos_texto?`<p class="hint" data-martial-requirements>Requiere: ${esc(option.requisitos_texto)}</p>`:'');
 }
 export function creationTraitChoices(c,d,{review=false,phase='all'}={}){
  const choices=initialTraitChoices(c,d);if(!choices.length)return '';

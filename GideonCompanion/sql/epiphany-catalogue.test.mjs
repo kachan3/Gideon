@@ -15,8 +15,8 @@ test('las fichas y todas las elecciones reflejan costes, efectos y escalados del
   const definition=traitChoiceCatalogue(db).find(e=>e.tipo==='Epifania'),option=definition.opciones.find(o=>o.referencia_id===ep.id);
   const draft={clase_id:c.clases.find(s=>s.nombre==='Senda del Arcanista').id,atributos:{},pools:{},elecciones_rasgos:{epifania:option.id}};
   const previews=[epiphanyDetails(updated,{open:true}),creationTraitChoices(c,draft),traitChoicesSheet({elecciones_rasgos:[{...definition,valor:option.id}]})];
-  for(const html of previews){assert.match(html,/7 PL/);assert.match(html,/9 XP/);assert.match(html,/Efecto actualizado desde SQL/);assert.match(html,/Escalado actualizado desde SQL/);assert.match(html,/epiphany-facts/);}
-  assert.match(previews[1],/Sin gasto de XP/);
+  for(const html of previews){assert.match(html,/7 PL/);assert.match(html,/9 XP/);assert.match(html,/Efecto actualizado desde SQL/);assert.match(html,/Escalado actualizado desde SQL/);assert.match(html,/content-facts/);}
+  assert.match(previews[1],/Inicial/);
   assert(updated.trucos.length);assert(updated.misticas.length);
   const unsafe=epiphanyDetails({...updated,nombre:'<img onerror=alert(1)>',efectos:[{...updated.efectos[0],componentes:'<script>alert(1)</script>'}]});
   assert(!unsafe.includes('<img onerror'));assert(!unsafe.includes('<script>'));

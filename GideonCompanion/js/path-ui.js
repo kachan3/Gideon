@@ -1,9 +1,9 @@
 import {selectedPathFeats,selectedPathTraits} from './path-grants.js';
-import {playerDescription} from './player-text.js';
+import {contentCard} from './content.js';
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const xpLabel=i=>i.nombre==='As Marcial'?' XP en dotes de Valor':' XP dedicadas';
 function traitList(items){
- return items.map(i=>'<details class="list-item"><summary>'+esc(i.nombre)+(i.etiquetas?.includes('Origen')?' · Rasgo de Origen':'')+(i.xp_requerida>0?' · '+i.xp_requerida+xpLabel(i):'')+'</summary>'+playerDescription(i.descripcion)+'</details>').join('');
+ return items.map(i=>contentCard(i,{type:i.contenido?.tipo??'Rasgo',classes:'list-item',status:i.etiquetas?.includes('Origen')?'Rasgo de Origen':'',facts:i.xp_requerida>0?[['Progresión',i.xp_requerida+xpLabel(i)]]:[]})).join('');
 }
 function combinationList(c,pathId,answers={}){
  const options=(c.preguntas_senda??[]).filter(q=>q.clase_id===pathId&&q.es_insignia).flatMap(q=>{const selected=q.opciones.find(o=>o.id===answers[q.id]);return selected?[selected]:q.opciones;}).filter(o=>o.dote_ids?.length||o.rasgo_ids?.length);
@@ -41,9 +41,6 @@ export function pathTraitsSheet(p){
  return '<section class="panel" data-path-traits><h2>Rasgos de Senda</h2><p class="hint">La XP dedicada es la invertida en elementos de esa Senda. Al alcanzar la XP requerida recibís el rasgo automáticamente, sin coste adicional.</p>'+
  p.sendas.map(s=>{
   const traits=p.rasgos_senda.filter(r=>r.clase_id===s.id),xp=p.pools.find(x=>x.clase_id===s.id)?.xp_invertida??0;
-  return '<h3>'+esc(s.nombre)+' · '+xp+' XP dedicadas</h3>'+traits.map(r=>
-   '<details class="list-item" data-path-trait="'+r.id+'"><summary>'+esc(r.nombre)+' · '+
-   (r.es_insignia?'Inicial':r.xp_requerida+xpLabel(r))+' <span class="tag">'+(r.activo?'Disponible':'Bloqueado')+'</span></summary>'+
-   playerDescription(r.descripcion)+(r.es_insignia?'':'<p>Progreso: '+r.xp_dedicada+' / '+r.xp_requerida+xpLabel(r)+'.</p>')+'</details>').join('');
+  return '<h3>'+esc(s.nombre)+' · '+xp+' XP dedicadas</h3>'+traits.map(r=>contentCard(r,{type:'Rasgo',classes:'list-item',attributes:{'data-path-trait':r.id},status:r.activo?'Disponible':'Bloqueado',facts:[['Progresión',r.es_insignia?'Inicial':r.xp_requerida+xpLabel(r)],...(!r.es_insignia?[['Progreso',r.xp_dedicada+' / '+r.xp_requerida+xpLabel(r)]]:[])]})).join('');
  }).join('')+'</section>';
 }

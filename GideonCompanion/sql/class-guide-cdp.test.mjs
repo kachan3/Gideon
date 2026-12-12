@@ -42,7 +42,7 @@ test('Chrome: clases ilustradas, Epifanías, recomendaciones, creación y recarg
  for(const path of c.clases){await select('[name=clase_id]',path.id);assert((await content('.path-summary')).includes(path.nombre));}
  await select('[name=clase_id]',arcanist.id);
  await wait("[...document.querySelectorAll('.class-card img')].every(i=>i.complete&&i.naturalWidth>0)");
- assert.equal(await evaluate("document.querySelectorAll('.flow-grid dt').length"),6);
+ assert.equal(await evaluate("document.querySelectorAll('.flow-grid > .content-card').length"),6);
  await call('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true},sessionId);assert(await evaluate('document.documentElement.scrollWidth<=innerWidth'));
  await select('[name=rasgo_herramienta]','Bastón');await select('[name=rasgo_artefacto]','Blunderblaze');
  for(const [name,flow,effect] of [['Telekinesis','Gelmir','Empujón'],['Sintonía con la Llama','Ignamor','Combustión'],['Emaptomancia','Ivganny','Miedo'],['Virtud Anima','Naial','Anhelo'],['Memento Mori','Yrgrammar','Force Decay'],['Primera Paradoja','Cronibor','Ralentizar'],['Eyes for the Ages / Ojos para las Eras','Cronibor','Predicción']]){
@@ -64,7 +64,7 @@ test('Chrome: clases ilustradas, Epifanías, recomendaciones, creación y recarg
  // Reload the authenticated in-memory character and inspect its granted repertoire.
  await call('Page.reload',{},sessionId);await wait("document.querySelector('[data-arcanist-guide]')");
  assert.match(await content('[data-arcanist-guide]'),/Force Decay/);assert.match(await content('[data-arcanist-guide]'),/Roting Touch/);
- assert.equal(await evaluate("document.querySelectorAll('[data-arcanist-guide] .flow-grid dt').length"),6);
+ assert.equal(await evaluate("document.querySelectorAll('[data-arcanist-guide] .flow-grid > .content-card').length"),6);
  await evaluate("document.querySelector('[data-arcanist-guide] .epiphany-detail').open=true");
  assert(await evaluate('document.documentElement.scrollWidth<=innerWidth'),JSON.stringify(await evaluate("[...document.querySelectorAll('body *')].filter(e=>e.getBoundingClientRect().right>innerWidth).map(e=>({tag:e.tagName,cl:e.className,width:e.getBoundingClientRect().width,text:e.textContent.slice(0,100)})).slice(0,20)")));
  assert.deepEqual(errors,[]);

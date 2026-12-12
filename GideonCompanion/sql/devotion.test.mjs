@@ -26,7 +26,7 @@ test('catálogo devocional completo, fuentes precisas e identidades estables sin
    const html=devotionSheet(p),preview=creationPathChoices(c,draft);
    assert.equal((html.match(/data-devotion-capacity=/g)??[]).length,4);
    assert(!traitSheet(p,c).includes(option.nombre),'el Dogma tiene una sola sección en la ficha');
-   assert(preview.includes('devotion-costs'));assert(!html.includes('Opciones de grados superiores'));
+   assert(preview.includes('content-summary-facts'));assert(!html.includes('Opciones de grados superiores'));
    for(const a of [...option.repertorio.intervenciones,...option.repertorio.milagros].filter(a=>a.acceso!=='Inicial')){
     assert(!p.acciones.some(granted=>granted.id===a.id));assert(preview.includes(a.nombre));
    }

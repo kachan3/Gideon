@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {spawn} from 'node:child_process';
-import {mkdtempSync} from 'node:fs';
+import {mkdtempSync,writeFileSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {openDatabase,makeServer,catalogue,transaction,createCharacter} from './server.mjs';
@@ -71,5 +71,11 @@ test('Chrome: consulta por Dogma, tarjetas accesibles y ficha devocional en escr
  assert(await evaluate("document.querySelector('[data-devotion-sheet] .devotion-card').open"));
  await call('Page.reload',{},sessionId);await wait("document.querySelector('[data-devotion-sheet] .devotion-card')");
  assert.equal(await evaluate("document.querySelectorAll('[data-devotion-sheet] .devotion-card').length"),4);
+ if(process.env.GIDEON_CONTENT_SCREENSHOT){
+  await call('Emulation.setDeviceMetricsOverride',{width:1365,height:1000,deviceScaleFactor:1,mobile:false},sessionId);
+  await evaluate("document.querySelectorAll('[data-devotion-sheet] .devotion-card').forEach(e=>e.open=true);document.querySelector('[data-devotion-sheet]').scrollIntoView()");
+  const screenshot=await call('Page.captureScreenshot',{format:'png',captureBeyondViewport:false},sessionId);
+  writeFileSync(process.env.GIDEON_CONTENT_SCREENSHOT,Buffer.from(screenshot.data,'base64'));
+ }
  assert.deepEqual(errors,[]);
 });

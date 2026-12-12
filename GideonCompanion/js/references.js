@@ -1,4 +1,5 @@
 import {referenceMatcher,referencePattern,unmark} from './reference-format.js';
+import {contentCard} from './content.js';
 
 export function installReferences(data) {
   const rules=new Map(data.reglas.map(r=>[r.id,r]));
@@ -102,10 +103,10 @@ export function installReferences(data) {
       const host=ref.closest('dialog[open]')??document.body;
       if(card.parentNode!==host) host.append(card);
     }
-    const heading=document.createElement('strong'),body=document.createElement('div');
-    heading.textContent=entry.nombre;body.textContent=entry.texto;
-    if(body.firstChild)renderText(body.firstChild,match(entry.texto));
-    card.replaceChildren(heading,body);
+    card.innerHTML=contentCard({id:entry.id,nombre:entry.nombre,descripcion:entry.texto},{type:'Regla',collapsible:false});
+    const walker=document.createTreeWalker(card,NodeFilter.SHOW_TEXT),nodes=[];
+    while(walker.nextNode())nodes.push(walker.currentNode);
+    for(const node of nodes)if(node.parentElement&&!node.parentElement.closest('code,pre'))renderText(node,match(node.data));
     card.scrollTop=0;
     card.hidden=false;
     if(!nested)position(ref);

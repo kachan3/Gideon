@@ -24,6 +24,16 @@ La migración 018 conserva las fichas anteriores y deja sus tokens iniciales en 
 
 ## SQLite y migración
 
+### Componente de diseño: Contenido
+
+**Contenido** es la presentación común de Rasgos, habilidades, Dotes, acciones, efectos mágicos, Trucos, Místicas, Milagros, Plegarias e Intervenciones; se extiende a Epifanías, componentes mágicos y capacidades del Juramento.
+
+`sql/contents.mjs` proyecta los registros y relaciones de SQLite al campo `contenido` de cada elemento de la API. Incluye identidad, nombre, tipo, etiquetas, costes, requisitos, activación, alcance, duración, efecto y escalado cuando existen. Los textos y requisitos se leen de SQL en cada consulta; no se consultan archivos del Core ni se mantienen descripciones de capacidades en el front end.
+
+`js/content.js` y `css/content.css` representan ese contrato con una cabecera común, etiquetas, datos, requisitos, texto de efecto y secciones adicionales. Las tarjetas pueden estar abiertas o plegadas; los controles de tirar, adquirir, invertir o usar conservan sus operaciones. No se inventan valores para campos ausentes. El modelo es de lectura y no cambia fichas, concesiones, XP ni inventarios.
+
+La jerarquía visual toma como referencia las entradas de Archives of Nethys PF2; el contenido y las reglas son los de Gideon. El mismo componente se usa en creación, ficha, Spellcasting y referencias emergentes. Las Epifanías contienen tarjetas de sus efectos, Trucos y Místicas, y conservan su texto completo en un desplegable.
+
 ### Repertorio del Hierofante
 
 El selector de Dogma y la sección **Devoción** de la ficha muestran Plegarias, Intervenciones y Milagros en tarjetas desplegables, con sus costes visibles. Las Plegarias incluyen activación, tirada y duración. El Dogma se muestra una sola vez en la ficha.

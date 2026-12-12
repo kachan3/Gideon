@@ -1,4 +1,4 @@
-import {markup} from './rulebook.js';
+import {contentCard} from './content.js';
 import {dogmaPreview,devotionGroups,devotionRules,isManifestation} from './devotion-ui.js';
 const esc = value => String(value ?? '').replace(/[&<>"']/g,
   c => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'})[c]);
@@ -44,13 +44,13 @@ export function devotionSheet(character) {
   if (!questions.length && !prayers.length && !actions.length) return '';
   const choices = questions.map(question => {
     const option = question.opciones.find(o => o.id === question.opcion_id);
-    if (option) return `<section class="player-description"><h3>${esc(option.nombre)}</h3>${markup({id:"dogma-"+option.id,texto:option.descripcion.split(/\n\n## /)[0]})}</section>`;
+    if (option) return contentCard(option,{type:'Rasgo'});
     return `<form class="stack" data-senda-choice="${question.id}">
       ${choiceField(question)}<button type="submit">Guardar elección</button>
     </form>`;
   }).join('');
   const repertoire={plegarias:prayers,intervenciones:actions.filter(a=>a.tipo==='Intervención'),milagros:actions.filter(a=>a.tipo==='Milagro')};
   return `<section class="panel devotion-panel" data-devotion-sheet><h2>${(character.sendas??[]).some(s=>s.nombre==='Senda del Hierofante')?'Devoción':'Artes Sombrías'}</h2>${choices}
-    ${prayers.length||actions.length?devotionRules()+devotionGroups(repertoire):''}
+    ${prayers.length||actions.length?devotionRules((character.rasgos??[]).find(r=>r.nombre==='Manifestación Celestial'))+devotionGroups(repertoire):''}
   </section>`;
 }

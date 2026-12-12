@@ -14,6 +14,7 @@ import {markTraining,train,trainingState} from './training.mjs';
 import {updateGenericActions} from './rulebook.mjs';
 import {synchronizeCore,referenceCatalogue} from './core-sync.mjs';
 import {ensureDevotion} from './devotion.mjs';
+import {contentReader} from './contents.mjs';
 import {unmark} from '../js/reference-format.js';
 import { DatabaseSync } from 'node:sqlite';
 import { readFileSync, writeFileSync, readdirSync, existsSync, copyFileSync, statSync } from 'node:fs';
@@ -405,7 +406,7 @@ export function catalogue(db) {
   result.dotes=result.dotes.filter(d=>d.nombre!=='Conocimiento Técnico');
   result.ordenes_y_juramento=orderCatalogue(db);
   result.regalos_perjuicios=[];
-  return result;
+  return contentReader(db).catalogue(result);
 }
 function log(db,id,v){return insert(db,'progresion',{personaje_id:id,change:v.change??'Add',tipo:v.tipo,dote_id:v.dote_id??null,epifania_id:v.epifania_id??null,item_id:v.item_id??null,skill_id:v.skill_id??null,valor:v.valor??1,xp_gastada:v.xp_gastada??0,adquisicion_id:v.adquisicion_id??null,clase_id:v.clase_id??null,origen:v.origen??'Compra',notas:v.notas??''});}
 export function createCharacter(db,b,internal=false){
@@ -531,7 +532,7 @@ export function character(db,id){
   if(one(db,'SELECT 1 FROM schema_migrations WHERE version=31'))p.elecciones_rasgos=traitChoiceState(db,p);
   if(one(db,'SELECT 1 FROM schema_migrations WHERE version=37'))p.herramienta_lanzador=casterToolState(db,p);
   p.oscuridad=shadowState(db,p);
-  return p;
+  return contentReader(db).character(p);
 }
 function requirements(db,p,d){const reasons=[];if(d.linaje_requerido_id&&d.linaje_requerido_id!==p.linaje_id)reasons.push('Linaje exclusivo');if(d.solo_concesion_inicial)reasons.push('Concesión inicial del linaje; no se compra');if(d.solo_concesion_senda)reasons.push('Dote insignia de origen; no se compra desde este catálogo');for(const r of rows(db,'SELECT * FROM requisitos_dotes WHERE dote_id=?',d.id)){
   if(r.skill_id){const s=p.skills.find(s=>s.id===r.skill_id);if((s?.valor??0)<r.valor_minimo)reasons.push((get(db,'all_skills',r.skill_id)?.nombre??'Habilidad')+' ≥ '+r.valor_minimo);}

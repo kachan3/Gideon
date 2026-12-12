@@ -1,3 +1,4 @@
+import {contentCard} from './content.js';
 import {lineageBonuses} from './lineage-rules.js';
 import {creationTraitModifiers} from './trait-rules.js';
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -10,7 +11,7 @@ export function lineageEditor(c,d,{readOnly=false}={}){
  const bonuses=lineageBonuses(c,d),groups=(c.linajes_elecciones??[]).filter(g=>g.linaje_id===l.id);
  return `<section class="panel lineage-summary"><h3>${esc(l.nombre)}</h3><p>${esc(l.descripcion)}</p><p>Movimiento ${l.movimiento_terrestre} unidades · Escalado vital ×${l.escalado_vital}</p><h4>Bonos de creación</h4><p data-lineage-bonuses>${bonuses.map(b=>`+${b.bono} ${esc(c.skills.find(s=>s.id===b.skill_id)?.nombre)}`).join(' · ')}</p>
  ${groups.map(g=>{const selected=d.elecciones_linaje?.[g.id];return readOnly?'':`<label>${esc(g.nombre)}<select data-lineage-choice="${g.id}" name="eleccion_${g.id}" required><option value="">Elige una habilidad…</option>${(c.linajes_elecciones_opciones??[]).filter(o=>o.eleccion_id===g.id).map(o=>`<option value="${o.skill_id}" ${selected===o.skill_id?'selected':''}>${esc(c.skills.find(s=>s.id===o.skill_id)?.nombre)}</option>`).join('')}</select></label>`;}).join('')}
- <h4>Rasgos de origen · Linaje</h4><p class="hint">Los recibes automáticamente al elegir este linaje, sin coste de XP.</p>${grants.map(f=>`<details><summary>${esc(f.nombre)}</summary><p class="description">${esc(f.descripcion)}</p></details>`).join('')}
+ <h4>Rasgos de origen · Linaje</h4><p class="hint">Los recibes automáticamente al elegir este linaje, sin coste de XP.</p>${grants.map(f=>contentCard(f,{type:"Rasgo"})).join('')}
  ${(c.linajes_equipo_inicial??[]).filter(i=>i.linaje_id===l.id).map(i=>{const item=c.items_base.find(x=>x.id===i.item_base_id);return readOnly?`<p>${d.regalo_moonstone===false?'Sin regalo cultural':esc(item.nombre)+' como regalo cultural inicial'}</p>`:`<label class="hint"><input type="checkbox" name="regalo_moonstone" data-lineage-gift ${d.regalo_moonstone===false?'':'checked'}> Comenzar con ${esc(item.nombre)}</label><p class="description">${esc(item.descripcion)}</p>`;}).join('')}
  <p class="hint">Los bonos de linaje se suman a la base heredada antes de repartir los puntos de Senda.</p></section>`;
 }

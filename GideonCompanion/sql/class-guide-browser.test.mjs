@@ -26,7 +26,7 @@ export async function checkArcanistCreation(browser,url){
    assert(await description.locator('.epiphany-effect').count()>0);
    assert.match(await description.textContent(),/Coste mínimo del efecto/);
    assert.match(await description.textContent(),/Escalado/);
-   assert.match(await description.textContent(),/Sin gasto de XP/);
+   assert.match(await description.textContent(),/Inicial/);
    await page.locator('#next').click();
    assert.match(await page.locator('[data-epiphany-advice]').textContent(),new RegExp(flow));
    assert.equal(await page.locator('.epiphany-recommended select').count(),1);
@@ -60,7 +60,7 @@ export async function checkArcanistCreation(browser,url){
   const guide=page.locator('[data-arcanist-guide]');await guide.waitFor();
   const learned=guide.locator('.epiphany-detail').filter({hasText:'Memento Mori'}).first();
   await learned.locator(':scope > summary').click();assert.match(await learned.textContent(),/Force Decay/);assert.match(await learned.textContent(),/Roting Touch/);
-  assert.equal(await guide.locator('.flow-grid dt').count(),6);
+  assert.equal(await guide.locator('.flow-grid > .content-card').count(),6);
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),JSON.stringify(await page.evaluate(()=>[...document.querySelectorAll('body *')].filter(e=>e.getBoundingClientRect().right>innerWidth).map(e=>({tag:e.tagName,cl:e.className,width:e.getBoundingClientRect().width,text:e.textContent.slice(0,100)})).slice(0,20))));
   assert.deepEqual(errors,[]);
  }finally{await context.close();}

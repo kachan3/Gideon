@@ -1,3 +1,4 @@
+import {contentCard} from './content.js';
 import {selectedProfession} from './profession-rules.js';
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function professionChoice(c,d){
@@ -10,6 +11,6 @@ export function bindProfession(root,c,d,onChange){
 }
 export function professionsSheet(p){
  if(!p.profesiones?.length)return '';
- return `<section class="panel"><h2>Oficios aprendidos</h2>${p.profesiones.map(o=>{const skill=p.skills.find(s=>s.id===o.skill_id);return `<div class="list-item"><button type="button" class="skill-row skill-roll" data-roll-skill="${o.skill_id}"><span>${esc(o.nombre)}</span><strong>${skill?.valor??0} · Nv ${Math.floor((skill?.valor??0)/10)}</strong></button><p class="description">${esc(o.descripcion)}</p></div>`;}).join('')}</section>`;
+ return `<section class="panel"><h2>Oficios aprendidos</h2>${p.profesiones.map(o=>{const skill=p.skills.find(s=>s.id===o.skill_id);return contentCard(skill??o,{type:"Habilidad",facts:[["Valor",skill?.valor??0]],footer:`<button type="button" class="skill-roll" data-roll-skill="${o.skill_id}">Tirar ${esc(o.nombre)}</button>`});}).join('')}</section>`;
 }
 export function professionReview(c,d){const p=selectedProfession(c,d);return p?`<p><strong>Oficio aprendido:</strong> ${esc(p.nombre)} · mínimo ${p.minimo_inicial}</p>`:'';}
