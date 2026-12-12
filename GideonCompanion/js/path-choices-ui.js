@@ -1,8 +1,9 @@
 import {markup} from './rulebook.js';
+import {dogmaPreview,devotionGroups,devotionRules,isManifestation} from './devotion-ui.js';
 const esc = value => String(value ?? '').replace(/[&<>"']/g,
   c => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'})[c]);
 
-const descriptionMarkup=option=>option?markup({id:'dogma-'+option.id,texto:option.descripcion}):'';
+const descriptionMarkup=dogmaPreview;
 function choiceField(question, selected) {
   const options = question.opciones.map(option =>
     `<option value="${option.id}" ${option.id === selected ? 'selected' : ''}>${esc(option.nombre)}</option>`
@@ -34,12 +35,12 @@ export function creationPathChoices(catalog, draft, {review = false} = {}) {
   }).join('');
 }
 
-export const isManifestation = action => ['Intervención', 'Milagro'].includes(action.tipo);
+export {isManifestation};
 
 export function devotionSheet(character) {
   const questions = character.elecciones_senda ?? [];
   const prayers = character.plegarias ?? [];
-  const actions = character.acciones.filter(isManifestation);
+  const actions = (character.acciones??[]).filter(isManifestation);
   if (!questions.length && !prayers.length && !actions.length) return '';
   const choices = questions.map(question => {
     const option = question.opciones.find(o => o.id === question.opcion_id);
@@ -48,24 +49,8 @@ export function devotionSheet(character) {
       ${choiceField(question)}<button type="submit">Guardar elección</button>
     </form>`;
   }).join('');
-  const prayerList = prayers.map(p => `<details class="list-item">
-    <summary>${esc(p.nombre)}</summary>
-    <p>${esc(p.activacion)} Tirada de ${esc(p.tirada)}. ${esc(p.duracion)}</p>
-    <div class="player-description">${markup({id:"plegaria-"+p.id,texto:p.descripcion})}</div><small>${esc(p.fuentes.join(', '))}</small>
-  </details>`).join('');
-  const actionList = type => actions.filter(a => a.tipo === type).map(a => {
-    const timing = a.es_reaccion
-      ? (a.nro_acciones_pa ? `${a.nro_acciones_pa} PA o reacción` : 'Reacción')
-      : `${a.nro_acciones_pa} PA`;
-    const costs = [timing, a.coste_mana ? `${a.coste_mana} PM` : '', a.coste_omen ? `${a.coste_omen} Omen` : ''].filter(Boolean);
-    return `<details class="list-item"><summary>${esc(a.nombre)} · ${esc(costs.join(' · '))}</summary>
-      <div class="player-description">${markup({id:'accion-'+a.id,texto:a.descripcion})}</div><small>${esc(a.fuentes.join(', '))}</small>
-    </details>`;
-  }).join('');
-  return `<section class="panel"><h2>${(character.sendas??[]).some(s=>s.nombre==='Senda del Hierofante')?'Devoción':'Artes Sombrías'}</h2>${choices}
-    ${prayers.length || actions.length ? '<p class="hint">Resuelve estas capacidades y sus costes en la mesa.</p>' : ''}
-    ${prayerList ? `<h3>Plegarias</h3>${prayerList}` : ''}
-    ${actions.some(a => a.tipo === 'Intervención') ? `<h3>Intervenciones</h3>${actionList('Intervención')}` : ''}
-    ${actions.some(a => a.tipo === 'Milagro') ? `<h3>Milagros</h3>${actionList('Milagro')}` : ''}
+  const repertoire={plegarias:prayers,intervenciones:actions.filter(a=>a.tipo==='Intervención'),milagros:actions.filter(a=>a.tipo==='Milagro')};
+  return `<section class="panel devotion-panel" data-devotion-sheet><h2>${(character.sendas??[]).some(s=>s.nombre==='Senda del Hierofante')?'Devoción':'Artes Sombrías'}</h2>${choices}
+    ${prayers.length||actions.length?devotionRules()+devotionGroups(repertoire):''}
   </section>`;
 }

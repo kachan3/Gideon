@@ -13,6 +13,7 @@ import {migrateTraitChoices,traitChoiceCatalogue,traitChoiceState,recordTraitCho
 import {markTraining,train,trainingState} from './training.mjs';
 import {updateGenericActions} from './rulebook.mjs';
 import {synchronizeCore,referenceCatalogue} from './core-sync.mjs';
+import {ensureDevotion} from './devotion.mjs';
 import {unmark} from '../js/reference-format.js';
 import { DatabaseSync } from 'node:sqlite';
 import { readFileSync, writeFileSync, readdirSync, existsSync, copyFileSync, statSync } from 'node:fs';
@@ -250,11 +251,15 @@ export function openDatabase(path=resolve(SQL,'gideon_companion.db')) {
   if(path!==':memory:'&&!one(db,'SELECT 1 FROM schema_migrations WHERE version=43')){
     const backup=path+'.before-combos.bak';if(!existsSync(backup))db.prepare('VACUUM INTO ?').run(backup);
   }
+  if(path!==':memory:'&&!one(db,'SELECT 1 FROM schema_migrations WHERE version=44')){
+    const backup=path+'.before-devotional-catalogue.bak';if(!existsSync(backup))db.prepare('VACUUM INTO ?').run(backup);
+  }
   transaction(db,()=>{
     if(!one(db,'SELECT 1 FROM schema_migrations WHERE version=40'))migrateBerserker(db);
     ensureOrders(db);
     ensureTechnicalSkills(db);
     ensureShadow(db);
+    ensureDevotion(db);
     synchronizeCore(db);
   });
   return db;

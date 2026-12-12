@@ -1,4 +1,5 @@
 import {ensureShadow,shadowContent} from './shadow.mjs';
+import {ensureDevotion,devotionContent} from './devotion.mjs';
 // Text updates use stable identities and never replace the visitor's database.
 export function ensurePathTraits(db, paths) {
   for(const path of paths){
@@ -31,12 +32,13 @@ export function ensurePathTraits(db, paths) {
 
 const textTables=['clases','clases_rasgos','rasgos','dotes','acciones','epifanias','efectos','misticas','trucos','hierophant_passives'];
 export function exportPlayerCopy(db, paths) {
-  return {version:1,paths,shadow:shadowContent,fields:textTables.flatMap(table=>db.prepare('SELECT * FROM '+table).all().map(r=>({table,id:r.id,nombre:r.nombre,descripcion:r.descripcion,...(table==='efectos'?{efecto_base:r.efecto_base,escalado_texto:r.escalado_texto}:{}),...('tipo' in r?{tipo:r.tipo}:{}),...('clase_id' in r?{clase_id:r.clase_id}:{})}))),
+  return {version:1,paths,shadow:shadowContent,devotion:devotionContent,fields:textTables.flatMap(table=>db.prepare('SELECT * FROM '+table).all().map(r=>({table,id:r.id,nombre:r.nombre,descripcion:r.descripcion,...(table==='efectos'?{efecto_base:r.efecto_base,escalado_texto:r.escalado_texto}:{}),...('tipo' in r?{tipo:r.tipo}:{}),...('clase_id' in r?{clase_id:r.clase_id}:{})}))),
     definitions:db.prepare('SELECT * FROM reglas_atomicas').all(),aliases:db.prepare('SELECT * FROM alias_reglas').all(),documents:db.prepare('SELECT * FROM documentos_reglas').all()};
 }
 export function applyPlayerCopy(db, copy) {
   if(copy.version!==1)throw Error('Contenido de lectura incompatible');
   if(copy.shadow)ensureShadow(db,copy.shadow);
+  if(copy.devotion)ensureDevotion(db,copy.devotion);
   ensurePathTraits(db,copy.paths);
   for(const field of copy.fields){
     if(!textTables.includes(field.table))throw Error('Tabla de lectura inválida');

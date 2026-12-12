@@ -3,6 +3,7 @@ import {readFileSync} from 'node:fs';
 import {createTrait} from './traits.mjs';
 import {linkPathTrait} from './path-traits.mjs';
 import {pathContent} from './paths.mjs';
+import {dogmaRepertoire} from './devotion.mjs';
 
 const rows = (db, sql, ...args) => db.prepare(sql).all(...args);
 const one = (db, sql, ...args) => db.prepare(sql).get(...args);
@@ -64,7 +65,7 @@ export function pathQuestions(db, characterId) {
     ...question,
     opciones: rows(db, `SELECT o.id, r.id AS rasgo_id, r.nombre, r.descripcion
       FROM opciones_rasgos_senda o JOIN rasgos r ON r.id=o.rasgo_id
-      WHERE o.pregunta_id=? ORDER BY o.id`, question.id).map(o=>({...o,dote_ids:optionFeats(db,o.id).map(d=>d.id),rasgo_ids:optionTraits(db,o.id).map(r=>r.id)}))
+      WHERE o.pregunta_id=? ORDER BY o.id`, question.id).map(o=>({...o,dote_ids:optionFeats(db,o.id).map(d=>d.id),rasgo_ids:optionTraits(db,o.id).map(r=>r.id),repertorio:dogmaRepertoire(db,o.rasgo_id)}))
   }));
 }
 

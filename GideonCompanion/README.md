@@ -24,6 +24,14 @@ La migración 018 conserva las fichas anteriores y deja sus tokens iniciales en 
 
 ## SQLite y migración
 
+### Repertorio del Hierofante
+
+El selector de Dogma y la sección **Devoción** de la ficha muestran Plegarias, Intervenciones y Milagros en tarjetas desplegables, con sus costes visibles. Las Plegarias incluyen activación, tirada y duración. El Dogma se muestra una sola vez en la ficha.
+
+La migración 044 incorpora `capacidades_devocionales`: enlaza cada capacidad con su Dogma, su acción o plegaria y el archivo fuente. Registra las 12 capacidades iniciales, Mano del Juez y las cuatro opciones de grados superiores de Libertad. Las opciones avanzadas se pueden consultar durante la elección; registrarlas no las concede. Las concesiones siguen usando los vínculos de Rasgos y Dotes existentes.
+
+La copia de lectura está en `content/Sendas/hierofante.json`, derivada de `20_Contenido/Senda_Hierofante/Hierofante_02_Dogmas_del_Bien_Mayor.md` y `20_Contenido/Dotes/Mano_del_Juez.md`. Al modificar esas reglas, actualizar también esta copia. El inicio local y la actualización de colecciones de Pages sincronizan textos y costes conservando elecciones, XP e inventarios. La base local guarda un respaldo `.before-devotional-catalogue.bak` antes de esta migración.
+
 ### Textos del Core y referencias
 
 Al iniciar el Companion, SQLite compara los textos del catálogo con los archivos ordenados de `10_Reglas` y `20_Contenido`. Los cambios en esos archivos se incorporan en el siguiente arranque. También se puede ejecutar `node sql/server.mjs --init-only` para sincronizar la base sin iniciar el servidor.

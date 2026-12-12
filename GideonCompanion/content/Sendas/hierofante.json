@@ -109,6 +109,38 @@
           "omen": 1,
           "descripcion": "**Coste:** 3 acciones, 5 PM y 1 Omen.\n\n**Tirada:** Fe. **Área:** radio de **8 unidades** alrededor del Hierofante.\n\n### Purga Colectiva\n\nLos aliados del área quedan libres de **Inmovilización, Aturdimiento, Ralentización y Apresamiento**.\n\n### Ruptura de Barreras\n\nLas puertas, barrotes, cadenas, cerrojos y jaulas **no mágicos** del área se abren o se rompen. También afecta a las barreras **mágicas de rango inferior a la Fe del Hierofante**.\n\n### Viento Favorable\n\nDurante la **ronda actual**, los aliados del área **duplican su velocidad de movimiento**. Mientras se desplazan, son **inmunes a ataques de oportunidad y reacciones enemigas**."
         }
+      ],
+      "avanzadas": [
+        {
+          "nombre": "Paso Efímero",
+          "tipo": "Intervención",
+          "pa": 1,
+          "mana": 2,
+          "descripcion": "Ignora terreno difícil y trampas de presión y permite atravesar enemigos sin colisión. Desbalancea o derriba al pasar si NE ≥ 2."
+        },
+        {
+          "nombre": "Desacato Celestial",
+          "tipo": "Intervención",
+          "pa": 2,
+          "mana": 2,
+          "descripcion": "Rompe dominaciones mentales y órdenes imperiosas y anula auras de mando enemigas durante NE turnos."
+        },
+        {
+          "nombre": "Vuelo del Desatado",
+          "tipo": "Milagro",
+          "pa": 3,
+          "mana": 5,
+          "omen": 1,
+          "descripcion": "Vuelo pleno durante NE + 1 turnos, inmunidad a presas y reacción de teletransporte evasivo que mitiga Fe + 5 de daño."
+        },
+        {
+          "nombre": "Baluarte del Refugiado",
+          "tipo": "Milagro",
+          "pa": 3,
+          "mana": 5,
+          "omen": 1,
+          "descripcion": "Área consagrada de 6 unidades. Los enemigos deben superar Voluntad contra Fe para entrar. Los aliados son inmunes a derribo y aturdimiento y no pueden morir: quedan estabilizados automáticamente."
+        }
       ]
     }
   ],
@@ -116,7 +148,7 @@
     "nombre": "Mano del Juez",
     "xp": 2,
     "dogma": "justicia",
-    "descripcion": "Placeholder. Desbloquea la Intervención avanzada Mano del Juez.",
+    "descripcion": "Desbloquea la Intervención avanzada Mano del Juez.",
     "accion": {
       "nombre": "Mano del Juez",
       "tipo": "Intervención",

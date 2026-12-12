@@ -50,6 +50,20 @@ try{
   if(name==='Senda del Valor')for(const combo of ['Golpe Insistente','Multi Ataque','Golpe Poderoso','Danza Dragón'])
    assert.equal(await page.locator('[name=rasgo_entrenamiento_superior] option').filter({hasText:combo}).count(),1,'Combo inicial de Valor: '+combo);
   const text=await summary.textContent();
+  if(name==='Senda del Hierofante'){
+   const dogma=page.locator('[name^=respuesta_senda_]');
+   const ids=await dogma.locator('option').evaluateAll(options=>options.map(o=>o.value).filter(Boolean));
+   assert.equal(ids.length,3);
+   for(const id of ids){
+    await dogma.selectOption(id);
+    const repertoire=page.locator('[data-path-choice-description] > .devotion-groups');
+    assert.equal(await repertoire.locator('.devotion-card').count(),4);
+    assert.equal(await repertoire.locator('[aria-label="Plegarias"] .devotion-card').count(),1);
+    assert.equal(await repertoire.locator('[aria-label="Intervenciones"] .devotion-card').count(),2);
+    assert.equal(await repertoire.locator('[aria-label="Milagros"] .devotion-card').count(),1);
+    assert.match(await repertoire.textContent(),/5 PM/);assert.match(await repertoire.textContent(),/1 Omen/);
+   }
+  }
   for(const feature of features)assert(text.includes(feature),name+': '+feature);
   assert(!/ESQUELETO|Hassan|\.md\b|placeholder|pendiente de ratific|versiones heredadas|Mecánicas completas/i.test(text),name);
   const first=summary.locator('details').first();await first.locator('summary').click();
@@ -92,7 +106,7 @@ try{
   const lib=await import(new URL('runtime/library.js',location.href)),library=await lib.openLibrary(),scope=new URL('.',location.href).pathname;
   const saved=await lib.readCollection(library,localStorage.getItem('gideon.pages.active:'+scope));library.close();return {schema:saved.manifest.schemaVersion,characters:saved.characters};
  });
- assert.equal(upgraded.schema,43);assert.deepEqual(upgraded.characters,oldCharacters);
+ assert.equal(upgraded.schema,44);assert.deepEqual(upgraded.characters,oldCharacters);
 
  const downloading=page.waitForEvent('download');downloading.catch(()=>{});
  await page.getByRole('button',{name:'Descargar copia',exact:true}).click({timeout:10000});

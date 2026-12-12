@@ -52,6 +52,7 @@ export async function build(){
  const files={};
  async function collect(dir,virtual,filter){for(const e of await readdir(dir,{withFileTypes:true})){if(e.isDirectory())await collect(join(dir,e.name),virtual+'/'+e.name,filter);else if(filter(e.name))files[virtual+'/'+e.name]=await readFile(join(dir,e.name),'utf8');}}
  await collect(join(base,'content'),'/GideonCompanion/content',n=>n.endsWith('.json'));
+ files['/GideonCompanion/sql/migrations/044_devotional_catalogue.sql']=await readFile(join(base,'sql/migrations/044_devotional_catalogue.sql'),'utf8');
  files['/20_Contenido/Dotes/Ojos_para_las_Eras.md']=await readFile(resolve(base,'../20_Contenido/Dotes/Ojos_para_las_Eras.md'),'utf8');
  // This public creator does not publish private adventure statblocks or links.
  files['/GideonCompanion/NPCs/vinculos.json']=JSON.stringify({version:1,vinculos:[]});

@@ -4,21 +4,18 @@ import {playerText} from '../js/player-text.js';
 import {readFileSync} from 'node:fs';
 import {coreTexts, key, plain} from './core-texts.mjs';
 import {unmark} from '../js/reference-format.js';
-const devotionCopy=JSON.parse(readFileSync(new URL('../content/Sendas/hierofante.json',import.meta.url),'utf8'));
+import {devotionContent,devotionActionText} from './devotion.mjs';
+const devotionCopy=devotionContent;
 const devotionFields=new Map();
 const devotionNames=new Set();
 for(const dogma of devotionCopy.dogmas){
   const prayer=dogma.plegaria;
-  const actionText=a=>a.descripcion.startsWith('**Coste:**')?a.descripcion:
-    `**Coste:** ${a.reaccion?(a.pa?`${a.pa} acciones o 1 Reacción`:'1 Reacción'):`${a.pa} acciones`}, ${a.mana} PM${a.omen?` y ${a.omen} Omen`:''}.\n\n${a.descripcion}`;
-  const description=[dogma.descripcion,`## Plegaria diaria — ${prayer.nombre}`,
-    `**Activación:** ${prayer.activacion}\n\n**Tirada:** ${prayer.tirada}. **Duración:** ${prayer.duracion}\n\n${prayer.descripcion}`,
-    '## Intervenciones',...dogma.acciones.filter(a=>a.tipo==='Intervención').map(a=>`### ${a.nombre}\n\n${actionText(a)}`),
-    ...dogma.acciones.filter(a=>a.tipo==='Milagro').map(a=>`## Milagro — ${a.nombre}\n\n${actionText(a)}`)].join('\n\n');
-  devotionFields.set('rasgos:'+dogma.nombre,description);devotionNames.add(dogma.nombre);
+  devotionFields.set('rasgos:'+dogma.nombre,dogma.descripcion);devotionNames.add(dogma.nombre);
   devotionFields.set('hierophant_passives:'+prayer.nombre,prayer.descripcion);devotionNames.add(prayer.nombre);
-  for(const action of dogma.acciones){devotionFields.set('acciones:'+action.nombre,actionText(action));devotionNames.add(action.nombre);}
+  for(const action of [...dogma.acciones,...(dogma.avanzadas??[])]){devotionFields.set('acciones:'+action.nombre,devotionActionText(action));devotionNames.add(action.nombre);}
 }
+devotionFields.set('acciones:'+devotionCopy.dote.accion.nombre,devotionActionText(devotionCopy.dote.accion));
+devotionNames.add(devotionCopy.dote.accion.nombre);
 
 const catalogs = {
   estados_alterados:['estado'], dotes:['dote','rasgo'], linajes:['linaje'], clases:['senda'],
@@ -86,7 +83,8 @@ export function synchronizeCore(db) {
   const insertField=db.prepare('INSERT INTO textos_catalogo VALUES(?,?,?,?,?)');
   for(const f of fields) {
     const {table,id,field,atom,value}=f;
-    const source=f.source??atom?.source??'';
+    const devotionSource=devotionNames.has(f.name)?(f.name===devotionCopy.dote.accion.nombre?'20_Contenido/Dotes/Mano_del_Juez.md':'20_Contenido/Senda_Hierofante/Hierofante_02_Dogmas_del_Bien_Mayor.md'):undefined;
+    const source=f.source??devotionSource??atom?.source??'';
     if(f.old!==value) db.prepare('UPDATE '+table+' SET '+field+'=? WHERE id=? AND '+field+' IS NOT ?').run(value,id,value);
     insertField.run(table,id,field,source,unmark(value));
   }
