@@ -8,6 +8,34 @@ import {devotionCard,dogmaPreview} from '../js/devotion-ui.js';
 import {epiphanyDetails} from '../js/epiphany-card.js';
 import {componentInfo,trickCard} from '../js/spellcasting.js';
 
+test('la franja de tags muestra solo Etiquetas vinculadas en SQL, sin clasificaciones internas inferidas',()=>{
+ const db=openDatabase(':memory:');try{
+  const getTrait=name=>db.prepare('SELECT * FROM rasgos WHERE nombre=?').get(name);
+  const premonition=getTrait('Premonición'),origin=getTrait('Origen'),martial=getTrait('Marcial'),shadow=getTrait('Sombra');
+  const read=(table,id)=>contentReader(db).model(table,db.prepare('SELECT * FROM '+table+' WHERE id=?').get(id));
+  const before=read('rasgos',premonition.id);
+  assert.equal(before.tipo,'Capacidad');assert.equal(before.contenido.tipo,'Rasgo');assert.deepEqual(before.contenido.etiquetas,[]);
+  assert(!contentCard(before).includes('content-traits'));
+  db.prepare('INSERT INTO rasgos_tags VALUES(?,?)').run(premonition.id,origin.id);
+  db.prepare('INSERT INTO rasgos_tags VALUES(?,?)').run(premonition.id,premonition.id);
+  const updated=catalogue(db).rasgos.find(r=>r.id===premonition.id);
+  assert.deepEqual(updated.contenido.etiquetas,['Origen']);
+  const html=contentCard(updated);assert(html.includes('<span class="content-trait">Origen</span>'));assert(!html.includes('<span class="content-trait">Capacidad</span>'));
+  const feat=db.prepare("SELECT * FROM dotes WHERE nombre='Mano del Juez'").get();
+  db.prepare('UPDATE dotes SET rasgo_id=? WHERE id=?').run(martial.id,feat.id);
+  db.prepare('INSERT INTO dotes_tags VALUES(?,?)').run(feat.id,shadow.id);
+  db.prepare('INSERT INTO dotes_tags VALUES(?,?)').run(feat.id,premonition.id);
+  const f=read('dotes',feat.id);
+  assert.deepEqual(new Set(f.contenido.etiquetas),new Set(['Marcial','Sombra']));
+  assert(f.contenido.datos.some(d=>d.nombre==='Senda'));assert(!f.contenido.etiquetas.includes(f.tipo));
+  const effect=db.prepare("SELECT * FROM efectos WHERE escuela IS NOT NULL AND escuela<>'' LIMIT 1").get();
+  db.prepare('UPDATE efectos SET rasgo_id=? WHERE id=?').run(origin.id,effect.id);
+  const e=read('efectos',effect.id);assert.deepEqual(e.contenido.etiquetas,['Origen']);
+  assert(e.contenido.datos.some(d=>d.nombre==='Flujo'&&d.valor===effect.escuela));
+  assert.equal(getTrait('Premonición').tipo,'Capacidad');assert.deepEqual(db.prepare('PRAGMA foreign_key_check').all(),[]);
+ }finally{db.close();}
+});
+
 test('todos los tipos de Contenido usan el mismo contrato y reflejan cambios directos del SQL',()=>{
  const db=openDatabase(':memory:');try{
   for(const [table,type,where] of [['rasgos','Rasgo',"tipo='Capacidad'"],['dotes','Dote','1'],['all_skills','Habilidad',"tipo='Habilidad'"],['acciones','Acción',"tipo='Generica'"],['acciones','Intervención',"tipo='Intervención'"],['acciones','Milagro',"tipo='Milagro'"],['efectos','Efecto mágico','1'],['trucos','Truco','1'],['misticas','Mística','1'],['hierophant_passives','Plegaria','1']]){

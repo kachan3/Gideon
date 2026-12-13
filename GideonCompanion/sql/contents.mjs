@@ -11,13 +11,15 @@ export function contentReader(db){
   const facts=[],tags=[],requirements=[],sections=[];
   const fact=(label,value)=>{if(value!==null&&value!==undefined&&value!=='')facts.push({nombre:label,valor:String(value)});};
   const tag=value=>{if(value&&!tags.includes(value))tags.push(value);};
-  if(row.tipo&&row.tipo!==type)tag(row.tipo);
-  if(row.escuela)tag(row.escuela);
+  // Tags come only from explicit SQL links to an Etiqueta. Storage types,
+  // schools and owning classes are metadata, not automatically assigned tags.
+  if(row.rasgo_id){const linked=db.prepare("SELECT nombre FROM rasgos WHERE id=? AND tipo='Etiqueta'").get(row.rasgo_id);tag(linked?.nombre);}
   if(table==='dotes'||table==='rasgos'){
    const relation=table==='dotes'?'dotes_tags':'rasgos_tags',column=table==='dotes'?'dote_id':'rasgo_id';
-   for(const t of all(`SELECT r.nombre FROM ${relation} x JOIN rasgos r ON r.id=x.${table==='dotes'?'rasgo_id':'etiqueta_id'} WHERE x.${column}=?`,row.id))tag(t.nombre);
+   for(const t of all(`SELECT r.nombre FROM ${relation} x JOIN rasgos r ON r.id=x.${table==='dotes'?'rasgo_id':'etiqueta_id'} WHERE x.${column}=? AND r.tipo='Etiqueta' ORDER BY r.id`,row.id))tag(t.nombre);
   }
-  if(row.clase_id){const path=db.prepare('SELECT nombre FROM clases WHERE id=?').get(row.clase_id);tag(path?.nombre);}
+  fact('Flujo',row.escuela);
+  if(row.clase_id){const path=db.prepare('SELECT nombre FROM clases WHERE id=?').get(row.clase_id);fact('Senda',path?.nombre);}
   let timing=null;
   if(row.nro_acciones_pa!=null){timing=row.coste_texto??(row.es_reaccion?(row.nro_acciones_pa?`${row.nro_acciones_pa} PA o 1 reacción`:'1 reacción'):`${row.nro_acciones_pa} PA`);fact('Acciones',timing);}
   if(row.costo_xp!=null)fact('Adquisición',row.costo_xp+' XP');

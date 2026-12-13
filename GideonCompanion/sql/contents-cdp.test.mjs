@@ -17,6 +17,9 @@ test('Chrome: Contenido comparte formato en ficha y magia y conserva el uso de T
  const mystic=Number(db.prepare("INSERT INTO misticas(nombre,escuela,descripcion) VALUES('Mística de SQL para Chrome','Ignamor','Efecto de la mística desde SQL')").run().lastInsertRowid);
  db.prepare('INSERT INTO epifanias_trucos VALUES(?,?)').run(ep,trick);db.prepare('INSERT INTO epifanias_misticas VALUES(?,?)').run(ep,mystic);
  db.prepare('UPDATE personajes SET equipo_inicial_completo=1 WHERE id=1').run();
+ const premonition=db.prepare("SELECT id FROM rasgos WHERE nombre='Premonición'").get().id;
+ const origin=db.prepare("SELECT id FROM rasgos WHERE nombre='Origen' AND tipo='Etiqueta'").get().id;
+ db.prepare('INSERT INTO rasgos_tags VALUES(?,?)').run(premonition,origin);
  const token=issueCharacterToken(db,1,{replace:true});
  const chrome=spawn(process.env.CHROME_PATH??'C:/Program Files/Google/Chrome/Application/chrome.exe',['--headless=new','--no-sandbox','--disable-crash-reporter','--no-first-run','--no-default-browser-check','--disable-gpu','--remote-debugging-pipe','--user-data-dir='+mkdtempSync(join(tmpdir(),'gideon-devotion-')),'about:blank'],{windowsHide:true,stdio:['ignore','ignore','pipe','pipe','pipe']});
  const pending=new Map(),errors=[];let nextId=0,buffer='',onEvent=()=>{};
@@ -65,5 +68,12 @@ test('Chrome: Contenido comparte formato en ficha y magia y conserva el uso de T
   assert(await evaluate('document.documentElement.scrollWidth<=innerWidth'));
  }
  await call('Page.reload',{},sessionId);await wait("document.querySelector('#character-content .content-card')");
+ await evaluate("document.querySelector('#nav-create').click()");
+ const stars=catalogue(db).linajes.find(l=>l.codigo==='hijos_de_las_estrellas');
+ await select('[name=linaje_id]',stars.id);
+ const selector='[data-content="rasgos:'+premonition+'"]';
+ const tags=await evaluate(`Array.from(document.querySelector(${JSON.stringify(selector)}).querySelectorAll('.content-trait'),e=>e.textContent)`);
+ assert.deepEqual(tags,['Origen']);
+ assert.equal(await evaluate("Array.from(document.querySelectorAll('.content-trait')).some(e=>e.textContent==='Capacidad')"),false);
  assert.deepEqual(errors,[]);
 });

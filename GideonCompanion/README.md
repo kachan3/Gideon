@@ -32,6 +32,8 @@ La migración 018 conserva las fichas anteriores y deja sus tokens iniciales en 
 
 `js/content.js` y `css/content.css` representan ese contrato con una cabecera común, etiquetas, datos, requisitos, texto de efecto y secciones adicionales. Las tarjetas pueden estar abiertas o plegadas; los controles de tirar, adquirir, invertir o usar conservan sus operaciones. No se inventan valores para campos ausentes. El modelo es de lectura y no cambia fichas, concesiones, XP ni inventarios.
 
+La franja de tags muestra únicamente los vínculos explícitos a registros de tipo `Etiqueta` en SQL (`rasgos_tags`, `dotes_tags` o `rasgo_id`). El valor interno `Capacidad` clasifica un registro y no es un tag del Contenido. Flujo y Senda se muestran como datos separados. Si no hay etiquetas vinculadas, se omite la franja.
+
 La jerarquía visual toma como referencia las entradas de Archives of Nethys PF2; el contenido y las reglas son los de Gideon. El mismo componente se usa en creación, ficha, Spellcasting y referencias emergentes. Las Epifanías contienen tarjetas de sus efectos, Trucos y Místicas, y conservan su texto completo en un desplegable.
 
 ### Repertorio del Hierofante
