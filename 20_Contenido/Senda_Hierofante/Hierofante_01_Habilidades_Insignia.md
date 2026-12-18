@@ -63,15 +63,6 @@ A nivel narrativo, el Hierofante no teje el maná mediante fórmulas analíticas
 > *"¡Tu perversión es prueba de mi fe!"*
 > *"¡Y tu debilidad, orgullo de la mía!"*
 
-El Hierofante no es un receptor pasivo del choque planar; es un baluarte cuya devoción actúa como disipador intrínseco ante las fuerzas de su antítesis cósmica.
+Cuando seas objetivo de una habilidad, objeto, ataque o hechizo de tu antítesis planar o sufras sus efectos directos, [contrarrestás](../../10_Reglas/Tiradas_Enfrentadas.md#contrarrestar) automáticamente sus efectos sobre vos con **Fe**.
 
-### Mecánica de Contrarresto Planar
-* **Alcance:** Exclusivamente **sobre ti mismo** (versión básica).
-* **Coste de Acciones:** **Ninguno** (no requiere acción ni reacción; opera como una tirada de defensa inherente ante la influencia opuesta).
-* **Gatillo:** Se activa automáticamente cada vez que seas objetivo o sufras los efectos directos de una habilidad, objeto, ataque o hechizo con la etiqueta de tu antítesis cósmica:
-  * **Emisarios del Bien Supremo (Etiqueta `Bienaventurado`):** Contrarrestan efectos con la etiqueta **`Daemonis`**.
-  * **Emisarios del Mal:** Contrarrestan efectos con la etiqueta **`Bienaventurado`** *(nombre provisional; unifica las etiquetas anteriores «Bien Mayor» y «Celestial», Hassan 2026-11-03)*.
-* **Resolución (Reglas de Contrarrestar / Tiradas Enfrentadas):**
-  * Realizas una tirada de **Fe** enfrentada a la tirada del agresor o la dificultad de la fuente adversaria.
-  * **Comparación de NE:** Restas tus **$\text{NE}$** a los **$\text{NE}$** del enemigo.
-  * **Anulación:** Si reduces los $\text{NE}$ del enemigo a **0 o menos** (igualando o superando su éxito), el efecto, daño o alteración queda **completamente anulado sobre ti**.
+La etiqueta de tu antítesis es **Daemonis** si sos Emisario del Bien Supremo y **Bienaventurado** si sos Emisario del Mal.

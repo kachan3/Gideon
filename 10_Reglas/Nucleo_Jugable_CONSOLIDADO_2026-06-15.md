@@ -8,6 +8,8 @@ Consultá [Sistema 1d100](Sistema_1d100.md).
 
 ## I.5 Tiradas enfrentadas
 
+> Resolución vigente de [Tiradas Enfrentadas](Tiradas_Enfrentadas.md) y [desempate](Sistema_1d100.md#desempate-en-tiradas-enfrentadas).
+
 Gana quien lo haga **mejor**:
 
 1. Mayor **NE**.

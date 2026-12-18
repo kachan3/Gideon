@@ -1,3 +1,11 @@
+## Seguimiento actual
+
+- ✅ **Desempate en tiradas enfrentadas** (canonizado el 2026-12-17). Resuelto el pendiente I2 del primer playtest en [Sistema 1d100](../10_Reglas/Sistema_1d100.md#desempate-en-tiradas-enfrentadas). [¡Fe, Protégeme!](../20_Contenido/Senda_Hierofante/Hierofante_01_Habilidades_Insignia.md) aplica Contrarrestar sin una excepción propia para el empate.
+
+- ✅ **Contrarrestar como aplicación de las Tiradas Enfrentadas** (canonizado el 2026-12-17). La referencia de [¡Fe, Protégeme!](../20_Contenido/Senda_Hierofante/Hierofante_01_Habilidades_Insignia.md) motivó la revisión. [Contrarrestar](../10_Reglas/Tiradas_Enfrentadas.md#contrarrestar) ya tiene definición general y [Parry](../10_Reglas/Reacciones_Defensivas.md#defensa-con-arma) la aplica.
+
+---
+
 > **Módulo extraído literalmente de `Gideon Core.md`** (última edición 2026-07-01) en la reestructuración documental del 2026-07-02. Contenido sin modificar. El documento maestro original se conserva íntegro en `99_Archivo/Gideon Core_ORIGINAL_2026-07-01.md`.
 
 ## 21. ESQUELETOS PRIORITARIOS PARA EXPANSIÓN

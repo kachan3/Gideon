@@ -22,6 +22,7 @@
 | Archivo | Qué es | Madurez |
 |---|---|---|
 | `Core_11_Nucleo_del_Sistema_1d100.md` | §11: resolución, tiers, atributos, daño/heridas, estados críticos, combate, creación (pasos), minions | 🟡 — motor viejo; contiene además §11.15 (creación → debería vivir en 20_Contenido) |
+| [Tiradas Enfrentadas](../10_Reglas/Tiradas_Enfrentadas.md) | [Desempate](../10_Reglas/Sistema_1d100.md#desempate-en-tiradas-enfrentadas), [Contrarrestar](../10_Reglas/Tiradas_Enfrentadas.md#contrarrestar) y su aplicación en [Parry](../10_Reglas/Reacciones_Defensivas.md#defensa-con-arma) | 🟢 |
 | `Core_13_Sistema_de_Magia_y_Energia.md` | §13: Maná/Stamina, flujos, Spellcasting Modular v3, Sacrificio Arcano | 🟡 |
 | `Core_18_Estados_Alterados.md` | §18: estados y condiciones (incluye Envenenado) | 🟡 |
 | `Reglas_de_Venenos_y_Antidotos.md` | Sistema canónico de venenos: target, contadores, estados, ciclos, sobredosis y antídotos — canon 2026-09-02 | 🟢 |

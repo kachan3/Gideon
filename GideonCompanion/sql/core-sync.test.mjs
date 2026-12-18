@@ -17,6 +17,22 @@ test('el Core restaura el catálogo sin cambiar las fichas y mantiene referencia
     };
     const original=snapshot();
     const definitions=all('SELECT * FROM reglas_atomicas ORDER BY id');
+    const counter=definitions.filter(r=>r.nombre==='Contrarrestar');
+    assert.equal(counter.length,1);
+    assert.equal(counter[0].id,'regla-contrarrestar');
+    assert.match(counter[0].texto,/0 NE o más/);
+    assert.match(counter[0].texto,/negativo[\s\S]*fallo[\s\S]*NF/);
+    assert.match(definitions.find(r=>r.id==='maniobra-parry').texto,/1 Reacción para Contrarrestar el ataque con Paradas/);
+    const opposed='10_Reglas/Tiradas_Enfrentadas.md';
+    assert.equal(one('SELECT texto FROM documentos_reglas WHERE id=?',opposed).texto,
+      playerText(readFileSync(new URL('../../'+opposed,import.meta.url),'utf8'),{keepLinks:true}));
+    const faith=one('SELECT descripcion FROM dotes WHERE nombre=?','¡Fe, Protégeme!').descripcion;
+    assert.match(faith,/contrarrestás automáticamente sus efectos sobre vos con Fe/);
+    assert.doesNotMatch(faith,/sin gastar acciones|sin consumir acciones|\bNE\b|anulás|desempate/i);
+    const tie=definitions.filter(r=>r.nombre==='Desempate en tiradas enfrentadas');
+    assert.equal(tie.length,1);
+    assert.match(tie[0].texto,/mismos NE[\s\S]*más alto en el 1d100[\s\S]*valor más alto en la habilidad[\s\S]*un dado[\s\S]*hasta desempatar/);
+    assert.match(one('SELECT texto FROM documentos_reglas WHERE id=?','10_Reglas/Sistema_1d100.md').texto,/## Desempate en tiradas enfrentadas/);
     assert.deepEqual(all('PRAGMA table_info(reglas_atomicas)').map(c=>c.name),['id','nombre','texto']);
     const ids=new Set(definitions.map(r=>r.id));
     for(const {texto} of all('SELECT texto FROM reglas_atomicas UNION ALL SELECT texto FROM textos_catalogo UNION ALL SELECT texto FROM documentos_reglas')) {

@@ -7,6 +7,7 @@
 - [Sistema 1d100](Sistema_1d100.md)
 - [Distancias y unidades de tablero](Distancias.md)
 - [Modificadores a las Tiradas](Modificadores_a_las_Tiradas.md)
+- [Tiradas Enfrentadas](Tiradas_Enfrentadas.md)
 - [Atributos y Habilidades](Atributos_y_Habilidades.md)
 - [Salvaciones](Salvaciones.md)
 - [Inspiración y Omen](Inspiracion_y_Omen.md)

@@ -6,7 +6,7 @@
 
 ### 11.1 Sistema de 1d100 — Fundamento *(canónico — ratificado por Hassan)*
 
-Consultá [Sistema 1d100](Sistema_1d100.md) y [Modificadores de tiradas](Modificadores_a_las_Tiradas.md).
+Consultá [Sistema 1d100](Sistema_1d100.md), [Modificadores de tiradas](Modificadores_a_las_Tiradas.md) y [Tiradas Enfrentadas](Tiradas_Enfrentadas.md).
 
 ### 11.1.bis Rango (Tier) *(canónico — Hassan 2026-06-03)*
 

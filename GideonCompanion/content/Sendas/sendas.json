@@ -106,7 +106,7 @@
         },
         {
           "nombre": "¡Fe, Protégeme!",
-          "descripcion": "Cuando recibís un efecto, objeto, ataque o hechizo de tu antítesis planar, podés contrarrestarlo sobre vos mismo sin gastar acciones ni Reacciones.\n\nSi sos emisario del Bien Supremo, contrarrestás Daemonis; si sos emisario del Mal, contrarrestás Bienaventurado. Hacé una tirada enfrentada de Fe contra la tirada del agresor o la dificultad de la fuente. Restá tus NE a los del agresor: si los reducís a 0 o menos, anulás por completo el efecto sobre vos."
+          "descripcion": "Cuando seas objetivo de una habilidad, objeto, ataque o hechizo de tu antítesis planar o sufras sus efectos directos, contrarrestás automáticamente sus efectos sobre vos con Fe.\n\nLa etiqueta de tu antítesis es Daemonis si sos Emisario del Bien Supremo y Bienaventurado si sos Emisario del Mal."
         }
       ],
       "elecciones": [

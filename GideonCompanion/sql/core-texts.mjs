@@ -243,6 +243,8 @@ export function coreTexts(db) {
     ['regla','Desventaja','Modificadores_a_las_Tiradas',/^Ventaja y Desventaja/],
     ['regla','Exigencia','Modificadores_a_las_Tiradas',/^Exigencia y Salvataje/],
     ['regla','Salvataje','Modificadores_a_las_Tiradas',/^Exigencia y Salvataje/],
+    ['regla','Contrarrestar','Tiradas_Enfrentadas',/^Contrarrestar$/],
+    ['regla','Desempate en tiradas enfrentadas','Sistema_1d100',/^Desempate en tiradas enfrentadas$/],
   ];
   for(const [kind,name,file,pattern] of explicit) {
     const d=find(file), s=section(d,pattern);

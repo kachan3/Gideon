@@ -31,3 +31,11 @@ Una **capicúa** tiene las dos cifras iguales. Si la tirada tiene éxito, produc
 6. **Aplicar Ventaja o Desventaja.** Ajustar el nivel según [Modificadores de tiradas](Modificadores_a_las_Tiradas.md).
 7. **Evaluar Salvataje y después Exigencia.** Si hay un fallo al que pueda aplicarse Salvataje, comparar sus NF finales con el nivel de Salvataje. Si los NF son iguales o menores, convertirlo en éxito con NE iguales a esos NF. Luego comparar los NE del éxito con la Exigencia, si existe. Los éxitos automáticos también deben alcanzar la Exigencia.
 
+## Desempate en tiradas enfrentadas
+
+Si ambos participantes obtienen los mismos **NE**, resolvé el empate en este orden.
+
+1. Gana quien haya obtenido el resultado más alto en el **1d100**.
+2. Si ambos sacaron el mismo número, gana quien tenga el valor más alto en la **habilidad** que usó.
+3. Si los valores también coinciden, cada participante tira un dado del mismo tipo. Gana quien saque el número más alto. Repitan esta última tirada hasta desempatar.
+

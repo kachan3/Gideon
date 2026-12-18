@@ -20,7 +20,7 @@ Se aplican las restricciones de [Arrebatado](Core_18_Estados_Alterados.md#arreba
 ## Defensa con arma
 
 - **Deflectar · Básica.** Con un arma con **Guardia**, enfrentá tu habilidad de **Paradas** a un ataque **Melee** `Físico`. El atacante debe ser menos de dos tamaños mayor que vos. Si ganás, evitás el impacto.
-- **Parry · Avanzada.** Gastá **1 Reacción** y usá **Paradas** con los mismos requisitos que Deflectar. Si ganás contra un ataque que forma parte de un **Combo**, interrumpís la secuencia y cancelás los ataques restantes.
+- **Parry · Avanzada.** Gastá **1 Reacción** para [Contrarrestar](Tiradas_Enfrentadas.md#contrarrestar) el ataque con **Paradas**. Se aplican los mismos requisitos que para Deflectar. Si el Parry hace fallar un ataque de un **Combo**, interrumpís la secuencia y cancelás los ataques restantes.
 
 Deflectar y Parry normalmente quedan fuera de las defensas contra **Ataques Mágicos**.
 
