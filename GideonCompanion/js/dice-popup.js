@@ -1,4 +1,7 @@
+<<<<<<< HEAD
 import {actionCost} from './action-cost.js';
+=======
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
 import {ZONAS} from './combat-rules.js';
 import {CIRCUMSTANCES} from './roll-rules.js';
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -44,7 +47,11 @@ export function openDice({title,value,perform,single=false,spell=false,attack=fa
     ${r.asegurado?'<p>Éxito Asegurado · 1 Omen gastado</p>':''}
    ${r.punteria?`<p>${esc(r.punteria.zona)} · ${r.punteria.impacta?'Impacto':'Ataque perdido'}${r.punteria.dados.length?' · d6: '+r.punteria.dados.join(', '):''}</p>`:''}
    ${r.dano!==undefined?`<p class="roll-outcome">Daño ${r.dano}${r.supera&&r.punteria?.impacta!==false?' · '+esc(r.formula):' · sin impacto'}</p>`:''}
+<<<<<<< HEAD
    ${r.progreso!==undefined?`<p class="roll-outcome">${r.completado?'Conjuro completado':'Canalizando'} · ${r.progreso} / ${r.pl} NE</p><p>${r.delta>=0?'+':''}${r.delta} NE · ${r.mana_pagado} maná pagado · ${r.repeticion_libro?'Repetición del Libro: 1 Stamina':actionCost('2 PA')}</p>`:''}
+=======
+   ${r.progreso!==undefined?`<p class="roll-outcome">${r.completado?'Conjuro completado':'Canalizando'} · ${r.progreso} / ${r.pl} NE</p><p>${r.delta>=0?'+':''}${r.delta} NE · ${r.mana_pagado} maná pagado · ${r.repeticion_libro?'Repetición del Libro: 1 Stamina':'2 PA'}</p>`:''}
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
    <details open><summary>Resultado por circunstancia · mismo dado</summary><div class="table-wrap"><table class="roll-index"><thead><tr><th>Circunstancia</th><th>Valor</th><th>Resultado</th></tr></thead><tbody>${r.indice.map(i=>`<tr ${i.circunstancia===r.circunstancia?'class="selected"':''}><td>${esc(i.circunstancia)}</td><td>${i.objetivo}</td><td class="${i.supera?'good':'bad'}">${esc(i.resultado)}</td></tr>`).join('')}</tbody></table></div></details>`;
    used=true;
   }catch(e){err.textContent=e.message;err.hidden=false;}

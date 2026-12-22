@@ -3,7 +3,11 @@ const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;
 
 export const isManifestation=action=>['Intervención','Milagro'].includes(action.tipo);
 export function devotionCard(entry,{prayer=false}={}){
+<<<<<<< HEAD
  return contentCard(entry,{type:prayer?'Plegaria':entry.tipo,classes:'devotion-card',attributes:{'data-devotion-capacity':entry.codigo??((prayer?'plegaria-':'accion-')+entry.id)},facts:entry.acceso?[['Acceso',entry.acceso]]:[],footer:entry.fuentes?.length?'<small>Fuente: '+esc(entry.fuentes.join(', '))+'</small>':''});
+=======
+ return contentCard(entry,{type:prayer?'Plegaria':entry.tipo,classes:'devotion-card',attributes:{'data-devotion-capacity':entry.codigo??((prayer?'plegaria-':'accion-')+entry.id)},status:entry.acceso&&entry.acceso!=='Inicial'?entry.acceso:'',footer:entry.fuentes?.length?'<small>Fuente: '+esc(entry.fuentes.join(', '))+'</small>':''});
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
 }
 
 export function devotionGroups({plegarias=[],intervenciones=[],milagros=[]}){

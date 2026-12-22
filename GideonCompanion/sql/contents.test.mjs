@@ -38,7 +38,11 @@ test('la franja de tags muestra solo Etiquetas vinculadas en SQL, sin clasificac
 
 test('todos los tipos de Contenido usan el mismo contrato y reflejan cambios directos del SQL',()=>{
  const db=openDatabase(':memory:');try{
+<<<<<<< HEAD
   for(const [table,type,where] of [['rasgos','Rasgo',"tipo='Capacidad'"],['dotes','Dote',"tipo<>'Combo'"],['dotes','Combo',"tipo='Combo'"],['all_skills','Habilidad',"tipo='Habilidad'"],['acciones','Acción',"tipo='Generica'"],['acciones','Intervención',"tipo='Intervención'"],['acciones','Milagro',"tipo='Milagro'"],['efectos','Efecto mágico','1'],['trucos','Truco','1'],['misticas','Mística','1'],['hierophant_passives','Plegaria','1']]){
+=======
+  for(const [table,type,where] of [['rasgos','Rasgo',"tipo='Capacidad'"],['dotes','Dote','1'],['all_skills','Habilidad',"tipo='Habilidad'"],['acciones','Acción',"tipo='Generica'"],['acciones','Intervención',"tipo='Intervención'"],['acciones','Milagro',"tipo='Milagro'"],['efectos','Efecto mágico','1'],['trucos','Truco','1'],['misticas','Mística','1'],['hierophant_passives','Plegaria','1']]){
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
    const row=db.prepare('SELECT * FROM '+table+' WHERE '+where+' LIMIT 1').get(),field=table==='efectos'?'efecto_base':'descripcion';
    const text='Contenido SQL de '+type;
    db.prepare('UPDATE '+table+' SET '+field+'=? WHERE id=?').run(text,row.id);
@@ -71,6 +75,7 @@ test('creador, ficha y magia leen los textos y campos del SQL con requisitos com
  }finally{db.close();}
 });
 
+<<<<<<< HEAD
 test('Contenido oculta la adquisición de 0 XP y conserva precios, requisitos y otros costes',()=>{
  const db=openDatabase(':memory:');try{
   const original=db.prepare("SELECT * FROM dotes WHERE nombre='Mano del Juez'").get();
@@ -92,6 +97,8 @@ test('Contenido oculta la adquisición de 0 XP y conserva precios, requisitos y 
  }finally{db.close();}
 });
 
+=======
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
 test('Contenido omite campos ausentes, conserva controles e impide HTML de reglas ejecutable',()=>{
  const html=contentCard({id:1,nombre:'<script>título</script>',descripcion:'<img src=x onerror=alert(1)>\n\n**Efecto:** [[Aturdimiento]]'},{type:'Rasgo',footer:'<button data-test>Usar</button>'});
  assert(!html.includes('<script>'));assert(!html.includes('<img src=x'));assert(!html.includes('content-facts'));assert(html.includes('[[Aturdimiento]]'));assert(html.includes('<button data-test>Usar</button>'));
@@ -101,6 +108,7 @@ test('Contenido omite campos ausentes, conserva controles e impide HTML de regla
   const before=snapshot();catalogue(db);contentReader(db).character(character(db,1));assert.deepEqual(snapshot(),before);
  }finally{db.close();}
 });
+<<<<<<< HEAD
 
 test('la galería conserva la dirección de las referencias y distingue las etiquetas del tipo, flujo y acceso',async()=>{
  const {assetSamples}=await import('./asset-samples.mjs');
@@ -126,3 +134,5 @@ test('la galería conserva la dirección de las referencias y distingue las etiq
   assert.deepEqual(db.prepare('PRAGMA foreign_key_check').all(),[]);
  }finally{db.close();}
 });
+=======
+>>>>>>> db6edc9596054db82638d858741f56996623ff74

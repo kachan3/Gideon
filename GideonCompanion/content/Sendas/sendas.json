@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "revision": "2026-12-14",
+=======
+  "revision": "2026-12-03",
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
   "sendas": [
     {
       "nombre": "Senda del Arcanista",
@@ -23,12 +27,15 @@
           "descripcion": "Elegí una Epifanía del repertorio disponible en la campaña. Sus efectos, trucos, místicas y pasivas forman tu repertorio mágico inicial. La Epifanía inicial concedida por la Senda se obtiene sin pagar su coste de aprendizaje.\n\nTambién recibís un Artefacto Arcano, con PL fijo y una reserva de cargas propia. Puede provenir de tu institución, servicio militar, familia o maestro. No podés modificarlo invirtiendo NE. Si es físicamente compatible con tu herramienta del lanzador, podés reunir ambos en un objeto que conserve las funciones de los dos.",
           "xp_requerida": 0,
           "fuente": "20_Contenido/Senda_Arcanista/Arcanista_01_Habilidades_Insignia.md"
+<<<<<<< HEAD
         },
         {
           "nombre": "Prodigio Taumaturgo",
           "descripcion": "Una vez por turno, cuando obtenés un éxito en una tirada de Spellweave, podés elevar sus NE base hasta el menor de estos dos valores: tu Nivel de Inteligencia o el máximo de NE que podrías obtener con el valor de Arcana aplicable a esa tirada. Hacelo después de determinar el éxito y antes de aplicar Ventaja o Desventaja.\n\nPara este límite, usá Arcana después de aplicar las dificultades que modifiquen su valor. Por ejemplo, con Arcana 40 y Nivel de Inteligencia 5, el Rasgo puede elevar la tirada hasta 4 NE. Con Arcana 75, Nivel de Inteligencia 5 y una dificultad Muy Difícil (−30), el valor aplicable de Arcana es 45, por lo que también puede elevarla hasta 4 NE. La Ventaja o Desventaja que corresponda se aplica después sobre los NE establecidos por este Rasgo.",
           "xp_requerida": 10,
           "fuente": "20_Contenido/Senda_Arcanista/Arcanista_01_Habilidades_Insignia.md"
+=======
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
         }
       ],
       "dotes": [
@@ -103,6 +110,7 @@
           "descripcion": "Al amanecer o al concluir un Descanso Largo, entoná la Plegaria de tu Dogma. Solo podés mantener una activa; no consume Maná continuo y dura toda la jornada o hasta el siguiente Descanso Largo.\n\nManifestar Intervención cuesta 2 PM. La intervención elegida indica si requiere 1 acción, 2 acciones o 1 Reacción.\n\nManifestar Milagro cuesta 5 PM y 1 Omen. El milagro determina su coste de acciones; los milagros iniciales requieren 3 acciones.",
           "xp_requerida": 0,
           "fuente": "20_Contenido/Senda_Hierofante/Hierofante_01_Habilidades_Insignia.md"
+<<<<<<< HEAD
         },
         {
           "nombre": "Regalo de Demesteria",
@@ -120,6 +128,20 @@
         }
       ],
       "dotes": [],
+=======
+        }
+      ],
+      "dotes": [
+        {
+          "nombre": "Regalo de Demesteria",
+          "descripcion": "Definí tu pacto con Demesteria. Como emisario del Bien Supremo recibís la etiqueta Bienaventurado y elegís un Dogma.\n\nTu fe y tus prácticas están protegidas bajo la ley imperial, pero seguís sujeto a las mismas obligaciones legales y morales que los demás ciudadanos.\n\nEl pacto con los Daemonis corresponde al emisario del Mal, perseguido por la ley imperial y reservado a campañas clandestinas o antagonistas."
+        },
+        {
+          "nombre": "¡Fe, Protégeme!",
+          "descripcion": "Cuando seas objetivo de una habilidad, objeto, ataque o hechizo de tu antítesis planar o sufras sus efectos directos, contrarrestás automáticamente sus efectos sobre vos con Fe.\n\nLa etiqueta de tu antítesis es Daemonis si sos Emisario del Bien Supremo y Bienaventurado si sos Emisario del Mal."
+        }
+      ],
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
       "elecciones": [
         "El repertorio del creador corresponde al Bien Supremo. El pacto con los Daemonis depende del tipo de campaña y se acuerda con el narrador."
       ],

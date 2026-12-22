@@ -5,7 +5,11 @@
 ## 00_Proyecto — Gobierno
 | Archivo | Qué es | Madurez |
 |---|---|---|
+<<<<<<< HEAD
 | [AGENTS.md](../AGENTS.md) | Guía única de trabajo, autoridad documental, incorporación, revisión y alertas de estructura SQL. | 🟢 |
+=======
+| `INSTRUCCIONES_ASISTENTE.md` | Rol del asistente, criterio de incongruencia/esqueleto, [jerarquía de fuentes vigente](INSTRUCCIONES_ASISTENTE.md#fuentes-y-jerarquía) | 🟢 |
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
 | `Vocabulario_Oficial.md` | Términos canónicos, alias, desambiguación de "Nivel", disputas abiertas | 🟢 (vivo) |
 | `Informe_Analisis_y_Reestructuracion_2026-07-02.md` | Análisis completo: redundancias, contradicciones C-1…C-11, arquitectura, dependencias | 🟢 |
 | `Indice_General.md` | Este archivo | 🟢 (vivo) |
@@ -47,7 +51,11 @@
 | `Core_14_Equipamiento.md` | §14: armas, armaduras x/y/z, escudos | 🔴 (tablas de armas vacías) |
 | [Herramientas del Lanzador](../20_Contenido/Herramientas_del_Lanzador.md) | Libro de Conjuros, Bastón y Espada: dominio y beneficios; canon 2026-11-23 | 🟢 |
 | `DMs_Blacksmit.md` | Herrería del DM: arma base (palo), 3 categorías (Burda/Cotidiana/Militar), sistema de puntos de balance ±1, plantilla para armar armas a pedido — canon 2026-07-15 | 🟡 (clasificación +/− de propiedades pendiente) |
+<<<<<<< HEAD
 | [Dotes](../20_Contenido/Dotes/Index.md) | Fichas individuales de dotes, [Combos](../10_Reglas/Combos.md) y Epifanías. [Reglas generales](../20_Contenido/Core_15_Talentos_y_Dotes.md). | 🟢 |
+=======
+| [Dotes](../20_Contenido/Dotes/Index.md) | Fichas individuales de dotes, Combos y Epifanías. [Reglas generales](../20_Contenido/Core_15_Talentos_y_Dotes.md). | 🟢 |
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
 | `Core_16_Virtudes_y_Desgracias_ELIMINADA.md` | §16: sistema eliminado (histórico; rescates migrados a §18) | ⚫ |
 | `Core_17_Ritos.md` | §17: Fénix, Vínculo Dragón, 4 ritos en esqueleto | 🔴 |
 | `Core_19_Milagro_y_Pecado.md` | §19: marco narrativo, sin mecánicas | 🔴 |
@@ -78,16 +86,25 @@
 
 ## 50_Herramientas
 
+<<<<<<< HEAD
 Las hojas de cálculo quedan excluidas de las [fuentes del canon](../AGENTS.md#2-autoridad-documental).
 
 
+=======
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
 **Referencia de Etiquetas (consolidado 2026-11-03):** `outputs/01a17dd3-346a-7b33-83eb-672de6cded28/Gideon_Catalogo_Etiquetas_Consolidado.xlsx`. Catálogo con filtros, reglas, pendientes y fuentes por archivo/línea; Bien Mayor/Celestial reunidos bajo Bienaventurado (provisional), etiquetas de Senda con nombre directo (Valor, Sombra, etc.), General definida como acceso a compra sujeto a requisitos y XP, y propiedad Dual retirada por obsolescencia.
 
 | Archivo | Qué es | Madurez |
 |---|---|---|
+<<<<<<< HEAD
 | `Auto Character Sheet.xlsx` | Ficha automática histórica. | ⚫ |
 | `Simulador_Tiradas_Enfrentadas.xlsx` | Simulador de enfrentadas. | Auxiliar |
 | `Matriz_Componentes_Spellcasting.xlsx` | Matriz de componentes de conjuros. | Auxiliar |
+=======
+| `Auto Character Sheet.xlsx` | **Fuente X** — ficha automática. PG Reales ¼ y Comatoso 4 **ratificados por C-1**; Roller corregido a `<=` (C-8, 2026-07-03). Quedan bugs menores (ver Informe) | 🟡 |
+| `Simulador_Tiradas_Enfrentadas.xlsx` | Cálculo exhaustivo de enfrentadas — bandas ✓ canon; **ventaja de tier corregida a +8** (D-3, 2026-07-03); Portento/Pifia sigue siendo propuesta (D-2) | 🟡 |
+| `Matriz_Componentes_Spellcasting.xlsx` | Libro de trabajo con pestañas por cada componente de conjuro (`Efectos`, `Mediums`, `Shapes`, `Modificadores`, `Duración`, `Requisitos`), fórmulas `X / 2X / X+Y` y matriz cruzada de restricciones/obligaciones `Categoría[...]` — 2026-10-19 | 🟡 (boceto vivo) |
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
 
 ## 90_Control — Canon y diagnóstico
 | Archivo | Qué es | Madurez |

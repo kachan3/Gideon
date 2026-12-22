@@ -8,10 +8,15 @@ El presupuesto de propiedades y la exigencia de balance 0 del catálogo del Core
 
 Las armas son una **pieza clave de Gideon**. Toda arma puede entenderse por sus **propiedades** y sus **atributos**. Este módulo no solo lista armas terminadas para que los personajes las empleen: entrega también las **bases para armar cualquier combinación** que un jugador pueda solicitar, siempre dentro de las **normas de balance** que siguen.
 
+<<<<<<< HEAD
 Las reglas de las maniobras defensivas con escudo se encuentran en [Reacciones Defensivas](../10_Reglas/Reacciones_Defensivas.md#defensa-con-escudo). Este módulo desarrolla las propiedades y protección de sus bases.
 
 ## 2. Referencia de diseño
 
+=======
+## 2. Referencia de diseño
+
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
 Las armas se construyen a partir del presupuesto de su categoría, su nivel y sus propiedades.
 
 ## 3. Nivel y daño (1–10)
@@ -410,6 +415,7 @@ Existen tres bases. Cada escudo del personaje tiene Nivel de Equipo de 1 a 10 y 
 
 La protección se aplica a Cortante, Punzante y Contundente cuando corresponde bloquear según [Reacciones Defensivas](../10_Reglas/Reacciones_Defensivas.md#defensa-con-escudo). No es una protección pasiva permanente. El broquel mantiene los requisitos habituales de Deflectar y Parry, sustituyendo el arma con Guardia y la habilidad Paradas por el broquel y Bloqueo.
 
+<<<<<<< HEAD
 El escudo solo puede bloquear amenazas con el tag `Físico`. Para interponerlo, necesitás tenerlo equipado en una mano.
 
 ### Protección al estar Cubierto
@@ -418,9 +424,15 @@ Mientras estés **Cubierto**, restá la **Protección del escudo** del daño de 
 
 **Cubierto termina al inicio de tu próximo turno o al quedar Incapacitado.**
 
+=======
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
 Se usa la curva común F(N) = (40.000^((N − 1) / 9) − 1) / 39.999.
 Peso = piso(Peso mínimo + (Peso máximo − Peso mínimo) × F(N)), en kg.
 Precio = redondear(Precio mínimo + (Precio máximo − Precio mínimo) × F(N)), en oro.
 Protección se redondea hacia arriba; peso hacia abajo y precio al entero más cercano. Se respetan los extremos de nivel 1 y 10. El frontend calcula estos valores al elegir base y nivel.
 
+<<<<<<< HEAD
 Cobertura Media aplica las reglas de [Coberturas](../10_Reglas/Coberturas.md): hacer blanco es Complicado y se recibe la mitad del daño de Ráfagas físicas cuando el escudo se interpone.
+=======
+Cobertura Media aplica las reglas de [Coberturas](../10_Reglas/Coberturas.md): hacer blanco es Complicado y se recibe la mitad del daño de Ráfagas físicas cuando el escudo se interpone.
+>>>>>>> db6edc9596054db82638d858741f56996623ff74

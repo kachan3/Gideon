@@ -143,6 +143,7 @@ export function coreTexts(db) {
     if(s.body&&!/^(Notación|Resolución|Acciones con|Otras acciones)/.test(n)) add('accion',n,s.body,actions,[],true);
   }
   const reactive=find('Reacciones_Defensivas');
+<<<<<<< HEAD
   for(const i of reactive.items.filter(i=>/ · /.test(i.name))) {
     const name=i.name.split(' · ')[0];
     add('maniobra',name,i.body,reactive,[],['Interceptar','Cubrirse'].includes(name));
@@ -152,6 +153,9 @@ export function coreTexts(db) {
     const covered=shieldEquipment.body.match(/Mientras estés \*\*Cubierto\*\*[\s\S]*?\n\n\*\*Cubierto termina[\s\S]*?(?=\n\n## |$)/);
     if(covered)add('regla','Protección al estar Cubierto',covered[0],smith);
   }
+=======
+  for(const i of reactive.items.filter(i=>/ · /.test(i.name))) add('maniobra',i.name.split(' · ')[0],i.body,reactive);
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
   for(const i of equip.items.filter(i=>i.section==='Propiedades de las Armas')) add('propiedad',i.name,i.body,equip);
   for(const r of smith.rows.filter(r=>r.header[0]==='Arma'&&r.header[1]==='Propiedades')) addRow('arma',r,smith,short(r.name));
   for(const r of smith.rows.filter(r=>r.header[0]==='Desventaja'&&r.header[1]==='Penalización al ataque')) addRow('propiedad',r,smith);

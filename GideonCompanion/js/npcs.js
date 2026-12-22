@@ -1,4 +1,7 @@
+<<<<<<< HEAD
 import {actionCost} from './action-cost.js';
+=======
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
 import {npcHealth,memberActions,actionsUsed,canDefend,SITUATIONS,setNPCAguante} from './npc-rules.js';
 import {CIRCUMSTANCES} from './roll-rules.js';
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -30,7 +33,11 @@ function statblock(n){
  <p class="description">Velocidad: ${n.velocidades.map(v=>`${v.tipo} ${v.valor} u`).map(esc).join(' · ')}</p>
  <p class="description">Sentidos: ${n.sentidos.map(s=>`${s.tipo} (${s.precision})`).map(esc).join(' · ')}</p>
  ${n.rasgos.map(r=>`<div class="npc-trait"><strong>${esc(r.nombre??label(r.id))}${r.cantidad==null?'':' ('+r.cantidad+')'}</strong><p class="description">${esc(r.descripcion)}</p></div>`).join('')}
+<<<<<<< HEAD
  <h3>Acciones</h3>${n.acciones.map(a=>`<div class="npc-trait"><strong>${esc(a.nombre)}</strong> <small>${a.coste==null?'':actionCost(a.coste+' PA')}</small>${a.valor==null?'':` <button data-npc-action="${esc(a.id)}">Tirar · ${a.valor}</button>`}<p class="description">${esc(a.descripcion)}</p></div>`).join('')}
+=======
+ <h3>Acciones</h3>${n.acciones.map(a=>`<div class="npc-trait"><strong>${esc(a.nombre)}</strong> <small>${a.coste==null?'':a.coste+' PA'}</small>${a.valor==null?'':` <button data-npc-action="${esc(a.id)}">Tirar · ${a.valor}</button>`}<p class="description">${esc(a.descripcion)}</p></div>`).join('')}
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
  ${[['retaliaciones','Retaliación'],['acciones_epicas','Acciones Épicas']].map(([key,name])=>n[key]?.length?`<h3>${name}</h3>${n[key].map(a=>`<div class="npc-trait"><strong>${esc(a.nombre)}</strong><p class="description">${esc(a.descripcion)}</p></div>`).join('')}`:'').join('')}</div>`;
 }
 export function setupNPCViews({show,current,api,error}){
@@ -91,7 +98,11 @@ export function setupNPCViews({show,current,api,error}){
    body.innerHTML=`<p>${rosterSummary(group)}</p><p class="description">Acciones conjuntas ${group.acciones_maximas-group.acciones_usadas} / ${group.acciones_maximas}. Las excepciones individuales se llevan debajo.</p>${readOnly?'':`${aguanteForm(n)}<p class="hint">Esbirros: una Maniobra Defensiva por ronda, básica y con coste de 1 Reacción; Arrebatado la impide.</p><form data-all class="row-form">${n.salud.tipo==='golpes'?'<label><input name="grave" type="checkbox"> Herida Grave</label>':'<label>Heridas finales por integrante<input name="heridas" type="number" min="1" value="1" required></label>'}<button>Aplicar impacto a todos</button></form>`}
    <div class="npc-members">${group.integrantes.map(m=>{
     const h=npcHealth(n,m),used=actionsUsed(group,m),total=memberActions(group,m);return `<article class="npc-member ${h.caido?'npc-fallen':''}" data-member="${m.id}"><div class="item-head"><h3>${esc(m.nombre)}</h3><span class="${h.caido?'bad':'good'}">${h.caido?'Caído':'En pie'}</span></div><p>${healthText(n,m)}</p><p class="description">${m.estados.length?esc(m.estados.join(' · ')):'Sin estados'} · Acciones ${used} / ${total} · Reacciones usadas ${m.reacciones_usadas} / ${n.defensa_esbirro?.maniobras_por_ronda??1}</p>
+<<<<<<< HEAD
     ${readOnly?'':`<div class="item-actions">${n.salud.tipo==='golpes'?'<button data-hit="normal">Golpe</button><button data-hit="grave">Herida Grave</button>':`<form data-hit-form class="row-form"><label>Heridas finales<input name="heridas" type="number" min="1" value="1" required></label><button>Aplicar heridas</button></form>`}<button data-defend ${h.caido||!canDefend(m,n)?'disabled':''}>Defensa ${n.defensa_esbirro?.version??'basica'} · ${actionCost('1 Reacción')}</button><button data-extra ${h.caido||m.ajuste_acciones<=0||group.acciones_usadas<group.acciones_maximas||used>=total?'disabled':''}>Acción adicional</button></div><details><summary>Ajustar heridas y estados</summary><form data-edit class="stack"><div class="grid">${(n.salud.tipo==='golpes'?['golpes','graves']:['heridas','graves']).map(k=>`<label>${label(k)} recibidas<input name="${k}" type="number" min="0" value="${m[k]}" required></label>`).join('')}<label>Ajuste de acciones<input name="ajuste_acciones" type="number" min="-3" max="20" value="${m.ajuste_acciones}" required></label></div><label>Estados separados por coma<input name="estados" value="${esc(m.estados.join(', '))}" placeholder="Arrebatado, Aturdido"></label><button>Guardar integrante</button></form></details>`}</article>`;}).join('')}</div>`;
+=======
+    ${readOnly?'':`<div class="item-actions">${n.salud.tipo==='golpes'?'<button data-hit="normal">Golpe</button><button data-hit="grave">Herida Grave</button>':`<form data-hit-form class="row-form"><label>Heridas finales<input name="heridas" type="number" min="1" value="1" required></label><button>Aplicar heridas</button></form>`}<button data-defend ${h.caido||!canDefend(m,n)?'disabled':''}>Defensa ${n.defensa_esbirro?.version??'basica'} · 1 Reacción</button><button data-extra ${h.caido||m.ajuste_acciones<=0||group.acciones_usadas<group.acciones_maximas||used>=total?'disabled':''}>Acción adicional</button></div><details><summary>Ajustar heridas y estados</summary><form data-edit class="stack"><div class="grid">${(n.salud.tipo==='golpes'?['golpes','graves']:['heridas','graves']).map(k=>`<label>${label(k)} recibidas<input name="${k}" type="number" min="0" value="${m[k]}" required></label>`).join('')}<label>Ajuste de acciones<input name="ajuste_acciones" type="number" min="-3" max="20" value="${m.ajuste_acciones}" required></label></div><label>Estados separados por coma<input name="estados" value="${esc(m.estados.join(', '))}" placeholder="Arrebatado, Aturdido"></label><button>Guardar integrante</button></form></details>`}</article>`;}).join('')}</div>`;
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
    if(readOnly)return;
    const act=async b=>{try{await patch(group,b);const updated=data.grupos.find(x=>x.id===group.id);if(updated)draw(updated);else d.close();}catch(e){try{await refresh();}catch{}const updated=data?.grupos.find(x=>x.id===group.id);if(updated)draw(updated);const message=document.createElement('p');message.className='bad';message.setAttribute('role','alert');message.textContent=e.message;body.prepend(message);}};
    bindAguante(body,values=>act({operacion:'aguante',...values}));

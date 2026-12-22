@@ -1,4 +1,7 @@
+<<<<<<< HEAD
 import {actionCost} from './action-cost.js';
+=======
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
 import {shieldStats} from './shield-rules.js';
 import {armorStats} from './armor-rules.js';
 import {investXP,confirmAction} from './dialogs.js';
@@ -16,7 +19,11 @@ export function equipmentMainMarkup(p){
  return `<section class="panel" id="defenses-panel"><h2>Defensas</h2><p>${e.estado_carga} · ${e.peso_kg} kg · Movimiento ${e.movimiento_carga} · −${e.acciones_perdidas} acción(es) por carga y mochila</p>${e.mochila_cargada?'<p class="bad">Cargás una mochila. Soltala desde el inventario para recuperar su acción en combate.</p>':''}<div class="toughness-value">${icon('shield')}<span>Toughness</span><strong>${p.derivados.dureza}</strong></div>
  ${totals.length?`<div class="defense-icons" aria-label="Defensas totales por tipo de daño">${totals.map(d=>{const label=`Defensa total · ${d.tipo_dano}: ${d.total??'pendiente'} (base ${d.base??'pendiente'} + protección ${d.mitigacion} − fragilidad ${d.fragilidad}) · ${d.fuentes.join(', ')}`;return `<span class="defense-chip" role="img" aria-label="${esc(label)}" title="${esc(label)}">${icon(d.tipo_dano)}<strong>${d.total===null?'?':d.total<0?'+'+Math.abs(d.total):'−'+d.total}</strong>${d.modificadores.map(m=>`<small title="${esc(m.categoria)}">${m.categoria==='Resistencia'?'×½':'×2'}</small>`).join('')}</span>`;}).join('')}</div>`:''}
  ${e.advertencias.length?`<details><summary>Condiciones de la armadura</summary>${e.advertencias.map(s=>`<p class="muted">${esc(s)}</p>`).join('')}</details>`:''}</section>
+<<<<<<< HEAD
  <section class="panel" id="attacks-panel"><h2>Ataques</h2><div class="attack-list">${e.ataques.map(a=>`<article class="attack-card ${a.equipado?'':'muted'}"><div class="item-head"><button type="button" class="attack-roll" data-roll-attack="${a.item_id??'desarmado'}" ${a.equipado?'':'disabled'} aria-label="Tirar ataque ${esc(a.nombre)}">${icon(a.item_id==null?'hand':'sword')}${esc(a.nombre)}</button><span class="tag">${a.equipado?actionCost(a.pa+' PA'):'Guardada'}</span></div><div class="attack-values"><span title="${esc(a.skill)}">${esc(a.skill)} <strong>${a.valor}</strong></span><span title="Daño">${a.formula?esc(a.formula):'Daño pendiente'}</span></div>${a.propiedades.length||a.nota?`<details><summary>Detalles</summary><small>${esc(a.nota||a.propiedades.join(' · '))}</small></details>`:''}</article>`).join('')}</div></section>`;
+=======
+ <section class="panel" id="attacks-panel"><h2>Ataques</h2><div class="attack-list">${e.ataques.map(a=>`<article class="attack-card ${a.equipado?'':'muted'}"><div class="item-head"><button type="button" class="attack-roll" data-roll-attack="${a.item_id??'desarmado'}" ${a.equipado?'':'disabled'} aria-label="Tirar ataque ${esc(a.nombre)}">${icon(a.item_id==null?'hand':'sword')}${esc(a.nombre)}</button><span class="tag">${a.equipado?a.pa+' PA':'Guardada'}</span></div><div class="attack-values"><span title="${esc(a.skill)}">${esc(a.skill)} <strong>${a.valor}</strong></span><span title="Daño">${a.formula?esc(a.formula):'Daño pendiente'}</span></div>${a.propiedades.length||a.nota?`<details><summary>Detalles</summary><small>${esc(a.nota||a.propiedades.join(' · '))}</small></details>`:''}</article>`).join('')}</div></section>`;
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
 }
 export function renderInventory(root,p,c,actions){
  if(!p){root.innerHTML='<div class="panel"><h2>Inventario</h2><p>Selecciona o crea un personaje.</p></div>';return;}

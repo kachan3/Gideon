@@ -26,7 +26,11 @@ test('el Core restaura el catálogo sin cambiar las fichas y mantiene referencia
     const opposed='10_Reglas/Tiradas_Enfrentadas.md';
     assert.equal(one('SELECT texto FROM documentos_reglas WHERE id=?',opposed).texto,
       playerText(readFileSync(new URL('../../'+opposed,import.meta.url),'utf8'),{keepLinks:true}));
+<<<<<<< HEAD
     const faith=one('SELECT descripcion FROM v_rasgos_senda_catalogo WHERE nombre=? AND es_insignia=1','¡Fe, Protégeme!').descripcion;
+=======
+    const faith=one('SELECT descripcion FROM dotes WHERE nombre=?','¡Fe, Protégeme!').descripcion;
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
     assert.match(faith,/contrarrestás automáticamente sus efectos sobre vos con Fe/);
     assert.doesNotMatch(faith,/sin gastar acciones|sin consumir acciones|\bNE\b|anulás|desempate/i);
     const tie=definitions.filter(r=>r.nombre==='Desempate en tiradas enfrentadas');

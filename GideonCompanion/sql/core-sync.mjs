@@ -31,6 +31,7 @@ const displayText = text => plain(text).replace(/^#{1,6}\s+/gm,'').replace(/^>\s
   .replace(/^\s*\|[-:| ]+\|\s*$/gm,'').replace(/\n{3,}/g,'\n\n').trim();
 const nameAliases = {'Conocimiento Mágico':'C. Magico','Escudo Torre':'Torre','¡A Cubierto!':'¡A CUBIERTO!'};
 
+<<<<<<< HEAD
 // Only consume a leading declaration from a current Dote file when its
 // classification has a real destination. Mentions in rules remain untouched.
 function syncDeclaredTags(db,row,atom){
@@ -51,15 +52,26 @@ export function synchronizeCore(db) {
   db.exec(`UPDATE acciones SET es_reaccion=1
     WHERE tipo='Reaccion' AND nro_acciones_pa=0 AND coste_texto IS NULL AND es_reaccion=0
     AND rasgo_id IN (SELECT id FROM rasgos WHERE tipo='Etiqueta' AND nombre='Reacción')`);
+=======
+export function synchronizeCore(db) {
+  db.exec(readFileSync(new URL('./migrations/039_referencias.sql',import.meta.url),'utf8'));
+  ensurePathTraits(db,pathContent.sendas);
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
   const {docs,atoms,extraFields}=coreTexts(db);
   const names = new Map();
   for(const a of atoms.values()) for(const alias of a.aliases) names.set(a.kind+':'+key(alias),a);
   const fields=[...extraFields];
+<<<<<<< HEAD
   const historicalFeats=new Set(db.prepare('SELECT dote_id FROM dotes_senda_reclasificadas').all().map(r=>r.dote_id));
   for(const [table,kinds] of Object.entries(catalogs)) {
     const field=['mediums','shapes','duraciones'].includes(table)?'efecto_base':'descripcion';
     for(const row of db.prepare('SELECT * FROM '+table).all()) {
       if(table==='dotes'&&historicalFeats.has(row.id))continue;
+=======
+  for(const [table,kinds] of Object.entries(catalogs)) {
+    const field=['mediums','shapes','duraciones'].includes(table)?'efecto_base':'descripcion';
+    for(const row of db.prepare('SELECT * FROM '+table).all()) {
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
       row.nombre??=row.intervalo;
       if(row.condicion_especial || row.archivada || /ejemplo|placeholder/i.test(row.nombre)) continue;
       let name=nameAliases[row.nombre]??row.nombre;
@@ -68,7 +80,10 @@ export function synchronizeCore(db) {
       const tag=table==='rasgos'&&row.tipo==='Etiqueta';
       const atomForTag=names.get('etiqueta:'+key('Etiqueta '+name))??(name==='Reacción'?names.get('regla:'+key(name)):undefined);
       let atom=tag?atomForTag:kinds.map(k=>names.get(k+':'+key(name))).find(Boolean);
+<<<<<<< HEAD
       if(table==='dotes')syncDeclaredTags(db,row,atom);
+=======
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
       if(atom&&!tag) atom.aliases.add(row.nombre);
       const miracle=devotionFields.get(table+':'+row.nombre);
       let value=miracle??(atom?displayText(atom.texto):playerText(row[field]));

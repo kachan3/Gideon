@@ -6,8 +6,11 @@
 
 ---
 
+<<<<<<< HEAD
 > **Version desactualizada Ignorar** para determinar las reglas de mesa. La lista conserva el estado del desarrollo en su fecha. Consultá el [índice vigente](../10_Reglas/Index.md).
 
+=======
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
 > **Módulo extraído literalmente de `Gideon Core.md`** (última edición 2026-07-01) en la reestructuración documental del 2026-07-02. Contenido sin modificar. El documento maestro original se conserva íntegro en `99_Archivo/Gideon Core_ORIGINAL_2026-07-01.md`.
 
 ## 21. ESQUELETOS PRIORITARIOS PARA EXPANSIÓN

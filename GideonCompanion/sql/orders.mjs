@@ -8,7 +8,11 @@ export const orderContent=content;
 const one=(db,sql,...args)=>db.prepare(sql).get(...args);
 const honorClass=db=>one(db,"SELECT id FROM clases WHERE nombre='Senda del Honor'")?.id;
 const hasHonor=(db,id)=>Boolean(one(db,'SELECT 1 FROM personajes_clases WHERE personaje_id=? AND clase_id=?',id,honorClass(db)));
+<<<<<<< HEAD
 
+=======
+const combos=comboDefinitions.map(c=>c.nombre);
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
 
 export function ensureOrders(db){
  db.exec(`CREATE TABLE IF NOT EXISTS personajes_ordenes(
@@ -25,7 +29,11 @@ export function ensureOrders(db){
 }
 export function orderCatalogue(db){
  return {fuente:content.fuente,ordenes:content.ordenes,clase_honor_id:honorClass(db),
+<<<<<<< HEAD
   combos:db.prepare("SELECT id,nombre,descripcion FROM dotes WHERE tipo='Combo' ORDER BY id").all(),
+=======
+  combos:db.prepare('SELECT id,nombre,descripcion FROM dotes').all().filter(d=>combos.includes(d.nombre)),
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
   posiciones:content.juramento.posiciones.map(p=>({...p,opciones:p.opciones.map(o=>({...o,descripcion:playerText(o.descripcion).replace(/\*\*|`/g,'')}))}))};
 }
 export function validateOrder(db,b){

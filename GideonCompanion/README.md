@@ -16,6 +16,7 @@ Abrir http://localhost:8000. El servidor escucha solamente en el equipo local.
 Solo hace falta ejecutar `start.cmd` una vez. Si lo abrís de nuevo y Gideon ya está activo, muestra su dirección y termina sin crear otra instancia. Si el puerto está ocupado y no puede identificar el servicio, muestra una explicación sin stacktrace. Para reiniciar Gideon después de cambiar el código, cerrá su consola anterior con Ctrl+C y ejecutá `start.cmd` nuevamente.
 La versión anterior, basada en XML y almacenamiento del navegador, se conserva en `index-xml.html`.
 
+<<<<<<< HEAD
 ### Orden y Juramento en creación
 
 - Usá el [catálogo de Órdenes de Caballería](../20_Contenido/Ordenes_de_Caballeria.md). Mostrá el paso de Orden y Juramento solo para la Senda del Honor. Mantené la elección de Orden separada del atributo Honor y de la descripción de la Senda. Incluí la alternativa sin afiliación.
@@ -23,18 +24,23 @@ La versión anterior, basada en XML y almacenamiento del navegador, se conserva 
 - Permití preparar frases en la creación. Activá su capacidad solo al alcanzar el umbral correspondiente de XP invertida en Dotes de Honor.
 - Al migrar fichas existentes, conservá la afiliación y el valor de Honor. Evitá asignaciones automáticas de Orden, nuevas tiradas de Honor y recompensas retroactivas.
 
+=======
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
 ## Entrar con un personaje
 
 Cada PJ tiene un token aleatorio generado por el servidor. Al terminar el creador se muestra para guardarlo; el botón **Copiar token del PJ** permite copiarlo en cualquier momento mientras está conectado. Para volver a entrar se pega ese token. No se eligen contraseñas ni se muestra una lista pública de personajes. El acceso sólo habilita la ficha correspondiente y sus operaciones.
 
 La migración 018 conserva las fichas anteriores y deja sus tokens iniciales en el archivo local `sql/gideon_companion.db.initial-character-tokens.json`, excluido de Git y del sitio. SQLite guarda sólo la huella de cada token. La sesión de la pestaña conserva la clave para copiarla y recargar la ficha; Salir limpia la sesión. Recuperación y detalles en [`sql/ACCESO.md`](sql/ACCESO.md).
 
+<<<<<<< HEAD
 ## Galería de componentes
 
 Abrí **Assets** desde la navegación o entrá en [Companion/Assets](http://localhost:8000/Companion/Assets/). Editar cambia la muestra local de ese navegador y origen. Para volver a la versión inicial, elegí **Restaurar original** y **Guardar muestra**.
 
 La galería consulta `Companion/Assets/samples.json`. El servidor genera esa respuesta desde SQLite con `sql/asset-samples.mjs` y Pages la guarda al compilar. La selección prioriza campos visibles y relaciones, y desempata por extensión del texto. La galería usa 63 % como ejemplo de Atributo y el mínimo de Dedicación para la Habilidad. La ficha usa los valores del personaje. Las muestras marcadas como reglas proceden del reglamento público. Las ediciones locales se guardan por tipo y registro. Para modificar la apariencia compartida, editá `js/content.js` y `css/content.css` (tarjetas), `js/epiphany-card.js` (Epifanías) o `js/sheet-assets.js` y `css/companion.css` (indicadores y habilidades). La galería reúne los ejemplos con `js/assets.js` y reserva `css/assets.css` para su página. Los objetos se muestran como tarjetas de contenido. El inventario conserva sus propios controles.
 
+=======
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
 ## SQLite y migración
 
 ### Componente de diseño: Contenido
@@ -45,9 +51,13 @@ La galería consulta `Companion/Assets/samples.json`. El servidor genera esa res
 
 `js/content.js` y `css/content.css` representan ese contrato con una cabecera común, etiquetas, datos, requisitos, texto de efecto y secciones adicionales. Las tarjetas pueden estar abiertas o plegadas; los controles de tirar, adquirir, invertir o usar conservan sus operaciones. No se inventan valores para campos ausentes. El modelo es de lectura y no cambia fichas, concesiones, XP ni inventarios.
 
+<<<<<<< HEAD
 La franja de tags muestra únicamente los vínculos explícitos a registros de tipo `Etiqueta` en SQL (`rasgos_tags`, `dotes_tags` o `rasgo_id`). El valor interno `Capacidad` clasifica un registro y no es un tag del Contenido. Flujo y Acceso se presentan como distintivos en la cabecera y conservan sus campos propios. Plegaria, Intervención y Milagro conservan su tipo. La Senda se muestra como dato separado. Si no hay etiquetas vinculadas, se omite la franja.
 
 La sincronización de Combos obtiene las Etiquetas comunes de `10_Reglas/Combos.md`, registra el tipo Combo en la Dote y su acción y enlaza ambas mediante `dotes_tags`. Las declaraciones de Etiqueta al inicio de una ficha de Dote se separan del efecto cuando existe el registro correspondiente. La acción homónima vinculada por `dotes_acciones` comparte las Etiquetas de la Dote.
+=======
+La franja de tags muestra únicamente los vínculos explícitos a registros de tipo `Etiqueta` en SQL (`rasgos_tags`, `dotes_tags` o `rasgo_id`). El valor interno `Capacidad` clasifica un registro y no es un tag del Contenido. Flujo y Senda se muestran como datos separados. Si no hay etiquetas vinculadas, se omite la franja.
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
 
 La jerarquía visual toma como referencia las entradas de Archives of Nethys PF2; el contenido y las reglas son los de Gideon. El mismo componente se usa en creación, ficha, Spellcasting y referencias emergentes. Las Epifanías contienen tarjetas de sus efectos, Trucos y Místicas, y conservan su texto completo en un desplegable.
 
@@ -61,8 +71,11 @@ La copia de lectura está en `content/Sendas/hierofante.json`, derivada de `20_C
 
 ### Textos del Core y referencias
 
+<<<<<<< HEAD
 Aplicá la [guía de sincronización y referencias](../AGENTS.md#7-sincronización-y-comprobaciones). Cuando cambien las Sendas, actualizá también la copia de lectura [sendas.json](content/Sendas/sendas.json) desde sus módulos de origen. Verificá los Rasgos y las Dotes iniciales de todas las Sendas disponibles.
 
+=======
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
 Al iniciar el Companion, SQLite compara los textos del catálogo con los archivos ordenados de `10_Reglas` y `20_Contenido`. Los cambios en esos archivos se incorporan en el siguiente arranque. También se puede ejecutar `node sql/server.mjs --init-only` para sincronizar la base sin iniciar el servidor.
 
 `reglas_atomicas` guarda el ID estable, el nombre y el texto de cada definición. Una mención se guarda, por ejemplo, como `⟦estado-aturdimiento¦aturdida⟧`. El lector muestra «aturdida» y consulta la definición de **Aturdimiento**. El recuadro admite puntero, foco de teclado y toque. Escape lo cierra.

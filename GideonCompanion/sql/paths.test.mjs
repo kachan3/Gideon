@@ -2,8 +2,12 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {openDatabase,catalogue,createCharacter,character,transaction,addProgress} from './server.mjs';
 import {pathContent} from './paths.mjs';
+<<<<<<< HEAD
 import {pathSummary,pathTraitsSheet} from '../js/path-ui.js';
 import {applyPlayerCopy,exportPlayerCopy} from './player-copy.mjs';
+=======
+import {pathSummary} from '../js/path-ui.js';
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
 import {creationPathChoices,devotionSheet} from '../js/path-choices-ui.js';
 import {recordPathChoice} from './path-choices.mjs';
 import {FIXED_VALUES,ATTRIBUTE_ORDER} from '../js/creation-rules.js';
@@ -60,6 +64,7 @@ test('las Sendas fuera de demo se conservan en SQL pero no se pueden elegir por 
 test('los Rasgos de inicio y los Dotes de Senda se conservan por separado',()=>{
  const db=openDatabase(':memory:');try{
   const c=catalogue(db),path=c.clases.find(c=>c.nombre==='Senda del Hierofante'),p=transaction(db,()=>createCharacter(db,withChoice(c,path)));
+<<<<<<< HEAD
   assert(p.rasgos_clase.some(r=>r.nombre==='Manifestación Celestial'));
   assert(!c.clases_dotes.some(d=>d.clase_id===path.id));
   for(const nombre of ['Regalo de Demesteria','¡Fe, Protégeme!']){
@@ -70,11 +75,15 @@ test('los Rasgos de inicio y los Dotes de Senda se conservan por separado',()=>{
    for(const html of [pathSummary(c,{clase_id:path.id}),pathTraitsSheet(p)])assert.equal(html.split(nombre).length,2);
    assert.equal(db.prepare('SELECT COUNT(*) AS n FROM reglas_atomicas WHERE nombre=?').get(nombre).n,1);
   }
+=======
+  assert(p.rasgos_clase.some(r=>r.nombre==='Manifestación Celestial'));assert(c.clases_dotes.some(d=>d.clase_id===path.id));
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
   assert(!p.tags.some(t=>t.nombre==='Bienaventurado'),'El pacto no debe elegirse automáticamente');
   assert.equal(db.prepare('PRAGMA foreign_key_check').all().length,0);
  }finally{db.close();}
 });
 
+<<<<<<< HEAD
 test('las colecciones anteriores reciben los Rasgos sin duplicar Dotes ni tocar su historial',()=>{
  const db=openDatabase(':memory:');try{
   const c=catalogue(db),path=c.clases.find(s=>s.nombre==='Senda del Hierofante');
@@ -103,6 +112,8 @@ test('las colecciones anteriores reciben los Rasgos sin duplicar Dotes ni tocar 
  }finally{db.close();}
 });
 
+=======
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
 test('el Dogma elegido concede su repertorio y sólo Justicia permite adquirir Mano del Juez',()=>{
  const db=openDatabase(':memory:');
  try{

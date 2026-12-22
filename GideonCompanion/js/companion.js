@@ -1,4 +1,7 @@
+<<<<<<< HEAD
 import {metric,skillCard} from './sheet-assets.js';
+=======
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
 import {contentCard} from './content.js';
 import {epiphanyDetails} from './epiphany-card.js';
 import {shadowSheet,bindShadow} from './shadow-ui.js';
@@ -95,11 +98,21 @@ function rollSkill(id){const s=character.skills.find(s=>s.id===id);openDice({tit
   function updateMagic(){renderSpellcasting($('#spellcasting-view'),character,{error,current:()=>character,roll:rollSkill,cast:async body=>{const result=await api(`personajes/${character.id}/conjuros`,'POST',body);character=result.personaje;renderSheet();return result.tirada;},useTrick:(id,settings={})=>mutate('trucos','POST',{truco_id:id,...settings})});}
 function openEquipment(mode='inventory'){openGear({current:()=>character,catalog,request:async(route,body)=>{await mutate(route,'POST',body);},onChange:()=>renderSheet()},mode);}
 function updateInventory(){if(character)gearLauncher($('#inventory-view'),character,()=>openEquipment(),body=>mutate('asignar-equipo','POST',body),catalog,(route,body)=>mutate(route,'POST',body));}
+<<<<<<< HEAD
 function itemMarkup(a){
  const footer='<div class="item-actions">'+(a.elemento?.permite_inversion_adicional?'<button data-invest="'+a.id+'">Invertir más XP</button>':'')+(a.elemento?.solo_concesion_senda?'':'<button data-remove="'+a.id+'">Retirar</button>')+'</div>';
  if(a.epifania_id)return epiphanyDetails(catalog.epifanias.find(e=>e.id===a.epifania_id),{owned:true})+footer;
  return contentCard(a.elemento,{type:'Dote',classes:'list-item',facts:[['Inversión',a.xp_invertida>0?a.xp_invertida+' XP':null],['Origen',a.origen]],footer});
 }
+=======
+function metric(label,value,detail=''){return `<div class="metric"><span>${label}</span><strong>${esc(value)}</strong><span>${esc(detail)}</span></div>`;}
+function itemMarkup(a){
+ const footer='<div class="item-actions">'+(a.elemento?.permite_inversion_adicional?'<button data-invest="'+a.id+'">Invertir más XP</button>':'')+(a.elemento?.solo_concesion_senda?'':'<button data-remove="'+a.id+'">Retirar</button>')+'</div>';
+ if(a.epifania_id)return epiphanyDetails(catalog.epifanias.find(e=>e.id===a.epifania_id),{owned:true})+footer;
+ return contentCard(a.elemento,{type:'Dote',classes:'list-item',facts:[['Inversión',a.xp_invertida+' XP'],['Origen',a.origen]],footer});
+}
+function skillCard(skill){return '<div class="content-skill-row">'+contentCard(skill,{type:skill.tipo,classes:'content-skill',status:skill.valor+'% · Nv '+Math.floor(skill.valor/10)})+'<button type="button" class="skill-roll" data-roll-skill="'+skill.id+'" aria-label="Tirar '+esc(skill.nombre)+' '+skill.valor+'">Tirar '+skill.valor+'%</button></div>';}
+>>>>>>> db6edc9596054db82638d858741f56996623ff74
 function target(a){return a.dote_id?{dote_id:a.dote_id}:a.epifania_id?{epifania_id:a.epifania_id}:{item_id:a.item_id};}
 function actionMarkup(action,character){
  const skill=character.skills.find(s=>s.id===action.skill_uso_id),blocked=action.skill_uso_minimo!=null&&(skill?.valor??0)<action.skill_uso_minimo;
