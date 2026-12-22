@@ -1,0 +1,140 @@
+{
+  "id": "kor_zath_greba_rota",
+  "version": 2,
+  "nombre": "Kor-Zath, campeón de la greba rota",
+  "perfil": "jefe",
+  "origen": "La grieta de WindCutter",
+  "descripcion": "Saurio corpulento con coraza, yelmo y placas remachadas. Defiende el cofre robado. Su pierna derecha carece de greba, una debilidad visible que permite planear el combate.",
+  "atributos": {
+    "fuerza": 35,
+    "vitalidad": 40,
+    "agilidad": 30,
+    "instinto": 45,
+    "caracter": 40,
+    "inteligencia": 35,
+    "voluntad": 55
+  },
+  "combate": {
+    "melee": 60,
+    "proyectiles": 30,
+    "arcana": 15
+  },
+  "especialidades": {
+    "bloqueo": 65,
+    "atletismo": 45,
+    "carga": 40,
+    "paradas": 60,
+    "evasion": 30
+  },
+  "velocidades": [
+    {
+      "tipo": "terrestre",
+      "valor": 5
+    }
+  ],
+  "sentidos": [
+    {
+      "tipo": "vista",
+      "precision": "preciso"
+    },
+    {
+      "tipo": "oido",
+      "precision": "impreciso"
+    },
+    {
+      "tipo": "olfato",
+      "precision": "impreciso"
+    }
+  ],
+  "defensas": {
+    "dureza": 4,
+    "armadura": {
+      "cortante": 5,
+      "punzante": 3,
+      "contundente": 3
+    }
+  },
+  "salud": {
+    "tipo": "heridas",
+    "maximo": 14
+  },
+  "rasgos": [
+    {
+      "id": "jefe",
+      "nombre": "Jefe",
+      "descripcion": "Posee Retaliación: Recolocarse. Tamaño Normal, tier 0. Salud por heridas: MH 14."
+    },
+    {
+      "id": "inmune_temor",
+      "nombre": "Inmune al temor",
+      "descripcion": "Inmunidad al temor de los hombres lagarto."
+    },
+    {
+      "id": "greba_rota",
+      "nombre": "Pierna derecha descubierta",
+      "descripcion": "La pierna derecha, zona 6 al Apuntar, tiene armadura C/P/Co 0/0/0. Conserva Dureza 4 y Protección 2 del escudo si está Cubierto: mitigación 4/4/4 sin escudo y 6/6/6 Cubierto. La abertura es visible desde el inicio. Aplicar el procedimiento normal de Apuntar."
+    },
+    {
+      "id": "equipo",
+      "nombre": "Equipo y entrenamiento",
+      "descripcion": "Espada larga nivel 2 en mano principal: Guardia, Multiuso Cortante/Punzante, Ventaja de Rango y Versátil (Wounding 1 al usarla a dos manos). Rodela nivel 2 en secundaria. Placas pesadas Cortante nivel 3: entrenado y Carga 40 satisface el requisito; mantiene 3 PA. Sigilo tiene Desventaja 1."
+    },
+    {
+      "id": "tactica",
+      "nombre": "Táctica y aperturas",
+      "descripcion": "Normalmente Espada → Cubrirse → reservar 1 PA. Para apartar a quien alcanza el cofre: Empuje → Cubrirse, sin Reacciones reservadas. Para recuperar WindCutter: Empuje → Espada; queda Arrebatado y expuesto. Coordinar agresores agota su reenfoque; Punzante y Contundente atraviesan mejor las placas."
+    },
+    {
+      "id": "encuentro",
+      "nombre": "Encuentro",
+      "descripcion": "Usarlo solo tras resolver o evitar la patrulla. Permitir rodearlo entre columnas para alcanzar el cofre destrabado con WindCutter, espada larga nivel 6 con proyectiles de viento cortante hasta 6 bloques. La habilidad y fórmula del proyectil siguen pendientes de definición."
+    }
+  ],
+  "acciones": [
+    {
+      "id": "rugido_fear",
+      "nombre": "Rugido aterrador · Fear 4",
+      "coste": 1,
+      "descripcion": "Una vez por encuentro. Afecta a los enemigos a 6 bloques o menos que puedan oírlo, salvo inmunidad al temor. Valor de Miedo 4: cada afectado realiza una Tirada de Miedo Básica con Coraje. Éxito con NE ≥ 4: Miedo 0. Éxito con NE < 4: Miedo 1 (Pavoroso). Fallo con NF < 6: Miedo 2 (Asustado). Fallo con NF ≥ 6: Miedo 3 (Aterrado). Aplicar las restricciones de cada estado y restar el nivel de Miedo de los NE de las tiradas salvo Coraje. El miedo se reduce mediante los Momentos Heroicos del reglamento y se limpia al neutralizar su fuente. No requiere una tirada de ataque de Kor-Zath."
+    },
+    {
+      "id": "espada",
+      "nombre": "Espada de guardia",
+      "valor": 60,
+      "coste": 1,
+      "descripcion": "Físico, Melee, alcance 1. Daño cortante o punzante NE + 5 (espada 2 + Nivel de Fuerza 3). Usada a una mano. Al cambiar a dos manos obtiene Wounding 1 y debe liberar la mano del escudo."
+    },
+    {
+      "id": "cubrirse",
+      "nombre": "Cubrirse",
+      "coste": 1,
+      "descripcion": "Alza la rodela: Protección 2. Mitigación total C/P/Co 11/9/9 en zonas protegidas y 6/6/6 en pierna derecha. Sin Cubierto: 9/7/7 y 4/4/4 respectivamente. Se aplican duración y excepción a Arrebatado de Cubrirse."
+    },
+    {
+      "id": "empuje_rodela",
+      "nombre": "Empuje de rodela",
+      "valor": 65,
+      "coste": 2,
+      "descripcion": "Máximo una vez por turno. Excepción de esta ficha: permite Forcejear con la rodela equipada sin mano libre. Bloqueo 65 enfrentado a Melee, Atletismo o Evasión del objetivo, si puede oponerse. Al vencer, empuja 1 bloque o deja Tumbado; no causa daño. Aplicar Arrebatado normalmente."
+    },
+    {
+      "id": "interceptar",
+      "nombre": "Interceptar",
+      "valor": 65,
+      "descripcion": "Defensa básica con Bloqueo 65 y escudo; respeta percepción y enfoque."
+    },
+    {
+      "id": "paradas",
+      "nombre": "Deflectar / Parry",
+      "valor": 60,
+      "descripcion": "Paradas 60 con Guardia. Deflectar es básica contra el agresor enfocado; Parry cuesta 1 Reacción y puede interrumpir un Combo."
+    }
+  ],
+  "retaliaciones": [
+    {
+      "nombre": "Recolocarse",
+      "descripcion": "1 Reacción, máximo una vez por ronda. Tras resolverse un ataque Melee fallido contra él con NF finales ≥ 5, puede Retroceder 1 bloque hacia una casilla libre sin provocar ataque de oportunidad. No causa daño. Debe poder actuar y estar libre de Arrebatado; consume una Reacción reservada."
+    }
+  ]
+}
+

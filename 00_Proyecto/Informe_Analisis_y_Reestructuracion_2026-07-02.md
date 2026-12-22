@@ -33,7 +33,7 @@ Descubiertos leyendo el conjunto (no son los genéricos del género):
 | **Motor de Resolución 1d100** | Éxito/fallo, NE/NF, críticos, enfrentadas, modificadores, tiers | `Core_11` (§11.1–11.2, 11.6–11.8), `Motor_v2_BORRADOR`, Simulador | Absolutamente todo |
 | **Personaje** | Atributos/habilidades, creación, progresión | `Core_11` (§11.2, §11.15), `Creacion_de_Personaje`, propuestas XP/Entrenamiento, hoja X | Combate, Magia, Sendas |
 | **Combate, Daño y Estados** | Daño→heridas, estados críticos y alterados, reacciones, zonas | `Core_11` (§11.3–11.5, 11.9–11.16), `Core_18` | Sendas, Equipo, Magia |
-| **Magia** | Maná/Stamina, flujos, Spellcasting v2, Sacrificio Arcano | `Core_13`, `Reglas_Directivas_de_la_Magia` | Sendas, Talentos, Artefactos |
+| **Magia** | Maná/Stamina, flujos, Spellcasting Modular v3, Sacrificio Arcano | `Core_13`, `Reglas_Directivas_de_la_Magia` | Sendas, Talentos, Artefactos |
 | **Sendas** (clases) | Las 10 vocaciones divinas — regla + contenido mezclados | `Core_12` | Personaje |
 | **Equipamiento y Talentos** | Armas, armaduras x/y/z, dotes, ritos | `Core_14`, `Core_15`, `Core_17` | Combate |
 | **Mundo** | Cronología, cosmología, personajes, geografía, facciones, criaturas | `40_Mundo/*` | Narrativa; el sistema NO debería depender de él |
@@ -186,7 +186,7 @@ Ciclos detectados: solo uno relevante — **§11.15 (creación) ⇄ Creacion_de_
 
 ## Fase 10 — Normalización
 
-Vocabulario oficial creado en **`Vocabulario_Oficial.md`**: 12 términos canónicos ratificados con sus alias, la desambiguación obligatoria de "Nivel" (seis significados conviviendo; NV eliminado) y 4 términos en disputa que requieren tu decisión (Falencia/Perjuicio, Crítico/Portento-Pifia, Omen/PP, Entrenamiento v1/v2).
+Vocabulario oficial creado en **`Vocabulario_Oficial.md`**: 12 términos canónicos ratificados con sus alias, la desambiguación obligatoria de "Nivel" (seis significados conviviendo; NV eliminado) y 4 términos en disputa que requieren tu decisión (Falencia/Perjuicio, Crítico/Portento-Pifia, [Omen/PP, hoy resuelto](../10_Reglas/Inspiracion_y_Omen.md), Entrenamiento v1/v2).
 
 Pendiente de pasada exhaustiva (cuando ratifiques el motor): re-expresar "(nv X)" heredados como umbrales de XP de Senda; mapear "DIF 1", "Muy Difícil/Fácil" y los "−3 NE / +2" sueltos a las capas del motor nuevo; purgar restos de CD/salvaciones/bono de competencia de D&D en §12/§15.
 

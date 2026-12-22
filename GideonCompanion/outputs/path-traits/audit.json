@@ -1,0 +1,56 @@
+{
+  "backup": "C:\\Users\\Hassan\\Documents\\Claude\\Projects\\Gideon\\Gideon\\GideonCompanion\\outputs\\path-traits\\before-live-1793911192275.db",
+  "version": 16,
+  "integridad": "ok",
+  "referencias_invalidas": 0,
+  "tablas_preservadas": {
+    "personajes": 1,
+    "personajes_skills": 63,
+    "progresion": 9,
+    "inventario": 6,
+    "personajes_profesiones": 0,
+    "personajes_creacion_skills": 0,
+    "xp_concesiones": 0,
+    "personajes_trasfondo": 0,
+    "personajes_origen_respuestas": 0,
+    "personajes_dedicaciones": 1,
+    "personajes_nacimientos": 1,
+    "personajes_clases": 1,
+    "personajes_clases_rasgos": 0,
+    "clases_rasgos": 18
+  },
+  "rasgos_iniciales": 18,
+  "personajes": [
+    {
+      "id": 1,
+      "pools": [
+        {
+          "personaje_id": 1,
+          "clase_id": 1,
+          "xp_invertida": 6,
+          "grado": 1
+        }
+      ],
+      "rasgos_senda": [
+        {
+          "rasgo": "Eficiencia",
+          "xp_requerida": 0,
+          "xp_dedicada": 6,
+          "activo": 1
+        },
+        {
+          "rasgo": "Herencia",
+          "xp_requerida": 0,
+          "xp_dedicada": 6,
+          "activo": 1
+        },
+        {
+          "rasgo": "Epifanía Original",
+          "xp_requerida": 0,
+          "xp_dedicada": 6,
+          "activo": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "mercenario_grieta",
+  "version": 1,
+  "nombre": "Mercenario · 50 oro",
+  "perfil": "companero",
+  "origen": "La grieta de WindCutter",
+  "descripcion": "Compañero leal de primera línea. Contratarlo para el descenso cuesta 50 de oro, con equipo incluido.",
+  "atributos": {
+    "vigor": 40,
+    "mente": 35,
+    "destreza": 35
+  },
+  "combate": {
+    "melee": 60
+  },
+  "especialidades": {
+    "bloqueo": 55,
+    "atletismo": 50,
+    "evasion": 35
+  },
+  "velocidades": [
+    {
+      "tipo": "terrestre",
+      "valor": 6
+    }
+  ],
+  "sentidos": [
+    {
+      "tipo": "vista",
+      "precision": "preciso"
+    },
+    {
+      "tipo": "oido",
+      "precision": "impreciso"
+    },
+    {
+      "tipo": "olfato",
+      "precision": "impreciso"
+    }
+  ],
+  "defensas": {
+    "dureza": 4,
+    "armadura": {
+      "cortante": 2,
+      "punzante": 1,
+      "contundente": 1
+    },
+    "ug": 4
+  },
+  "salud": {
+    "tipo": "golpes"
+  },
+  "rasgos": [
+    {
+      "id": "vigoroso",
+      "nombre": "Vigoroso",
+      "cantidad": 3,
+      "descripcion": "Cae al recibir 3 golpes o una Herida Grave."
+    },
+    {
+      "id": "leal",
+      "nombre": "Compañero leal",
+      "descripcion": "Turno propio de 3 PA. Una Maniobra Defensiva básica por ronda, pagando 1 Reacción y libre de Arrebatado. Cubrirse puede usarse en su propio turno."
+    },
+    {
+      "id": "contrato",
+      "nombre": "Contrato · 50 oro",
+      "descripcion": "Servicio para este descenso, equipo incluido. Tamaño Normal, tier 0. Ayuda a evacuar aliados caídos y acepta riesgos propios de la expedición."
+    },
+    {
+      "id": "equipo",
+      "nombre": "Equipo",
+      "descripcion": "Maza cotidiana nivel 2 con Guardia y Resistente en mano principal; rodela nivel 2 en secundaria; armadura ligera Cortante nivel 2; daga militar nivel 1 en espacio de acceso."
+    },
+    {
+      "id": "funcion",
+      "nombre": "Función",
+      "descripcion": "Contener a un saqueador, atraer el enfoque del campeón o derribarlo. Reservar 1 PA para su defensa básica de la ronda."
+    }
+  ],
+  "acciones": [
+    {
+      "id": "maza",
+      "nombre": "Maza",
+      "valor": 60,
+      "coste": 1,
+      "descripcion": "Físico, Melee, alcance 1. Daño contundente NE + 6 (arma 2 + Nivel de Vigor 4)."
+    },
+    {
+      "id": "forcejear",
+      "nombre": "Forcejear",
+      "valor": 50,
+      "coste": 1,
+      "descripcion": "Atletismo 50 enfrentado según reglas generales. Requiere una mano libre: puede dejar la maza en el suelo conservando la rodela. Al vencer aplica una opción de Forcejeo. Recuperar el arma al alcance puede usar Interactuar."
+    },
+    {
+      "id": "cubrirse",
+      "nombre": "Cubrirse",
+      "coste": 1,
+      "descripcion": "En su turno alza la rodela: Protección 2 mientras esté Cubierto. Mitigación total C/P/Co 8/7/7. Su defensa fuera de turno sigue limitada a una maniobra básica por ronda, pagando 1 Reacción."
+    },
+    {
+      "id": "interceptar",
+      "nombre": "Interceptar",
+      "valor": 55,
+      "descripcion": "Bloqueo 55, defensa básica con el escudo. Cuesta 1 Reacción; máximo una Maniobra Defensiva por ronda, libre de Arrebatado."
+    }
+  ]
+}
+

@@ -64,7 +64,7 @@ Para que Hassan decida la versión canónica. Numeradas según referencias `[INC
 
 25. ✅ **Hijos = creaciones, no descendencia sexual — RESUELTA.** Naya'il y Amaru **nunca tuvieron relaciones**; son **co-creadores**. Los primigenios "hijos directos" fueron **creados juntos**, no engendrados. La reproducción sexual/asexual sí es parte natural de los seres del mundo (que se reproducen entre sí). Ver §1.1.
 
-26. ✅ **Spellcasting v2 (Trello) — CONFIRMADA.** Hassan: *"Ignora el coste base de M; prioriza el spellcasting del Trello; siempre se refiere a él."* Ver §13.6.
+26. ✅ **Spellcasting v2 (Trello) — CONFIRMADA.** Hassan: *"Ignora el coste base de M; prioriza el spellcasting del Trello; siempre se refiere a él."* Ver §13.6. **Actualización 2026-08-28:** Spellcasting v2 ahora reemplazado por **Spellcasting Modular v3** — ver §13.6.
 
 27. ✅ **"Antes del gran diluvio" — RESUELTA.** Hassan: *"Se refiere a la lluvia de sangre."* Lectura canónica: cualquier mención a "el gran diluvio" o "antes del gran diluvio" es referencia retrospectiva a **la lluvia de sangre histórica** (Blood Brand, década post-muerte de Amaru). No hay un nuevo diluvio profetizado. Donde aparezca como "etiqueta temporal" en L debe leerse como licencia poética o "antes de la era del gran diluvio".
 
@@ -78,7 +78,7 @@ Para que Hassan decida la versión canónica. Numeradas según referencias `[INC
 
 32. ✅ **Carmivor = Amaru — RESUELTA.** Hassan: *"Carmivor es uno de los nombres de Amaru; estoy en debate, así que dejemos por ahora Amaru."* En este documento se usa Amaru por defecto. Ver §10.1.
 
-33. ✅ **Profecía / Omen — RESUELTA.** Hassan: *"Son lo mismo; usa Omen."* Ver §11.13.
+33. ✅ **Profecía / Omen — RESUELTA.** Hassan: *"Son lo mismo; usa Omen."* Ver [Inspiración y Omen](../10_Reglas/Inspiracion_y_Omen.md).
 
 34. ✅ **Fatiga Mágica — ELIMINADA.** Hassan: *"Sí, la fatiga mágica se elimina."* Sus funciones quedan absorbidas por Maná + Daño Crónico + Misscast + Stamina. Ver §13.8.
 
@@ -110,7 +110,7 @@ Para que Hassan decida la versión canónica. Numeradas según referencias `[INC
 
 47. 🔶 **Linajes en inglés (sufijo "kind") — DIFERIDA (Hassan 2026-06-05).** El sufijo "-kind" se conserva por ahora — Hassan lo valora por su connotación de hermandad. Posible cambio futuro a propuesta de Hassan. No bloquea nada.
 
-48. ✅ **Unidad de velocidad — RESUELTA (Hassan 2026-06-05).** La unidad canónica es el **bloque**. 1 bloque = 5 ft. Velocidad base = 6 bloques = 30 ft.
+48. ✅ **Unidad de velocidad — RESUELTA (Hassan 2026-06-05).** La unidad canónica es el **bloque**. 1 bloque = 1 unidad Velocidad base = 6 bloques = 6 unidades
 
 ### Falencias nuevas detectadas en esta vuelta de aclaraciones
 
@@ -122,11 +122,11 @@ Para que Hassan decida la versión canónica. Numeradas según referencias `[INC
 
 52. 🆕 **Mitigación de Necrótico / Radiante / Sónico.** Restaurados como tipos aparte, pero **no tienen fórmula de mitigación canónica** todavía. Esqueletos en §11.5. Hassan deberá definirlos antes de que sean utilizables en mesa.
 
-53. 🆕 **Conteo final 12 vs 14 tipos de daño.** Hassan dijo "Rayo, Necrótico y Radiante aparte; Espiritual aparte" y restauró Sónico/Verdadero. Sumando los previos eso da 14, no 12 como decía M. ¿La cuenta canónica es 14, o se colapsa algo? Esqueleto en §11.5.
+53. ✅ **Toxinas — resuelta.** Ver [Daño y Defensas](../10_Reglas/Dano_y_Defensas.md#tipos-de-daño-y-mitigación).
 
 54. ✅ **Carmivor — RESUELTA (Hassan 2026-05-25).** **Carmivor es uno de los nombres de Amaru** — punto. No es título ritual aparte, no es facción, no se descarta. Es un nombre alternativo del mismo dios; el documento usa "Amaru" por defecto para evitar confusión. Ver §10.1.
 
-55. 🆕 **Aprendizaje de conjuros — bloqueo del juego.** #30 deja el sistema de aprendizaje/almacenamiento de conjuros como esqueleto pendiente. **Sin esto, no se puede jugar a un lanzador en mesa** salvo improvisando. Es el bloqueo de mayor prioridad para la jugabilidad inmediata.
+55. ✅ **Aprendizaje de conjuros.** La adquisición de módulos, formas y duraciones está definida en [Magia y energía, §13.6.9](../10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md).
 
 56. 🆕 **Senda de la Libertad de Gideon = Monje.** Si la senda del Monje **es** la senda que Gideon descubrió (#20), eso implica que **Gideon es Monje**. ¿Confirmar? Esto cambia su clasificación tradicional ("creó su propia senda" sugería algo único, no replicable). La respuesta limpia: Gideon descubrió la senda, **otros pueden seguirla** (los Monjes), y por eso es replicable. `[Confirmar Hassan]`
 
@@ -423,7 +423,7 @@ Para que Hassan decida la versión canónica. Numeradas según referencias `[INC
 
 167. 🆕 **Eje regulador de Ignamor — secreto de DM.** §1.11 implica que existe (Tanwyn lo replica sin saberlo). ¿Qué es, dónde está, quién lo custodia o lo desconoce? `[ESQUELETO mayor de DM — Hassan]`
 
-168. ✅ **Imperio de Ashiria y Desierto de las Cenizas — RESUELTA (Hassan 2026-06-17).** Ashiria (§4.1.3) la fundó **Reorian** (§2.5.bis) al norte del continente, donde el desierto choca con el océano; su desierto es el **Desierto de las Cenizas**. Hoy son las "Ruinas de arena y sangre" custodiadas por el ejército de arena. `[ESQUELETO menor: ubicación fina en el mapa §4; Casta de Lismadia]`
+168. ✅ **Imperio de Ashiria y Desierto de las Cenizas — RESUELTA (Hassan 2026-06-17).** Ashiria (§4.8) la fundó **Reorian** (§2.5.bis) al norte del continente, donde el desierto choca con el océano; su desierto es el **Desierto de las Cenizas**. Hoy son las "Ruinas de arena y sangre" custodiadas por el ejército de arena. `[ESQUELETO menor: ubicación fina en el mapa §4; Casta de Lismadia]`
 
 169. 🆕 **Forest Kind — terminología.** Priscila es matriarca de los Forest Kind (§2.x). ¿Son su linaje de guardabosques/licántropos conscientes, o equivalen a los Hijos del Bosque (§3.4)? `[ESQUELETO — Hassan]`
 
@@ -431,7 +431,7 @@ Para que Hassan decida la versión canónica. Numeradas según referencias `[INC
 
 171. ✅ **Azara y Reorian = primigenios sin fragmento — RESUELTA (Hassan 2026-06-17).** Naya'il encargó 10 Dríades a Amaru; él hizo 12 (dos más para sí). Los 10 con fragmento = Enclave; los 2 extra (Azara §2.5, Reorian §2.5.bis) tienen alma pero **no fragmento → sin senda**. Amaru los hizo porque los Dríades le recuerdan a su hermana. Ver §1.5, §2.5, §7.6.
 
-172. ✅ **Ashiria fundada por Reorian — RESUELTA (Hassan 2026-06-17).** Cierra la historia/ruinas de §4.1.3: imperio fundado por Reorian; masacre y ejército de arena; caída y huida. Ver §2.5.bis.
+172. ✅ **Ashiria fundada por Reorian — RESUELTA (Hassan 2026-06-17).** Cierra la historia/ruinas de §4.8: imperio fundado por Reorian; masacre y ejército de arena; caída y huida. Ver §2.5.bis.
 
 173. ✅ **Origen de las Islas Libres y del Rito de Vínculo — RESUELTA (Hassan 2026-06-17).** Reorian + Pibragaal huyeron allí con huevos de dragón; de su amistad nació el rito (§17.6). La cultura actual quiere dejar atrás su origen de traición. Ver §4.5, §2.5.bis.
 
@@ -441,7 +441,7 @@ Para que Hassan decida la versión canónica. Numeradas según referencias `[INC
 
 176. 🆕 **Reorian — cómo se ganó la confianza de los demás.** Dejado explícitamente abierto ("relación a definir"). `[ESQUELETO — Hassan]`
 
-177. ✅ **Casta de Lismadia vs Reorian — RESUELTA (Hassan 2026-06-17).** Lismadia era el **clan que dominaba las regiones** del imperio (linaje de Faraones); **Reorian reinaba en la capital, adorado como semidiós**, por encima de ellos. Lismadia le fue leal en la traición, ayudó a la masacre para levantar el ejército y **guardó el secreto de Pibragaal**. Ver §4.1.3, §2.5.bis. `[ESQUELETO menor: estado actual de la Casta]`
+177. ✅ **Casta de Lismadia vs Reorian — RESUELTA (Hassan 2026-06-17).** Lismadia era el **clan que dominaba las regiones** del imperio (linaje de Faraones); **Reorian reinaba en la capital, adorado como semidiós**, por encima de ellos. Lismadia le fue leal en la traición, ayudó a la masacre para levantar el ejército y **guardó el secreto de Pibragaal**. Ver §4.8, §2.5.bis. `[ESQUELETO menor: estado actual de la Casta]`
 
 178. ✅ **Ojo perdido de Arghaar = Visión Verdadera — canonizado (Hassan 2026-06-17).** El golpe de Amaru le costó un ojo; símbolo de la visión unificada (ver la realidad sin dualidad, §1.8). Ver §2.1.
 
@@ -452,3 +452,7 @@ Para que Hassan decida la versión canónica. Numeradas según referencias `[INC
 181. ✅ **Primigenios por especie — categoría canonizada (Hassan 2026-06-20).** **Todas las especies tienen un primigenio**, que funciona como **sistema de seguridad y respaldo de la especie**; sólo las **formas de vida más primitivas** carecen de él, y las especies lo poseen **desde hace muchísimo tiempo**. Plata (§2.8) es el de los caballos; Magnus Regente, "El Primogénito" (§4.3, §8.3), el de los dragones. Distinto del uso de "Primigenio" para los diez del Enclave (§1.5). `[ESQUELETO: cómo opera el "respaldo" (¿garantiza que la especie no se extinga? ¿renace como los del Enclave?); qué es Plata exactamente y dónde aguarda]`
 
 ---
+
+## Revisión de reglas activas · 2026-11-18
+
+✅ [Decisiones incorporadas en la revisión del 18 de noviembre de 2026](Revision_reglas_activas_2026-11-18.md).

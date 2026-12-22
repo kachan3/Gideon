@@ -20,7 +20,11 @@ Esto impide que el poder de un personaje se lea en un número — su riqueza rea
 
 > **No se puede tradear XP por ítems, oro ni ningún recurso narrativo.**
 
-La XP solo puede invertirse en: Feats · Hechizos · Sintonía de Ítems Inteligentes.
+La XP solo puede invertirse en: Feats (Dotes) · Hechizos (Epifanías) · Sintonía de Armas / Ítems Inteligentes o Artefactos.
+
+### El Rasgo «Clase» en Dotes, Hechizos y Armas *(canónico — Hassan 2026-10-22)*
+
+Algunos **Dotes**, **Hechizos** o **Armas** pueden poseer el **Rasgo «Clase»** (vinculado a una Senda específica). Cuando un personaje que **es de dicha clase** invierte puntos de XP en esos elementos (ya sea aprendiendo el dote o hechizo, o sintonizando el arma), esa XP invertida cuenta para su progresión en la clase y **desbloquea Dotes o Rasgos exclusivos de dicha clase** (ver §12).
 
 ### Fuentes de XP
 
@@ -61,11 +65,11 @@ Los Feats no se eligen de una lista abierta. Se descubren durante la aventura.
 
 Ejemplo — Tortuga Arcana:
 > *Al derrotar a la Tortuga Arcana, puedes invertir XP en uno de los siguientes:*
-> - Pose de Tortuga *(2 XP)*
+> - [Pose de Tortuga](../20_Contenido/Dotes/_esqueleto_Pose_de_Tortuga.md)
 > - Muro de Placas — Hechizo *(2 XP)*
-> - Garras Mortales *(1 XP)*
-> - Movimiento Imprevisto *(2 XP)*
-> - Afinidad Pétrea *(3 XP)*
+> - [Garras Mortales](../20_Contenido/Dotes/_esqueleto_Garras_Mortales.md)
+> - [Movimiento Imprevisto](../20_Contenido/Dotes/_esqueleto_Movimiento_Imprevisto.md)
+> - [Afinidad Pétrea](../20_Contenido/Dotes/_esqueleto_Afinidad_Petrea.md)
 
 Algunos Feats aparecen en múltiples criaturas de naturaleza similar — *Garras Mortales* puede estar también en la Pantera Sombría o en un Dragón Juvenil. Esto refleja la ecología del mundo y permite que los jugadores cacen criaturas con intención.
 
@@ -81,9 +85,9 @@ Algunos Feats aparecen en múltiples criaturas de naturaleza similar — *Garras
 
 ---
 
-## §G2.bis. ENTRENAMIENTO — Dote Genérico Universal
+## §G2.bis. Entrenamiento Universal
 
-> **✅ CANONIZADO Y MOVIDO (C-4, Hassan 2026-07-03).** La versión canónica única vive en **`20_Contenido/Feat_Entrenamiento.md`** (marcas al fallar; ≥ para mejorar; <76 → +1d6, ≥76 y atributos → +1d4; máximos 5/2 por sesión; la Marca no se consume al fallar; Opción XP; **compra repetible: 1 XP por sesión de uso — D-8**; **Marca de Vitalidad al sufrir Herida Grave — D-5**). El texto que figuraba aquí queda absorbido por esa versión; las variantes v1/v2 previas están archivadas en `99_Archivo/`. *(Diferencia menor absorbida: aquí decía "superior"; el canon es "mayor o igual". El original de esta sección se preserva en el historial git y en 99_Archivo.)*
+La opción de inversión de XP se define en [Entrenamiento Universal](../20_Contenido/Entrenamiento_Universal.md).
 
 ---
 

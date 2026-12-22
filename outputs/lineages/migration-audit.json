@@ -1,0 +1,10 @@
+{
+  "revision": "2026-11-05",
+  "personajes_preservados": 1,
+  "skills_preservadas": 63,
+  "historial_previo_preservado": 5,
+  "objetos_previos_preservados": 6,
+  "integridad": "ok",
+  "claves_externas": "ok",
+  "base_prueba": "C:\\Users\\Hassan\\Documents\\Claude\\Projects\\Gideon\\Gideon\\outputs\\lineages\\migration-audit-1793858697037.db"
+}

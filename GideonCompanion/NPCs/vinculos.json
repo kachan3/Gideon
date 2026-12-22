@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "vinculos": [
+    {
+      "id": "e214cd30-909e-40f6-b98b-6a51378ffffb",
+      "personaje_id": 1,
+      "npc_id": "soldado_demo",
+      "cantidad": 1,
+      "control": "leal",
+      "nombre": ""
+    }
+  ]
+}

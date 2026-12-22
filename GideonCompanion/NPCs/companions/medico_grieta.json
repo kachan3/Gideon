@@ -1,0 +1,110 @@
+{
+  "id": "medico_grieta",
+  "version": 1,
+  "nombre": "Médico · 30 oro",
+  "perfil": "companero",
+  "origen": "La grieta de WindCutter",
+  "descripcion": "Compañero leal dedicado a controlar hemorragias y tratar heridas leves entre encuentros. Contrato de 30 de oro.",
+  "atributos": {
+    "vigor": 25,
+    "mente": 45,
+    "destreza": 35
+  },
+  "combate": {
+    "melee": 25
+  },
+  "especialidades": {
+    "medicina": 65,
+    "percepcion": 45,
+    "evasion": 35
+  },
+  "velocidades": [
+    {
+      "tipo": "terrestre",
+      "valor": 6
+    }
+  ],
+  "sentidos": [
+    {
+      "tipo": "vista",
+      "precision": "preciso"
+    },
+    {
+      "tipo": "oido",
+      "precision": "impreciso"
+    },
+    {
+      "tipo": "olfato",
+      "precision": "impreciso"
+    }
+  ],
+  "defensas": {
+    "dureza": 2,
+    "armadura": {
+      "cortante": 1,
+      "punzante": 1,
+      "contundente": 1
+    },
+    "ug": 3
+  },
+  "salud": {
+    "tipo": "golpes"
+  },
+  "rasgos": [
+    {
+      "id": "vigoroso",
+      "nombre": "Vigoroso",
+      "cantidad": 2,
+      "descripcion": "Cae al recibir 2 golpes o una Herida Grave."
+    },
+    {
+      "id": "leal",
+      "nombre": "Compañero leal",
+      "descripcion": "Turno propio de 3 PA. Una Maniobra Defensiva básica por ronda, pagando 1 Reacción y libre de Arrebatado. Cubrirse puede usarse en su propio turno."
+    },
+    {
+      "id": "contrato",
+      "nombre": "Contrato · 30 oro",
+      "descripcion": "Servicio para este descenso, equipo incluido. Tamaño Normal, tier 0."
+    },
+    {
+      "id": "equipo",
+      "nombre": "Equipo y suministros",
+      "descripcion": "Protección ligera nivel 1, botiquín de 1 kg, 4 suministros de vendaje utilizables como vendas o apósitos y cuchillo de trabajo. Registrar el consumo de suministros. Necesita las manos libres indicadas por cada procedimiento."
+    },
+    {
+      "id": "tratamiento",
+      "nombre": "Tratamiento",
+      "descripcion": "Medicina y vendas tratan heridas leves y Hemorragia según sus acciones. No dispone de los dotes de cirugía para tratar bloques graves o mortales."
+    }
+  ],
+  "acciones": [
+    {
+      "id": "torniquete",
+      "nombre": "Aplicar torniquete",
+      "valor": 65,
+      "coste": 1,
+      "descripcion": "Medicina 65; requiere dos manos libres y consume 1 suministro. Con éxito elimina Hemorragia. El botiquín aporta un dado de Bonificación: resolver la decena adicional con las reglas de Bonificación de la mesa. Sacar material que no esté a mano puede costar 1 PA adicional."
+    },
+    {
+      "id": "vendar",
+      "nombre": "Vendar · 10 minutos",
+      "valor": 65,
+      "descripcion": "Durante un Take a Break, consume 1 suministro y trata a una criatura. Medicina 65: con éxito sana 2 heridas leves por NE. Duración 10 minutos. El botiquín no aporta automáticamente Bonificación a esta acción."
+    },
+    {
+      "id": "golpe_desarmado",
+      "nombre": "Golpe desarmado",
+      "valor": 25,
+      "coste": 1,
+      "descripcion": "Físico, Melee, alcance 1. Daño contundente NE + 2."
+    },
+    {
+      "id": "evadir",
+      "nombre": "Evadir",
+      "valor": 35,
+      "descripcion": "Evasión 35, defensa básica. Cuesta 1 Reacción; máximo una Maniobra Defensiva por ronda, libre de Arrebatado."
+    }
+  ]
+}
+

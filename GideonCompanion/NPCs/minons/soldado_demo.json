@@ -1,0 +1,17 @@
+{
+  "id": "soldado_demo",
+  "version": 1,
+  "nombre": "Soldado de prueba",
+  "perfil": "minion",
+  "datos_demo": true,
+  "descripcion": "Ejemplo para probar el bestiario. Sus valores no establecen estadísticas canónicas.",
+  "atributos": { "vigor": 40, "mente": 30, "destreza": 35 },
+  "combate": { "melee": 45, "proyectiles": 35 },
+  "especialidades": {},
+  "velocidades": [{ "tipo": "terrestre", "valor": 6 }],
+  "sentidos": [{ "tipo": "vista", "precision": "preciso" }, { "tipo": "oido", "precision": "impreciso" }],
+  "defensas": { "dureza": 4, "armadura": { "cortante": 2, "punzante": 1, "contundente": 2 }, "ug": 5 },
+  "salud": { "tipo": "golpes" },
+  "rasgos": [{ "id": "vigoroso", "nombre": "Vigoroso", "cantidad": 2, "descripcion": "Cae al recibir el segundo golpe, o una Herida Grave." }],
+  "acciones": [{ "id": "lanza", "nombre": "Lanza", "coste": 1, "valor": 45, "descripcion": "Resolver daño y alcance con el equipo de la mesa." }]
+}

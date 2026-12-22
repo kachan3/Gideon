@@ -1,0 +1,13 @@
+{
+  "id": "jefe_demo", "version": 1, "nombre": "Jefe de prueba", "perfil": "jefe", "datos_demo": true,
+  "descripcion": "Ejemplo de jefe con salud estática. Retaliación y Acciones Épicas se resuelven con la mesa según su descripción.",
+  "atributos": { "vigor": 60, "mente": 45, "destreza": 40 }, "combate": { "melee": 65 }, "especialidades": {},
+  "velocidades": [{ "tipo": "terrestre", "valor": 6 }],
+  "sentidos": [{ "tipo": "vista", "precision": "preciso" }, { "tipo": "oido", "precision": "impreciso" }],
+  "defensas": { "dureza": 6, "armadura": { "cortante": 3, "punzante": 3, "contundente": 3 }, "ug": 10 },
+  "salud": { "tipo": "heridas", "maximo": 40 },
+  "rasgos": [{ "id": "jefe", "nombre": "Jefe", "descripcion": "Posee Retaliación. Consultar las opciones particulares de su ficha." }],
+  "acciones": [{ "id": "golpe", "nombre": "Golpe", "coste": 1, "valor": 65, "descripcion": "Resolver daño con la mesa." }],
+  "retaliaciones": [{ "nombre": "Retaliación de ejemplo", "descripcion": "Completar sus condiciones, uso de NF, coste y efecto antes de usarla en juego." }],
+  "acciones_epicas": [{ "nombre": "Acción Épica de ejemplo", "descripcion": "Al finalizar el turno de una criatura. Completar efecto, coste y usos por ronda." }]
+}

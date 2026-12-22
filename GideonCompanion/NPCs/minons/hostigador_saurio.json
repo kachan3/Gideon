@@ -1,0 +1,101 @@
+{
+  "id": "hostigador_saurio",
+  "version": 2,
+  "nombre": "Hostigador saurio",
+  "perfil": "minion",
+  "origen": "La grieta de WindCutter",
+  "descripcion": "Lancero saurio delgado y moteado que arroja jabalinas envenenadas desde pilares y salientes. Una aproximación oportuna evita un intercambio prolongado de proyectiles.",
+  "atributos": {
+    "vigor": 20,
+    "mente": 40,
+    "destreza": 50
+  },
+  "combate": {
+    "melee": 35,
+    "proyectiles": 55
+  },
+  "especialidades": {
+    "sigilo": 60,
+    "percepcion": 45,
+    "escalar": 50,
+    "evasion": 50
+  },
+  "velocidades": [
+    {
+      "tipo": "terrestre",
+      "valor": 6
+    }
+  ],
+  "sentidos": [
+    {
+      "tipo": "vista",
+      "precision": "preciso"
+    },
+    {
+      "tipo": "oido",
+      "precision": "impreciso"
+    },
+    {
+      "tipo": "olfato",
+      "precision": "impreciso"
+    }
+  ],
+  "defensas": {
+    "dureza": 2,
+    "armadura": {
+      "cortante": 1,
+      "punzante": 1,
+      "contundente": 1
+    },
+    "ug": 3
+  },
+  "salud": {
+    "tipo": "golpes"
+  },
+  "rasgos": [
+    {
+      "id": "inmune_temor",
+      "nombre": "Inmune al temor",
+      "descripcion": "Inmunidad al temor de los hombres lagarto."
+    },
+    {
+      "id": "equipo",
+      "nombre": "Equipo",
+      "descripcion": "Tamaño Normal, tier 0. Armadura ligera nivel 1 y 3 jabalinas envenenadas nivel 2 con Guardia y Arrojadiza: una en la mano principal y dos en espacios de acceso. Llevar el recuento de munición durante el combate."
+    },
+    {
+      "id": "conducta",
+      "nombre": "Conducta",
+      "descripcion": "Arroja una jabalina, cambia de posición o se esconde y reserva 1 PA. Usa cobertura y respeta las trayectorias y el fuego amigo. Encuentro sugerido: 1, junto a un saqueador, a 4–6 bloques del grupo."
+    }
+  ],
+  "acciones": [
+    {
+      "id": "jabalina",
+      "nombre": "Arrojar jabalina",
+      "valor": 55,
+      "coste": 1,
+      "descripcion": "Físico, Proyectil, alcance 20 bloques. Daño punzante NE + 4 (arma 2 + Nivel de Vigor 2). Consume una de sus 3 jabalinas; extraerla de un espacio de acceso puede formar parte del ataque. La punta está envenenada: si causa al menos una herida, aplica los contadores de la formulación a una víctima compatible con su Target. El veneno se resuelve por contadores, Tolerancia de Resistir, ciclos y sobredosis; no como daño físico adicional."
+    },
+    {
+      "id": "punzada",
+      "nombre": "Punzada",
+      "valor": 35,
+      "coste": 1,
+      "descripcion": "Físico, Melee, alcance 1. Daño punzante NE + 4. Requiere una jabalina empuñada. Su punta envenenada aplica la misma formulación por herida que Arrojar jabalina."
+    },
+    {
+      "id": "evadir",
+      "nombre": "Evadir",
+      "valor": 50,
+      "descripcion": "Defensa básica con Evasión 50, conforme al enfoque y Arrebatado."
+    },
+    {
+      "id": "deflectar",
+      "nombre": "Deflectar",
+      "valor": 35,
+      "descripcion": "Defensa básica con Melee 35 y una jabalina con Guardia empuñada; requisitos habituales de Deflectar."
+    }
+  ]
+}
+

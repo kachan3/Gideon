@@ -61,7 +61,7 @@ Para que Hassan decida la versión canónica. Numeradas según referencias `[INC
 
 25. ✅ **Hijos = creaciones, no descendencia sexual — RESUELTA.** Naya'il y Amaru **nunca tuvieron relaciones**; son **co-creadores**. Los primigenios "hijos directos" fueron **creados juntos**, no engendrados. La reproducción sexual/asexual sí es parte natural de los seres del mundo (que se reproducen entre sí). Ver §1.1.
 
-26. ✅ **Spellcasting v2 (Trello) — CONFIRMADA.** Hassan: *"Ignora el coste base de M; prioriza el spellcasting del Trello; siempre se refiere a él."* Ver §13.6.
+26. ✅ **Spellcasting v2 (Trello) — CONFIRMADA.** Hassan: *"Ignora el coste base de M; prioriza el spellcasting del Trello; siempre se refiere a él."* Ver §13.6. **Actualización 2026-08-28:** Spellcasting v2 ahora reemplazado por **Spellcasting Modular v3** — ver §13.6.
 
 27. ✅ **"Antes del gran diluvio" — RESUELTA.** Hassan: *"Se refiere a la lluvia de sangre."* Lectura canónica: cualquier mención a "el gran diluvio" o "antes del gran diluvio" es referencia retrospectiva a **la lluvia de sangre histórica** (Blood Brand, década post-muerte de Amaru). No hay un nuevo diluvio profetizado. Donde aparezca como "etiqueta temporal" en L debe leerse como licencia poética o "antes de la era del gran diluvio".
 
@@ -75,7 +75,7 @@ Para que Hassan decida la versión canónica. Numeradas según referencias `[INC
 
 32. ✅ **Carmivor = Amaru — RESUELTA.** Hassan: *"Carmivor es uno de los nombres de Amaru; estoy en debate, así que dejemos por ahora Amaru."* En este documento se usa Amaru por defecto. Ver §10.1.
 
-33. ✅ **Profecía / Omen — RESUELTA.** Hassan: *"Son lo mismo; usa Omen."* Ver §11.13.
+33. ✅ **Profecía / Omen — RESUELTA.** Hassan: *"Son lo mismo; usa Omen."* Ver [Inspiración y Omen](../10_Reglas/Inspiracion_y_Omen.md).
 
 34. ✅ **Fatiga Mágica — ELIMINADA.** Hassan: *"Sí, la fatiga mágica se elimina."* Sus funciones quedan absorbidas por Maná + Daño Crónico + Misscast + Stamina. Ver §13.8.
 
@@ -107,7 +107,7 @@ Para que Hassan decida la versión canónica. Numeradas según referencias `[INC
 
 47. 🔶 **Linajes en inglés (sufijo "kind") — DIFERIDA (Hassan 2026-06-05).** El sufijo "-kind" se conserva por ahora — Hassan lo valora por su connotación de hermandad. Posible cambio futuro a propuesta de Hassan. No bloquea nada.
 
-48. ✅ **Unidad de velocidad — RESUELTA (Hassan 2026-06-05).** La unidad canónica es el **bloque**. 1 bloque = 5 ft. Velocidad base = 6 bloques = 30 ft.
+48. ✅ **Unidad de velocidad — RESUELTA (Hassan 2026-06-05).** La unidad canónica es el **bloque**. 1 bloque = 1 unidad Velocidad base = 6 bloques = 6 unidades
 
 ### Falencias nuevas detectadas en esta vuelta de aclaraciones
 
@@ -119,11 +119,11 @@ Para que Hassan decida la versión canónica. Numeradas según referencias `[INC
 
 52. 🆕 **Mitigación de Necrótico / Radiante / Sónico.** Restaurados como tipos aparte, pero **no tienen fórmula de mitigación canónica** todavía. Esqueletos en §11.5. Hassan deberá definirlos antes de que sean utilizables en mesa.
 
-53. 🆕 **Conteo final 12 vs 14 tipos de daño.** Hassan dijo "Rayo, Necrótico y Radiante aparte; Espiritual aparte" y restauró Sónico/Verdadero. Sumando los previos eso da 14, no 12 como decía M. ¿La cuenta canónica es 14, o se colapsa algo? Esqueleto en §11.5.
+53. ✅ **Toxinas — resuelta.** Ver [Daño y Defensas](../10_Reglas/Dano_y_Defensas.md#tipos-de-daño-y-mitigación).
 
 54. ✅ **Carmivor — RESUELTA (Hassan 2026-05-25).** **Carmivor es uno de los nombres de Amaru** — punto. No es título ritual aparte, no es facción, no se descarta. Es un nombre alternativo del mismo dios; el documento usa "Amaru" por defecto para evitar confusión. Ver §10.1.
 
-55. 🆕 **Aprendizaje de conjuros — bloqueo del juego.** #30 deja el sistema de aprendizaje/almacenamiento de conjuros como esqueleto pendiente. **Sin esto, no se puede jugar a un lanzador en mesa** salvo improvisando. Es el bloqueo de mayor prioridad para la jugabilidad inmediata.
+55. ✅ **Aprendizaje de conjuros.** La adquisición de módulos, formas y duraciones está definida en [Magia y energía, §13.6.9](../10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md).
 
 56. 🆕 **Senda de la Libertad de Gideon = Monje.** Si la senda del Monje **es** la senda que Gideon descubrió (#20), eso implica que **Gideon es Monje**. ¿Confirmar? Esto cambia su clasificación tradicional ("creó su propia senda" sugería algo único, no replicable). La respuesta limpia: Gideon descubrió la senda, **otros pueden seguirla** (los Monjes), y por eso es replicable. `[Confirmar Hassan]`
 

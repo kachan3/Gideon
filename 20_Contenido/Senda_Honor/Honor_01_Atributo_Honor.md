@@ -1,6 +1,8 @@
 > **Módulo canónico** — Senda del Honor. Incorporado al Core el 2026-08-06 desde `30_Propuestas_No_Ratificadas/Propuesta_Senda_del_Honor_Filosofia_de_Diseño.md`.
 
-# El Atributo Honor (0–99)
+# Rasgo Inicial 1 — El Atributo Honor (0–99)
+
+El Atributo Honor es un Rasgo inicial independiente de los sistemas de Juramento Declarado y Compromiso Solemne.
 
 ## Mecánica
 
@@ -11,15 +13,9 @@
   - **No se puede usar XP** para comprarlo vía Entrenamiento.
 - **Interactúa con todas las herramientas del Honor** (Juramentos, Compromiso Solemne, feats).
 
-### Valor Inicial en Creación de Personaje
+### Valor inicial en creación de personaje
 
-El valor inicial de Honor se obtiene de una de estas dos formas, dependiendo del trasfondo del personaje:
-
-1. **Honor Independiente:** Si el personaje no pertenece formalmente a una orden, tira **`1d6 × 5 + 25`**. Esto genera un valor base aleatorio pero consistente de 30 a 55 (Niveles 3 a 6).
-2. **Origen de Caballería:** Si en la creación eliges como origen o dedicación pertenecer a una de las Cuatro Escuelas de Caballería (herederas de Gawain), recibes un valor fijo que refleja la rigidez de tus votos previos:
-   - **Leones y Cabras:** 60 (Nivel 6)
-   - **Dragones:** 50 (Nivel 5)
-   - **Serpientes:** 40 (Nivel 4)
+Elegí tu afiliación y los beneficios iniciales correspondientes en [Órdenes de caballería](../Ordenes_de_Caballeria.md). La Orden se registra como una elección propia de creación.
 
 ## Nivel de Honor = ⌈ Honor ÷ 10 ⌉ (Redondeo Arriba)
 

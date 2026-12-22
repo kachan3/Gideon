@@ -1,0 +1,11 @@
+{
+  "id": "bandido_demo", "version": 1, "nombre": "Bandido de prueba", "perfil": "enemigo", "datos_demo": true,
+  "descripcion": "Ficha estática de ejemplo; valores de demostración, sin canonizar.",
+  "atributos": { "vigor": 40, "mente": 30, "destreza": 40 },
+  "combate": { "melee": 45, "proyectiles": 40 }, "especialidades": { "sigilo": 45 },
+  "velocidades": [{ "tipo": "terrestre", "valor": 6 }],
+  "sentidos": [{ "tipo": "vista", "precision": "preciso" }, { "tipo": "oido", "precision": "impreciso" }],
+  "defensas": { "dureza": 4, "armadura": { "cortante": 1, "punzante": 1, "contundente": 1 }, "ug": 5 },
+  "salud": { "tipo": "heridas", "maximo": 20 }, "rasgos": [],
+  "acciones": [{ "id": "espada", "nombre": "Espada", "valor": 45, "coste": 1, "descripcion": "Resolver daño con la mesa." }]
+}

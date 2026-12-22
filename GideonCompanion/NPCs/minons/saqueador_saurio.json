@@ -1,0 +1,97 @@
+{
+  "id": "saqueador_saurio",
+  "version": 1,
+  "nombre": "Saqueador saurio",
+  "perfil": "minion",
+  "origen": "La grieta de WindCutter",
+  "descripcion": "Saurio bípedo con correajes de cuero, maza y rodela gastada. Protege a quienes trasladan los objetos robados.",
+  "atributos": {
+    "vigor": 30,
+    "mente": 30,
+    "destreza": 35
+  },
+  "combate": {
+    "melee": 50
+  },
+  "especialidades": {
+    "bloqueo": 45,
+    "evasion": 35
+  },
+  "velocidades": [
+    {
+      "tipo": "terrestre",
+      "valor": 6
+    }
+  ],
+  "sentidos": [
+    {
+      "tipo": "vista",
+      "precision": "preciso"
+    },
+    {
+      "tipo": "oido",
+      "precision": "impreciso"
+    },
+    {
+      "tipo": "olfato",
+      "precision": "impreciso"
+    }
+  ],
+  "defensas": {
+    "dureza": 3,
+    "armadura": {
+      "cortante": 2,
+      "punzante": 1,
+      "contundente": 1
+    },
+    "ug": 4
+  },
+  "salud": {
+    "tipo": "golpes"
+  },
+  "rasgos": [
+    {
+      "id": "vigoroso",
+      "nombre": "Vigoroso",
+      "cantidad": 2,
+      "descripcion": "Cae al recibir 2 golpes o una Herida Grave."
+    },
+    {
+      "id": "inmune_temor",
+      "nombre": "Inmune al temor",
+      "descripcion": "Inmunidad al temor de los hombres lagarto."
+    },
+    {
+      "id": "equipo",
+      "nombre": "Equipo",
+      "descripcion": "Tamaño Normal, tier 0. Maza cotidiana nivel 2 con Guardia y Resistente en mano principal; rodela nivel 1 en secundaria. Armadura ligera Cortante nivel 2."
+    },
+    {
+      "id": "conducta",
+      "nombre": "Conducta",
+      "descripcion": "Maza → Cubrirse → reservar 1 PA. Defiende a un hostigador o intercepta a quien intenta llevarse el cofre. Encuentro sugerido: 1 saqueador y 1 hostigador."
+    }
+  ],
+  "acciones": [
+    {
+      "id": "maza",
+      "nombre": "Maza",
+      "valor": 50,
+      "coste": 1,
+      "descripcion": "Físico, Melee, alcance 1. Daño contundente NE + 5 (arma 2 + Nivel de Vigor 3)."
+    },
+    {
+      "id": "cubrirse",
+      "nombre": "Cubrirse",
+      "coste": 1,
+      "descripcion": "Alza la rodela. Protección 1 mientras esté Cubierto; mitigación total C/P/Co 6/5/5. Dura hasta el inicio de su próximo turno o quedar Incapacitado."
+    },
+    {
+      "id": "interceptar",
+      "nombre": "Interceptar",
+      "valor": 45,
+      "descripcion": "Defensa básica con Bloqueo 45; requiere escudo y respeta percepción y enfoque."
+    }
+  ]
+}
+

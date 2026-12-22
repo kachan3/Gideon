@@ -1,3 +1,5 @@
+> **Version desactualizada Ignorar** para determinar las reglas de mesa. La lista conserva el estado del desarrollo en su fecha. Consultá el [índice vigente](../10_Reglas/Index.md).
+
 # Pendientes para el Primer Playtest
 
 > **Fase 11 — 2026-07-03.** Actualiza y reemplaza como referencia operativa al diagnóstico `90_Control/Analisis_Mini_Campana_Prueba.md` (2026-06-28), incorporando todo el canon C-1…C-11 y D-1…D-8. Objetivo: llegar cuanto antes a un **RPG Mínimo Viable (MVRPG)** para validar el sistema en mesa.
@@ -41,7 +43,7 @@ El motor quedó casi cerrado tras las decisiones del 2026-07-03. Lo que impide j
 | I5 | **Skills garantizadas de Dedicaciones** (solo Médico y Soldado definidas) | [Contenido] | Solo afecta al Playtest B (chargen). Provisional: limitar la mesa a las Dedicaciones definidas o fijar mínimos análogos a ojo |
 | I6 | **Misscast** (tabla por escuela) | [Motor] | **[PROVISIONAL]** fallo de manifestación = se pierde el Maná del intento, sin efecto adverso; Pifia = el DM improvisa una complicación |
 | I7 | **Dificultad de encuentros** (guía DM) | [Mejora] | **[PROVISIONAL]** encuentros espejo: enemigos con stats similares a los PCs; superioridad numérica ≤ +50%; UN solo enemigo tier +1 en toda la mini campaña (para medir el +8) |
-| I8 | **Omen/Inspiración** — funcional por Canva (gatillantes + gasto = éxito automático con tu NE/NF); reglas PP viejas sin migrar | [Mejora] | Jugable tal cual; migración después |
+| I8 | [Inspiración y Omen](../10_Reglas/Inspiracion_y_Omen.md) | Resuelto | Regla canónica publicada |
 | I9 | **Penalizaciones por zona re-expresadas** ("−3 NE por brazo", "Aturdimiento = NE del impacto") — vocabulario viejo pero operativo | [Motor] | Jugable literal; re-expresión con el vocabulario v2 cuando se ratifique |
 
 ## 3. Falsos bloqueadores — parecen necesarios y NO lo son
@@ -49,7 +51,7 @@ El motor quedó casi cerrado tras las decisiones del 2026-07-03. Lo que impide j
 | Sistema | Por qué parece bloqueador | Sustituto provisional |
 |---|---|---|
 | **Economía y moneda** | "No hay precios ni gp definido" | Recursos fijos: cada PC arranca con su equipo de ficha + 3 "recursos" abstractos canjeables por reabastecimiento. Sin compras durante la prueba |
-| **Presupuesto de puntos de skill en creación** | `[ESQUELETO]` en §11.2/Creación | No hace falta: las hijas ya empiezan = atributo padre; con Dedicación + Especializaciones alcanza. O directamente **pregens** |
+| **Presupuesto de puntos de habilidad en creación** | Resuelto en [Sendas — Mecánicas](../20_Contenido/Core_12_Sendas_Mecanicas.md) | Aplicá los pools según el [orden de creación](../20_Contenido/Creacion_de_Personaje.md#regla-de-destacado). |
 | **Sendas niveles 3+** | Todas en esqueleto | El playtest corre a Grado de Senda bajo; techo natural de la prueba |
 | **Sacrificio Arcano (números)** | Bloqueador de PCs/villanos por esa ruta | El villano lo usa **narrativamente** (nadie del grupo lo juega mecánicamente) |
 | **Ritos (§17)** | 4 de 6 vacíos | Fuera del alcance de una mini campaña |
@@ -65,7 +67,7 @@ Lo que el diseño real de Gideon exige para una aventura completa (y nada más):
 1. **Resolución** — d100 ≤ Valor, NE/NF, bandas automáticas, Portento/Pifia, enfrentadas, escala circunstancial. **[Motor — hoy ✅ salvo desempates]**
 2. **Personajes** — 4 pregens 1e **o** chargen con: atributos 3d4×5, techo 80, linaje (con C1), Dedicación, senda nivel 1, competencias (C2). 
 3. **Combate** — iniciativa situacional, 3 acciones/Arrebatado, procedimiento de ataque (C5), zonas, Reacciones Defensivas, daño→heridas→estados (C-1), estados de combate (C6), tier +8 (un encuentro).
-4. **Magia** — Spellcasting v2 + repertorio fijo (C7) + Maná/Límite Seguro/Daño Crónico.
+4. **Magia** — Spellcasting Modular v3 + repertorio fijo (C7) + Maná/Límite Seguro/Daño Crónico.
 5. **Recuperación** — descansos + curación provisional (I3).
 6. **Progresión** — feat Entrenamiento (canon C-4/D-8) + XP por milestone (I4). *Es de las mecánicas más nuevas: probarla es un objetivo del playtest en sí.*
 7. **Adversarios** — 6 statblocks provisionales (C4) + Minions.
@@ -88,14 +90,14 @@ Lo que el diseño real de Gideon exige para una aventura completa (y nada más):
 | Progresión (feat Entrenamiento) | ✅ | C-4 + D-5/D-8 |
 | Atributos, habilidades, generación, techo 80 | ✅ | + hoja X operativa |
 | Fichas pregeneradas (4) | ✅ | Canva 1e |
-| Motor de spellcasting (PL, coste, DG, concentración) | ✅ | §13.6 |
+| Motor de Spellcasting Modular v3 (Módulos, Spellweave, PL por segmento, DG, concentración) | ✅ | §13.6 |
 | Armaduras y escudos | 🟡 | Tablas existen; Resistencia por Nivel en esqueleto (no bloquea) |
 | Tiradas enfrentadas (desempates) | 🟡 | Criterio NE canon; desempates en propuesta (I2) |
 | Modificadores / capas (motor v2 restante) | 🟡 | D-2 propuesta; jugable con regla vieja (I1) |
 | Sendas nivel 1–2 | 🟡 | Honor vacía; dependen de C2 |
 | Dedicaciones / Nacimiento / Regalos & Perjuicios | 🟡 | Solo 2 Dedicaciones con mínimos (I5) |
 | Listas de conjuros | 🟡 | Mínimas (fichas 1e + §13.9 parcial) |
-| Omen/Inspiración | ✅ | Actualizado en §11.13 (sin control narrativo, añade ignorar daño) |
+| [Inspiración y Omen](../10_Reglas/Inspiracion_y_Omen.md) | ✅ | Regla canónica |
 | Curación natural | 🔴 | I3 — provisional fácil |
 | Resistencia del Linaje (número) | 🔴 | **C1 — crítico** |
 | Valores de Competencia | 🔴 | **C2 — crítico** |
@@ -116,7 +118,7 @@ Lo que el diseño real de Gideon exige para una aventura completa (y nada más):
 |---|---|---|
 | Agotamiento / Cansancio | ✅ | §18 — 3 niveles, −1 acción/nivel, inanición |
 | Monturas (Dócil / Aliada / Involuntaria) | ✅ | §11.11.bis (Involuntaria cierra el ex-esqueleto Hostil) |
-| Daño de caída | ✅ | §11.11.ter — metros totales, techo 400 m |
+| Daño de caída | ✅ | §11.11.ter — metros totales, techo 266.6666666667 unidades |
 | Acciones genéricas + acción Moverse / notación PA | ✅ | `Acciones_Genericas.md` |
 | Forcejeo (motor de agarre) | ✅ | Atletismo enfrentado; impone Cegado/Silenciado/Tumbado/Agarrado |
 | Estado **Silenciado** (nuevo) / **Tumbado** | ✅ | §18 definidos |
@@ -141,7 +143,7 @@ Lo que el diseño real de Gideon exige para una aventura completa (y nada más):
 
 **Paso 6 — Post-playtest:** con datos de mesa, ratificar o descartar el motor v2 restante (I1/I2 — es la decisión que más contenido re-escribe, mejor tomarla con evidencia), diseñar el aprendizaje real de conjuros y las Dedicaciones faltantes, y recién entonces abrir Playtest B con chargen completo.
 
-**Después (no antes):** Misscast real, statblock format definitivo + bestiario, economía, Omen migrado, sendas 3+, y el resto de la lista de género del diagnóstico 06-28 (exploración, crafting, reputación…).
+**Después (no antes):** Misscast real, statblock format definitivo + bestiario, economía, sendas 3+, y el resto de la lista de género del diagnóstico 06-28 (exploración, crafting, reputación…).
 
 ---
 

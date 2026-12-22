@@ -1,0 +1,10 @@
+{
+  "id": "zombi_demo", "version": 1, "nombre": "Zombi de prueba", "perfil": "minion", "datos_demo": true,
+  "descripcion": "Compañero de demostración con Duro sin Vigoroso: solo cae por Heridas Graves. Vincular a un PJ para probar su vista.",
+  "atributos": { "vigor": 40, "mente": 15, "destreza": 20 }, "combate": { "melee": 35 }, "especialidades": {},
+  "velocidades": [{ "tipo": "terrestre", "valor": 4 }],
+  "sentidos": [{ "tipo": "vista", "precision": "preciso" }, { "tipo": "oido", "precision": "impreciso" }],
+  "defensas": { "dureza": 4, "armadura": { "cortante": 0, "punzante": 0, "contundente": 0 }, "ug": 5 },
+  "salud": { "tipo": "golpes" }, "rasgos": [{ "id": "duro", "nombre": "Duro", "cantidad": 2, "descripcion": "Cae al recibir la segunda Herida Grave. Los golpes ordinarios no lo tumban." }],
+  "acciones": [{ "id": "golpe", "nombre": "Golpe", "coste": 1, "valor": 35, "descripcion": "Resolver daño con la mesa." }]
+}

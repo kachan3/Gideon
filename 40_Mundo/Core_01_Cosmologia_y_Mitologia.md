@@ -29,7 +29,7 @@
 
 > **Juventud y Naturaleza A-Moral (canon, Hassan).** Para entender la tragedia de Amaru, hay que comprender que en esencia es un gigante noble. **PERO**, es crucial destacar que en su adolescencia y adultez es un ser **A-Moral** (que no Inmoral). Simplemente carece de los mismos preceptos humanos; para él, conceptos como el sexo, la desnudez, u otras formas de mesura social y moral son construcciones sin ningún sentido ni razón de ser. Él es la naturaleza pura e instintiva.
 
-> **Naturaleza real de Amaru (capa iniciática — ver §1.1.bis).** Amaru **NO es un dios que desee sufrimiento ni aniquilación**. Es dios de **la Naturaleza, la Vida y la Prosperidad**. La narrativa popular ("declaró guerra a los Dríades por traición") es **versión oficial de capa 1–3** (§1.6). La verdad operativa que sólo conocen Gideon y el Oscuro/Olvidado (Theledar) es otra — ver §1.1.bis "El Secreto".
+> **Naturaleza real de Amaru (capa iniciática — ver §1.1.bis).** Amaru **NO es un dios que desee sufrimiento ni aniquilación**. Es dios de **la Naturaleza, la Vida y la Prosperidad**. La narrativa popular ("declaró guerra a los Dríades por traición") es **versión oficial de capa 1–3** (§1.6). La verdad operativa que sólo conocen Gideon y el Oscuro/Olvidado (Valin) es otra — ver §1.1.bis "El Secreto".
 
 > **Amaru no es sólo carne, es también mente cósmica (canon, Hassan).** Amaru es el **dios de las bestias y de la naturaleza** — pero eso **no lo hace idiota**. Domina **el instinto y lo inconsciente** de todos los seres que portan un cerebro: él mismo **diseñó la complicada circuitería electroquímica que opera al ser vivo**. Su mente es **superior**, y eso lo hace un **maestro de la psicología** a un nivel **incomparable con cualquier estándar humano**. Sabe exactamente qué químicos libera tu mente con cada palabra y cada imagen, y sabe usarlos a su favor.
 >
@@ -47,7 +47,7 @@
 
 **Lo que cree el mundo (capas 1–4 de §1.6).** Amaru traicionó la armonía, declaró guerra a los Dríades, fue exiliado a Deimos por Naya'il herida, volvió con un ejército de dragones para arrasar el mundo, y fue justamente derrotado por el Enclave del Eclipse. Naya'il duerme heroicamente tras haber pagado el precio de defender a sus hijos.
 
-**Lo que pasó en realidad (capa 5 — secreto guardado por Theledar/El Oscuro y Gideon).**
+**Lo que pasó en realidad (capa 5 — secreto guardado por Valin/El Oscuro y Gideon).**
 
 **Toda la guerra — y el milenio que pasaron preparándose para la llegada de Amaru — fue orquestada por Naya'il. Por mero orgullo.**
 
@@ -56,7 +56,7 @@
 - La narrativa de "Amaru atacó primero" es **la versión que Naya'il dejó instalada** — su orgullo necesitaba ser víctima, no aggressora.
 - **Todo el milenio de preparación** del Enclave del Eclipse, las sendas, los ejércitos, los rituales, las maquinarias de guerra de Rayan (§2.8) — todo eso fue construido para vencer **una guerra que Naya'il misma había hecho inevitable**, no una invasión que llegó de fuera.
 
-**Cómo lo supieron.** Theledar (el primigenio del Secreto) lo descubrió en algún punto de su exploración de las artes oscuras — coherente con el secreto previo que ya cargaba sobre Deimos (que Naya'il **quería** que Amaru volviese, no exilarlo definitivo). El conocimiento adicional de la verdad lo aplastó. Gideon **comparte el secreto** desde antes del Golpe Final — y aun así siguió adelante con el plan.
+**Cómo lo supieron.** Valin (el primigenio del Secreto) lo descubrió en algún punto de su exploración de las artes oscuras — coherente con el secreto previo que ya cargaba sobre Deimos (que Naya'il **quería** que Amaru volviese, no exilarlo definitivo). El conocimiento adicional de la verdad lo aplastó. Gideon **comparte el secreto** desde antes del Golpe Final — y aun así siguió adelante con el plan.
 
 **Por qué Gideon siguió igual.** Comprendió algo que los demás no:
 - **Ambos dioses son imperfectos.** ¿Por qué? Porque son **mutables**, y un ser perfecto no puede serlo. Naya'il muta con orgullo, Amaru con apego. Esa imperfección los hace **inestables** y peligrosos para todo lo que crearon.
@@ -64,7 +64,7 @@
 - **Gideon creía que habría una forma de reparar las cosas** — una salida que reconciliara la imperfección de ambos dioses sin condenar a sus hijos. Aceptó **el peso de detener a Amaru sabiendo la verdad**, apostando a que esa reparación llegaría después.
 - **Pero necesitaba tiempo, y Amaru no estaba dispuesto a darle ninguno.** La guerra no se podía dilatar; había que dar el golpe.
 
-**Por qué Theledar no sobrevivió al peso y Gideon sí.** Theledar cargaba el secreto **sin la lectura redentora** de Gideon. Veía la verdad — orgullo divino, parricidio de un dios justo, milenio entero de manipulación — y no encontraba salida. Gideon veía lo mismo más **la idea de reparación pendiente**. El alivio (o ilusión de alivio) de Gideon fue su anclaje; Theledar no tenía ese ancla y se hundió en el ritual del No Ser (§2.4).
+**Por qué Valin no sobrevivió al peso y Gideon sí.** Valin cargaba el secreto **sin la lectura redentora** de Gideon. Veía la verdad — orgullo divino, parricidio de un dios justo, milenio entero de manipulación — y no encontraba salida. Gideon veía lo mismo más **la idea de reparación pendiente**. El alivio (o ilusión de alivio) de Gideon fue su anclaje; Valin no tenía ese ancla y se hundió en el ritual del No Ser (§2.4).
 
 **Quiénes conocen el Secreto hoy:**
 - **Gideon / Arghaar** (§2.1) — pero su mente está dañada por el golpe de Amaru. Probablemente **no lo recuerda nítidamente** en su estado actual. *(Conexión con el plot principal de restaurar a Arghaar: lo que se restaura no es sólo memoria personal, es esta verdad.)*
@@ -76,7 +76,7 @@
 > - **Reescribe la moral del conflicto fundacional.** El mito popular dice "Amaru fue villano, los Dríades héroes". La verdad es "Naya'il fue insostenible, Amaru fue víctima, los Dríades soldados engañados".
 > - **El plot Arghaar deja de ser "recuperar el general"** y pasa a ser "recuperar al portavoz de la única verdad ética que el mundo necesita".
 > - **El plot de restauración de Mirra / Naya'il** se complica éticamente: ¿es deseable restaurar a una diosa que orquestó por orgullo el cataclismo? El jugador iniciado puede preguntárselo. Las capas 1–4 nunca lo sabrán.
-> - **Justifica narrativamente el silencio de los hermanos** sobre Theledar: si Theledar sabía esto, callarlo era también callar la verdad. El pacto silencioso protege el secreto tanto como honra el pedido de Theledar.
+> - **Justifica narrativamente el silencio de los hermanos** sobre Valin: si Valin sabía esto, callarlo era también callar la verdad. El pacto silencioso protege el secreto tanto como honra el pedido de Valin.
 
 ### 1.2 Las Sendas
 
@@ -145,13 +145,13 @@ Las Sendas son **heredadas** de los Primigenios a los Dríades. Actos que sucedi
 
 | Senda | Primigenio | Evento clave | Efecto heredado por los seguidores |
 |---|---|---|---|
-| Sombra / Silente | Theledar (No Ser) | Ritual de suicidio → cuerpo muerto, alma persistente en las sombras | Manipulación de sombras |
+| Sombra / Silente | Valin (alias: Theledar) | Ritual de suicidio → cuerpo muerto, alma persistente en las sombras | Manipulación de sombras |
 | Honor | Gawain (Vivo-no-muerto) | Maldición de Naya'il + años sin morir defendiendo | Resistencia sobrenatural |
 | Hierofante | Mirra (Demesteria) | Cruzó a otro plano como emisaria | Canalización divina a distancia planar |
 | Heraldo | Rayan la Elocuente | Redactó el Lexicón Marcial | Corpus doctrinal = fuente de poder táctico |
 | Monje | Gideon (vagabundo amnésico) | Descubrió la Senda no-divina; vive sin fragmento mayor | Independencia de lo divino |
 
-> **Consecuencia viva:** Si un Primigenio sufre un cambio significativo (ej. Gawain es liberado de su maldición, Theledar regresa del No Ser), la Senda correspondiente podría **mutar** — alterando las capacidades de todos sus seguidores. `[ESQUELETO: definir mecánica de mutación de Senda y ejemplos concretos]`
+> **Consecuencia viva:** Si un Primigenio sufre un cambio significativo (ej. Gawain es liberado de su maldición, Valin regresa del No Ser), la Senda correspondiente podría **mutar** — alterando las capacidades de todos sus seguidores. `[ESQUELETO: definir mecánica de mutación de Senda y ejemplos concretos]`
 
 `[DECISIÓN PENDIENTE: ¿Esta regla aplica retroactivamente a TODAS las Sendas, o solo a las que tienen Primigenio tutor? El Monje (Gideon) es no-divino — ¿los monjes heredan algo de la amnesia/vagabundeo de Gideon, o su independencia es justamente la herencia?]`
 
@@ -260,13 +260,13 @@ Los **diez primeros Dríades** creados, que poblaron el mundo con sus hijos. Cad
 | 7 | **Gideon** | — | **Senda de la Libertad** (descubierta por él; ver §1.2 y §12) |
 | 8 | **Priscila** | La Cazadora | Cazador |
 | 9 | **Rayan** | La Elocuente | Heraldo |
-| 10 | **El Oculto (Theledar)** | El Profeta de la Nada / Olvido | Senda del Silente / de las Sombras (ver §1.2 y §2.4) |
+| 10 | **Valin (alias: Theledar)** | El Profeta de la Nada / Olvido | Senda del Silente / de las Sombras (ver §1.2 y §2.4) |
 
 > **Notas.** *Artimus, Eleanora y Percival* aparecían en versiones antiguas como primigenios pero **quedan fuera de la lista canónica**: los diez nombres del Enclave son los de la tabla. **Percival ya está reciclado**: es el **impostor real** que finge ser el primigenio del Honor (§5.14 / §2.8). `[ESQUELETO: decidir si Artimus y Eleanora se reciclan o se eliminan]`
 >
 > **Los 12 primeros Dríades — 10 + 2** *(canónico, Hassan 2026-06-17)*. Naya'il encargó a Amaru **10** Dríades; él hizo **12** — desobedeció e hizo **dos más para sí**. Naya'il en persona dio alma a los doce. Los **10 con fragmento divino** (9 emociones + Gideon) forman el **Enclave del Eclipse**; los **2 extra — Azara (§2.5) y Reorian (§2.5.bis)** — tienen alma **pero no fragmento**, y **por eso carecen de senda**: la senda se hereda de un ser que porta fragmento (los Dríades comunes la tienen por ser hijos de los portadores; los dos extra, no). Amaru los hizo porque los Dríades —curiosos y distintos del resto de las bestias— le **recuerdan a su hermana Naya'il**: afecto materno-proyectivo en ella; **deseo indirecto** en él (§1.8).
 >
-> **Theledar** es el nombre propio del Oculto (verdadero nombre), un dato esotérico — su mención sigue siendo blasfemia para los adeptos del camino.
+> Valin es el nombre mortal verdadero del Oculto — dato esotérico. **Theledar** es el título póstumo que el mundo le dio al olvidar su nombre. Su mención sigue siendo blasfemia para los adeptos del camino.
 
 #### 1.5.1 Renacimiento de Primigenios — Misterio Mayor *(canónico, Hassan 2026-05-28)*
 
@@ -274,9 +274,9 @@ Los **diez primeros Dríades** creados, que poblaron el mundo con sus hijos. Cad
 
 **La excepción crucial — el olvido.** El renacido **olvida toda la experiencia y entrenamiento acumulados de su vida anterior**. Mantiene el fragmento divino, la afinidad de senda y, presumiblemente, una semilla de carácter — pero **parte de cero** en habilidad consciente, memoria personal, vínculos, conocimiento esotérico, alianzas, enemistades y dominio técnico. Lo que era un maestro centenario regresa como infante con talento.
 
-> **Por qué es el misterio que recorre las tramas.** El olvido convierte cada renacimiento en una **oportunidad y una pérdida simultánea**: la línea de los Primigenios se reanuda, pero el saber muere con cada cuerpo. Diana sabía secretos cosmológicos; si renace, esos secretos se pierden hasta que el nuevo Diana los reconstruya. Theledar conocía el secreto de Naya'il sobre Deimos (§2.4); si renace, ese conocimiento se va con él. El mundo paga un **coste de memoria** cada vez que muere un Primigenio.
+> **Por qué es el misterio que recorre las tramas.** El olvido convierte cada renacimiento en una **oportunidad y una pérdida simultánea**: la línea de los Primigenios se reanuda, pero el saber muere con cada cuerpo. Diana sabía secretos cosmológicos; si renace, esos secretos se pierden hasta que el nuevo Diana los reconstruya. Valin conocía el secreto de Naya'il sobre Deimos (§2.4); si renace, ese conocimiento se va con él. El mundo paga un **coste de memoria** cada vez que muere un Primigenio.
 >
-> Hay **excepciones a la dinámica de muerte → renacimiento**, y son justamente las que definen el estado actual del Enclave del Eclipse (§1.5.2). Cuatro casos especiales: **Mirra** (cruzó a otro plano), **Gideon** (sin fragmento mayor, vive como Arghaar), **Theledar** (No Ser — cuerpo muerto, alma persistente) y **Gawain** (vivo-no-muerto, alma bloqueada por palabra divina de Naya'il).
+> Hay **excepciones a la dinámica de muerte → renacimiento**, y son justamente las que definen el estado actual del Enclave del Eclipse (§1.5.2). Cuatro casos especiales: **Mirra** (cruzó a otro plano), **Gideon** (sin fragmento mayor, vive como Arghaar), **Valin** (No Ser — cuerpo muerto, alma persistente) y **Gawain** (vivo-no-muerto, alma bloqueada por palabra divina de Naya'il).
 
 #### 1.5.2 Estado actual de los diez Primigenios del Enclave del Eclipse *(canónico, Hassan 2026-05-28)*
 
@@ -284,14 +284,14 @@ Los **diez primeros Dríades** creados, que poblaron el mundo con sus hijos. Cad
 |---|---|---|---|
 | 1 | **Diana la Maga** | **Atrapada en la Ciudadela Flotante** | Viva pero no operativa; cordura parcialmente perdida. Emite frases crípticas desde los cielos. Ver §2.x |
 | 2 | **Tanwyn el Elementalista** *(antes placeholder "Claudfield")* | **Vivo, retirado** | Fundador de Aurelia (§4.1.1); se refugió en las montañas del sur. Motivo ya no es misterio: forja un **Artefacto Moldeador** con el Martillo de Oro (§2.x). |
-| 3 | **Gawain el Honorable** | **Vivo-no-muerto** *(caso especial — 4.º excepción al ciclo)* | Maldición involuntaria de Naya'il ("NO MUERAS" en Veritae). Yace en las catacumbas de Pircar, custodiado por los Paladines. Alma bloqueada del ciclo de renacimiento. Ver §2.8. |
+| 3 | **Gawain el Honorable** | **Vivo-no-muerto** *(caso especial — 4.ª excepción al ciclo)* | Maldición involuntaria de Naya'il durante el naufragio de Gawain («NO MUERAS» en Veritae). Yace en las catacumbas de Pircar, custodiado por los Paladines. Alma bloqueada del ciclo de renacimiento. Ver §2.8. |
 | 4 | **Alioth la Furia** | **Viva, consciente y operativa** | **La única de los originales que sigue plenamente operativa.** Matriarca de los Ursinos (§2.2). |
 | 5 | **Mirra la Misericordiosa** | **En Demesteria** *(caso especial)* | No murió en sentido común: su alma cruzó al plano del Bien y el Mal (§2.3 / §1.4.1). Reviviría al regresar a Kindremor — no aplica la regla de renacimiento estándar. |
 | 6 | **Valian el Bravo** | `[ESQUELETO — Hassan]` | Participó en el Golpe Final (cortó la cola de Amaru). Estado post-guerra pendiente. |
 | 7 | **Gideon** | **Vivo, vagabundo amnésico** *(caso único)* | No tenía fragmento divino — no aplica el ciclo de renacimiento. Hoy vaga como **Arghaar**; ver §2.1. |
 | 8 | **Priscila la Cazadora** | **Muerta** | **Sobrevivió** al Golpe Final; se volvió la **primera Licántropa** (§2.x). Tras años cazando Señores de la Sangre, suplicó a **Arghaar** que la matara — murió de un golpe. Sujeta a renacimiento (§1.5.1); la Priscila renacida es de las buscadas. Ver §2.x. |
 | 9 | **Rayan la Elocuente** | **Muerta** | Falleció por sus heridas tras la guerra, habiendo ayudado a dar el Golpe Final. Sujeta a renacimiento (§1.5.1). |
-| 10 | **Theledar el Oculto / El Oscuro / El Olvidado** | **No Ser** *(estado especial canónico)* | Distrajo a Azara en el Golpe Final junto con Gawain. Después de la guerra, ejecutó un oscuro ritual de suicidio: cuerpo muerto, alma persistente. Mora en las sombras. No aplica el ciclo común de renacimiento. Ver §2.4. |
+| 10 | **Valin (alias: Theledar) / El Oscuro / El Olvidado** | **No Ser** *(estado especial canónico)* | Distrajo a Azara en el Golpe Final junto con Gawain. Después de la guerra, ejecutó un oscuro ritual de suicidio: cuerpo muerto, alma persistente. Mora en las sombras. No aplica el ciclo común de renacimiento. Ver §2.4. |
 
 #### 1.5.3 El Golpe Final a Amaru — Coreografía canónica *(canónico, Hassan 2026-05-28)*
 
@@ -302,7 +302,7 @@ Cierre de la Era del Gran Cataclismo (§0.6). Cada uno de los diez Primigenios c
 3. **Priscila** — **Apuntó y disparó la ballesta** que lanzó a Gideon por los aires hacia Amaru. **Sobrevivió al golpe** (corrige la versión previa); su muerte llegaría mucho después, ya como la primera Licántropa, a manos de Arghaar — ver §2.x.
 4. **Valian** — **Le cortó la cola** a Amaru para que no pudiera golpear a Gideon durante su vuelo.
 5. **Tanwyn** — **Incendió a Amaru** para **nublarle la vista** y que no viera venir el ataque de Valian / el vuelo de Gideon.
-6. **Theledar y Gawain** — **Distrajeron a Azara** para que no usara magia de sangre para detener el vuelo de Gideon.
+6. **Valin y Gawain** — **Distrajeron a Azara** para que no usara magia de sangre para detener el vuelo de Gideon.
 7. **Rayan** — **Ayudó a dar el golpe final** (rol específico pendiente de detalle); murió por sus heridas poco después. *(Ver §2.8 — Rayan la Elocuente.)*
 8. **Alioth** — `[ESQUELETO: rol específico en el Golpe Final — pendiente Hassan]`. Sobrevivió (única operativa hoy).
 9. **Gideon** — **Propinó el golpe final** a Amaru. Amaru, con sus últimas fuerzas, le rompió la cabeza (§0.6).
@@ -465,8 +465,9 @@ Dioses Servidores **geminianos**: una pareja gemela que se reparte el ciclo del 
 
 - **Valxia** — dios de la **vida**. **Entrega las almas**: las dispensa al mundo.
 - **Maraxia** — diosa de la **muerte**. **Retorna las almas a Naya'il** y, además, **investiga las anomalías en el flujo de Yrgrammar** (§13.3 — flujo de la muerte / energía necromántica).
+  - **La actitud del flujo Yrgrammar frente a las anomalías y los liches** *(canónico — Hassan 2026-09-07)*: Aunque Maraxia investigue perturbaciones en el ciclo, el flujo Yrgrammar en sí mismo es **totalmente indiferente**. Yrgrammar sabe con certeza absoluta que **todo muere** (mortales, liches, dioses y el mundo mismo). Quienes burlan el umbral o quedan vagando por siglos son vistos por el flujo como meros **rezagados**: la muerte es inevitable, pero aburrida (ver §13.3.4).
 
-`[ESQUELETO: género definitivo de cada gemelo (Hassan los nombró como "los dioses geminianos"); qué cuenta como "anomalía" en el flujo de Yrgrammar y a quién reporta Maraxia con Naya'il dormida (§1.9 — estado tras el sueño)]`
+`[ESQUELETO: género definitivo de cada gemelo (Hassan los nombró como "los dioses geminianos"); a quién reporta Maraxia con Naya'il dormida (§1.9 — estado tras el sueño)]`
 
 #### 1.9.3 Ifred, el Gran Archivador *(canónico — Hassan 2026-06-20)*
 
@@ -507,7 +508,7 @@ Diosa Servidora de las **estaciones**. **Calibra el Horno Madre** —el **Horno 
 
 **Kindremor es un universo de bolsillo diseñado.** Naya'il y Amaru no crearon el planeta desde cero: **encarnaron en un mundo totalmente nuevo pero ya diseñado para un propósito** — coherente con la Metacosmología (§1.8), donde todo multiverso es un Humano partido en su Ritual de Ascensión. Por eso **existen construcciones más antiguas que los propios dioses**: son parte del andamiaje del mundo-de-bolsillo, no obra de Naya'il ni de Amaru.
 
-**Los Ejes Reguladores de los Flujos.** Entre esas construcciones antiguas hay **artefactos reguladores**: ejes físicos que estabilizan cada uno de los flujos del mundo (§13.3). El canónico conocido es el **Gran Reloj de Arena**, en el **Desierto de las Cenizas**, **descubierto por error por el Imperio de Ashiria** (§4.1.3, fundado por Reorian §2.5.bis): es el **eje regulador físico del flujo de Cronibor** (el tiempo). **Ningún bando se atreve a dañarlo** — hacerlo traería problemas gravísimos para absolutamente todos.
+**Los Ejes Reguladores de los Flujos.** Entre esas construcciones antiguas hay **artefactos reguladores**: ejes físicos que estabilizan cada uno de los flujos del mundo (§13.3). El canónico conocido es el **Gran Reloj de Arena**, en el **Desierto de las Cenizas**, **descubierto por error por el Imperio de Ashiria** (§4.8, fundado por Reorian §2.5.bis): es el **eje regulador físico del flujo de Cronibor** (el tiempo). **Ningún bando se atreve a dañarlo** — hacerlo traería problemas gravísimos para absolutamente todos.
 
 **Implicación.** Si Cronibor tiene su eje físico, es razonable que **cada flujo** tenga el suyo. En particular existe un **eje regulador de Ignamor** (termodinámica) — precisamente lo que **Tanwyn** (§2.x) intenta replicar artificialmente sin saber que **el original ya existe**. `[ESQUELETO mayor de DM: qué y dónde es el eje regulador de Ignamor]`
 

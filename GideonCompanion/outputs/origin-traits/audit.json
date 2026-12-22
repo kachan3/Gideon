@@ -1,0 +1,32 @@
+{
+  "backup": "C:\\Users\\Hassan\\Documents\\Claude\\Projects\\Gideon\\Gideon\\GideonCompanion\\outputs\\origin-traits\\before-live-1793909814105.db",
+  "version": 15,
+  "integridad": "ok",
+  "referencias_invalidas": 0,
+  "tablas_preservadas": {
+    "personajes": 1,
+    "personajes_skills": 63,
+    "progresion": 9,
+    "inventario": 6,
+    "personajes_profesiones": 0,
+    "personajes_creacion_skills": 0,
+    "xp_concesiones": 0,
+    "personajes_trasfondo": 0,
+    "personajes_origen_respuestas": 0,
+    "personajes_dedicaciones": 1,
+    "personajes_nacimientos": 1,
+    "personajes_clases": 1
+  },
+  "rasgos_origen": [
+    {
+      "id": 1,
+      "rasgos": [
+        "Escalada vegetal",
+        "Resistencia al veneno para dríades",
+        "Sangre indigerible",
+        "Adaptación de origen: Hijos del Bosque",
+        "Formación de origen: Médico"
+      ]
+    }
+  ]
+}

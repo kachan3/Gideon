@@ -1,0 +1,161 @@
+{
+  "dogmas": [
+    {
+      "codigo": "justicia",
+      "nombre": "Dogma de la Justicia",
+      "descripcion": "La mano armada de Demesteria interviene contra la injusticia. Faithblow suma el Nivel/Valor de Fe del Hierofante que lo concede al daño de un ataque exitoso, conservando el tipo de daño. El narrador puede vetarlo contra un inocente.",
+      "plegaria": {
+        "nombre": "Oración de los Cruzados",
+        "activacion": "Plegaria matutina frente a la congregación.",
+        "tirada": "Fe",
+        "duracion": "Durante la jornada.",
+        "descripcion": "Cada aliado congregado obtiene 1 + NE usos individuales de Faithblow y decide cuándo gastarlos."
+      },
+      "acciones": [
+        {
+          "nombre": "Juicio Divino",
+          "tipo": "Intervención",
+          "pa": 2,
+          "mana": 2,
+          "descripcion": "Chequeo de Fe. Enjuicia a una o más criaturas visibles. Si una está dañando al prójimo injustificadamente o neutralizarla hace al mundo más seguro, obtienes NE + 2 usos de Faithblow contra ella. Si una de las criaturas resulta inocente, fracasa toda la intervención. Al acabar el combate, si todos los enjuiciados fueron incapacitados o abatidos, recuperas NE × 2 heridas (mínimo 2) y 1 PM."
+        },
+        {
+          "nombre": "Juicio Pesado",
+          "tipo": "Intervención",
+          "pa": 2,
+          "mana": 2,
+          "descripcion": "Objetivo visible al que llegue tu voz. Enfrenta tu Fe a su Voluntad o Carácter. Si tus NE superan los suyos, aplica tantos contadores de aturdimiento como NE netos."
+        },
+        {
+          "nombre": "Favor del Juez",
+          "tipo": "Milagro",
+          "pa": 3,
+          "mana": 5,
+          "omen": 1,
+          "descripcion": "**Coste:** 3 acciones, 5 PM y 1 Omen.\n\n**Tirada:** Fe. **Duración:** durante el encuentro.\n\nObtenés **NE + 2 Tokens de Favor** para activar los siguientes efectos durante el encuentro.\n\n### Castigo Radiante\n\nInfligís **Nivel de Fe + 5 de daño radiante** a un objetivo situado a **12 unidades o menos**.\n\n### Bendición Bélica\n\nConcedés **3 usos de Faithblow** a una criatura aliada. Los usos otorgados emplean la Fe del Hierofante y conservan el tipo de daño del ataque original.\n\n### Escudo de Rectitud\n\nOtorgás **Nivel de Fe + 3 puntos de Vida Temporal** a un objetivo situado a **12 unidades o menos**.\n\n### Preservación Vital\n\nEstabilizás instantáneamente a una criatura moribunda."
+        }
+      ]
+    },
+    {
+      "codigo": "amor_incondicional",
+      "nombre": "Dogma del Amor Incondicional",
+      "descripcion": "Preservación de la vida, curación y prevención del daño letal.",
+      "plegaria": {
+        "nombre": "Viaje Seguro",
+        "activacion": "Plegaria matutina al concluir un descanso largo.",
+        "tirada": "Fe",
+        "duracion": "Durante la jornada, hasta consumir la protección.",
+        "descripcion": "Umbral de protección igual a 1 + NE, o 0 al fallar. Ignoras por completo la próxima instancia de daño que supere ese umbral."
+      },
+      "acciones": [
+        {
+          "nombre": "Curar Heridas Menores",
+          "tipo": "Intervención",
+          "pa": 2,
+          "mana": 2,
+          "descripcion": "Toca a un objetivo y realiza un chequeo de Fe. Restaura NE + Voluntad puntos de heridas. Si el total supera su Umbral Grave, también cierra una herida grave."
+        },
+        {
+          "nombre": "Proteger al Compañero",
+          "tipo": "Intervención",
+          "pa": 0,
+          "reaccion": true,
+          "mana": 2,
+          "descripcion": "Cuando un aliado a 6 unidades o menos está por sufrir daño, realiza un chequeo de Fe y reduce el daño en tus NE."
+        },
+        {
+          "nombre": "Restablecimiento Grupal",
+          "tipo": "Milagro",
+          "pa": 3,
+          "mana": 5,
+          "omen": 1,
+          "descripcion": "**Coste:** 3 acciones, 5 PM y 1 Omen.\n\n**Tirada:** Fe. **Alcance:** todos los aliados situados a **6 unidades o menos** del Hierofante.\n\nAplicás **Curar Heridas Menores** a todos los aliados del área de forma simultánea: cada uno recupera **NE + Voluntad puntos de heridas**.\n\nSi la cantidad restaurada **supera el Umbral Grave** de un aliado, también cerrás **una herida grave** de ese aliado."
+        }
+      ]
+    },
+    {
+      "codigo": "libertad",
+      "nombre": "Dogma de la Libertad",
+      "descripcion": "Rompe ataduras, contrarresta el control enemigo y facilita el movimiento del grupo.",
+      "plegaria": {
+        "nombre": "Paso sin Grilletes",
+        "activacion": "Plegaria matutina ante los congregados.",
+        "tirada": "Fe",
+        "duracion": "Durante la jornada.",
+        "descripcion": "Todas las criaturas congregadas reciben +2 unidades a su velocidad de movimiento base."
+      },
+      "acciones": [
+        {
+          "nombre": "Cadenas Rotas",
+          "tipo": "Intervención",
+          "pa": 2,
+          "reaccion": true,
+          "mana": 2,
+          "descripcion": "Por toque o hasta 6 unidades. Puede usarse como reacción si sos la víctima. Un chequeo de Fe retira apresamiento, inmovilización, ralentización o contadores de aturdimiento hasta un total de NE. Rompe o desanuda las cuerdas, cadenas o grilletes no mágicos que sujetan al objetivo."
+        },
+        {
+          "nombre": "Grito de Emancipación",
+          "tipo": "Intervención",
+          "pa": 0,
+          "reaccion": true,
+          "mana": 2,
+          "descripcion": "Cuando un aliado a 6 unidades o menos queda rodeado por dos o más enemigos o sufre una herida grave o impacto crítico, realiza un chequeo de Fe. Empuja 2 unidades a los enemigos adyacentes y permite al aliado desplazarse hasta media velocidad como acción gratuita, sin provocar reacciones ni ataques de oportunidad."
+        },
+        {
+          "nombre": "El Gran Éxodo",
+          "tipo": "Milagro",
+          "pa": 3,
+          "mana": 5,
+          "omen": 1,
+          "descripcion": "**Coste:** 3 acciones, 5 PM y 1 Omen.\n\n**Tirada:** Fe. **Área:** radio de **8 unidades** alrededor del Hierofante.\n\n### Purga Colectiva\n\nLos aliados del área quedan libres de **Inmovilización, Aturdimiento, Ralentización y Apresamiento**.\n\n### Ruptura de Barreras\n\nLas puertas, barrotes, cadenas, cerrojos y jaulas **no mágicos** del área se abren o se rompen. También afecta a las barreras **mágicas de rango inferior a la Fe del Hierofante**.\n\n### Viento Favorable\n\nDurante la **ronda actual**, los aliados del área **duplican su velocidad de movimiento**. Mientras se desplazan, son **inmunes a ataques de oportunidad y reacciones enemigas**."
+        }
+      ],
+      "avanzadas": [
+        {
+          "nombre": "Paso Efímero",
+          "tipo": "Intervención",
+          "pa": 1,
+          "mana": 2,
+          "descripcion": "Ignora terreno difícil y trampas de presión y permite atravesar enemigos sin colisión. Desbalancea o derriba al pasar si NE ≥ 2."
+        },
+        {
+          "nombre": "Desacato Celestial",
+          "tipo": "Intervención",
+          "pa": 2,
+          "mana": 2,
+          "descripcion": "Rompe dominaciones mentales y órdenes imperiosas y anula auras de mando enemigas durante NE turnos."
+        },
+        {
+          "nombre": "Vuelo del Desatado",
+          "tipo": "Milagro",
+          "pa": 3,
+          "mana": 5,
+          "omen": 1,
+          "descripcion": "Vuelo pleno durante NE + 1 turnos, inmunidad a presas y reacción de teletransporte evasivo que mitiga Fe + 5 de daño."
+        },
+        {
+          "nombre": "Baluarte del Refugiado",
+          "tipo": "Milagro",
+          "pa": 3,
+          "mana": 5,
+          "omen": 1,
+          "descripcion": "Área consagrada de 6 unidades. Los enemigos deben superar Voluntad contra Fe para entrar. Los aliados son inmunes a derribo y aturdimiento y no pueden morir: quedan estabilizados automáticamente."
+        }
+      ]
+    }
+  ],
+  "dote": {
+    "nombre": "Mano del Juez",
+    "xp": 2,
+    "dogma": "justicia",
+    "descripcion": "Desbloquea la Intervención avanzada Mano del Juez.",
+    "accion": {
+      "nombre": "Mano del Juez",
+      "tipo": "Intervención",
+      "pa": 2,
+      "mana": 2,
+      "descripcion": "Ataque a distancia de Fe contra un objetivo visible hasta 10 unidades. Puede reaccionar con Evasión o Bloqueo. Inflige 5 + NE + Nivel de Fe de daño contundente o radiante. Contra un objetivo de tu tamaño o hasta una categoría superior puedes empujarlo 2 unidades, derribarlo o apresarlo hasta el final de tu próximo turno."
+    }
+  },
+  "revision_milagros": "2026-11-25"
+}

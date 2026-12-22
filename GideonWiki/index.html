@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gideon Wiki</title>
+    <meta name="description" content="Reglas vigentes de Crónicas de Gideon: resolución, combate, salud, equipo, magia y personajes.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar glass-panel">
+            <div class="sidebar-header">
+                <h1>Gideon Wiki</h1>
+                <span class="article-count" id="articleCount"></span>
+            </div>
+            <div class="search-container">
+                <input type="search" id="searchInput" aria-label="Buscar reglas" placeholder="Buscar regla o término..." autocomplete="off">
+                <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            </div>
+
+            <!-- Category Accordion -->
+            <nav id="articleNav" class="article-nav">
+                <!-- Generado dinámicamente -->
+            </nav>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content" id="mainContentArea">
+            <div class="welcome-screen glass-panel" id="welcomeScreen">
+                <div class="welcome-icon">📜</div>
+                <h2>Crónicas de Gideon</h2>
+                <p>Seleccioná un artículo o buscá una regla, capacidad o procedimiento.</p>
+                <p>Reglas vigentes · Actualización del 23 de noviembre de 2026</p>
+            </div>
+            <div class="article-view glass-panel hidden" id="articleView">
+                <div class="article-header">
+                    <span class="article-badge" id="articleBadge"></span>
+                    <span class="article-source" id="articleSource"></span>
+                </div>
+                <div class="article-body" id="articleBody">
+                    <!-- Contenido del artículo -->
+                </div>
+            </div>
+            <!-- Resultados de menciones -->
+            <div class="mentions-view hidden" id="mentionsView">
+                <h2 class="mentions-title" id="mentionsTitle"></h2>
+                <div class="mentions-list" id="mentionsList">
+                    <!-- Menciones generadas dinámicamente -->
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="marked.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

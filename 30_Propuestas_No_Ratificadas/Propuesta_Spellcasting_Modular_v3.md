@@ -1,9 +1,9 @@
 # PROPUESTA: Spellcasting Modular v3
 ## Reemplazo de §13.6 — Manifestar Hechizo
 
-> **Estado:** Propuesta No Ratificada — pendiente de revisión por Hassan.
-> **Fecha:** 2026-08-26
-> **Alcance:** Reemplaza §13.6 (Manifestar Hechizo / Spellcasting v2) y §13.6.9 (Aprendizaje y Almacenamiento de Conjuros). **No modifica** §13.4 (Herramientas Arcanas), §13.7 (Artefactos Arcanos), ni las Epifanías existentes.
+> **Estado:** ✅ **RATIFICADA E IMPLEMENTADA EN EL CORE (§13.6)** — Aprobada por Hassan (2026-08-28).
+> **Fecha de formulación:** 2026-08-26 | **Fecha de ratificación e integración:** 2026-08-28
+> **Alcance:** Reemplaza §13.6 (Manifestar Hechizo / Spellcasting v2) y §13.6.9 (Aprendizaje y Almacenamiento de Conjuros) en `Core_13_Sistema_de_Magia_y_Energia.md`. Integrado en todo el corpus del sistema.
 
 ---
 
@@ -42,6 +42,10 @@ El Efecto es **qué hace el hechizo**. Se desbloquea mediante Epifanías.
 | Daño Psíquico | Ilusionismo (Ivganny) | 1 PL | ×N para multiplicar |
 | Daño de Fuerza (gravedad) | Gelmiromancia (Gelmir) | 1 PL | ×N para multiplicar |
 | Daño de Alma (constructo) | Virtud Anima (Naial) | 1 PL | ×N para multiplicar |
+| Acelerar (Haste: +1 mov gratis, no Arrebatado) | Primera Paradoja (Cronibor) | 1 PL / 2 turnos | Requiere Concentración Ligera |
+| Desacelerar (Slow: ½ Vel, Torpe 2) | Primera Paradoja (Cronibor) | `[PL]` | Requiere Concentración Demandante (1 PA + 1 PM/ronda) |
+| Previsión (bono a reacciones) | Eyes for the Ages (Cronibor) | `[PL]` | Requiere Concentración Ligera (1 min) |
+| Respuestas (probar y cambiar acción) | Eyes for the Ages (Cronibor) | 1 PL / uso | Instantáneo (pool dura 10 min) |
 | Pavor (estado Asustado) | `[ESQUELETO]` | `[PL]` | — |
 | Barrera (protección) | Virtud Anima (Naial) | `[PL]` | — |
 | Manipulación mental | Ilusionismo (Ivganny) | `[PL]` | — |

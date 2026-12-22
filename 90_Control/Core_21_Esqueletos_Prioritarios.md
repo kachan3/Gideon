@@ -1,3 +1,13 @@
+## Seguimiento actual
+
+- ✅ **Desempate en tiradas enfrentadas** (canonizado el 2026-12-17). Resuelto el pendiente I2 del primer playtest en [Sistema 1d100](../10_Reglas/Sistema_1d100.md#desempate-en-tiradas-enfrentadas). [¡Fe, Protégeme!](../20_Contenido/Senda_Hierofante/Hierofante_01_Habilidades_Insignia.md) aplica Contrarrestar sin una excepción propia para el empate.
+
+- ✅ **Contrarrestar como aplicación de las Tiradas Enfrentadas** (canonizado el 2026-12-17). La referencia de [¡Fe, Protégeme!](../20_Contenido/Senda_Hierofante/Hierofante_01_Habilidades_Insignia.md) motivó la revisión. [Contrarrestar](../10_Reglas/Tiradas_Enfrentadas.md#contrarrestar) ya tiene definición general y [Parry](../10_Reglas/Reacciones_Defensivas.md#defensa-con-arma) la aplica.
+
+---
+
+> **Version desactualizada Ignorar** para determinar las reglas de mesa. La lista conserva el estado del desarrollo en su fecha. Consultá el [índice vigente](../10_Reglas/Index.md).
+
 > **Módulo extraído literalmente de `Gideon Core.md`** (última edición 2026-07-01) en la reestructuración documental del 2026-07-02. Contenido sin modificar. El documento maestro original se conserva íntegro en `99_Archivo/Gideon Core_ORIGINAL_2026-07-01.md`.
 
 ## 21. ESQUELETOS PRIORITARIOS PARA EXPANSIÓN
@@ -25,4 +35,6 @@ Sintetizado para escalado rápido. **Actualizado tras la vuelta de 46 aclaracion
 **🟢 Nuevo lore ya integrado pendiente sólo de expansión:**
 - **Daemonis** — etiquetas "Ruin" concretas, ejemplos, jerarquía interna.
 - **Vildebard** — composición, capital, ejército, relación con Pircar.
-- **Buenardium** (antes "Material Antimágico" de Vildebard) — alcance fino de la inmunidad selectiva:
+- **Buenardium** (antes "Material Antimágico" de Vildebard) — alcance fino de la inmunidad selectiva.
+- **Discípulos restantes de la Escuela de Diana** (§2.8). Baffold (Frendamor), Mordrigar Moonchild (Yrga Lothgard / Lordremor) y Druuvax el Constante (§2.10) son los únicos formalizados. Falta la nómina de los discípulos asignados a las demás Arcanópolis. *(Nota: la era de la filacteria de Druuvax queda catalogada como misterio / incógnita canónica intencional, no como esqueleto pendiente).*
+

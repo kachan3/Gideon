@@ -1,0 +1,86 @@
+{
+  "id": "lagarto_cebado_grieta",
+  "version": 2,
+  "nombre": "Lagarto cebado de grieta",
+  "perfil": "minion",
+  "origen": "La grieta de WindCutter",
+  "descripcion": "Reptil cuadrúpedo de vientre abultado y mandíbula corta. Carroñero de las primeras cavernas de la grieta.",
+  "atributos": {
+    "vigor": 30,
+    "mente": 20,
+    "destreza": 35
+  },
+  "combate": {
+    "melee": 40
+  },
+  "especialidades": {
+    "olfatear_comida": 50,
+    "evasion": 35
+  },
+  "velocidades": [
+    {
+      "tipo": "terrestre",
+      "valor": 6
+    }
+  ],
+  "sentidos": [
+    {
+      "tipo": "vista",
+      "precision": "preciso"
+    },
+    {
+      "tipo": "oido",
+      "precision": "impreciso"
+    },
+    {
+      "tipo": "olfato",
+      "precision": "impreciso"
+    }
+  ],
+  "defensas": {
+    "dureza": 3,
+    "armadura": {
+      "cortante": 1,
+      "punzante": 1,
+      "contundente": 1
+    },
+    "ug": 3
+  },
+  "salud": {
+    "tipo": "golpes"
+  },
+  "rasgos": [
+    {
+      "id": "vigoroso",
+      "nombre": "Vigoroso",
+      "cantidad": 2,
+      "descripcion": "Cae al recibir 2 golpes o una Herida Grave."
+    },
+    {
+      "id": "bestia_pequena",
+      "nombre": "Bestia Pequeña · tier 0",
+      "descripcion": "Cuadrúpedo del tamaño de un perro robusto. Puede distraerse con comida si no lo están atacando."
+    },
+    {
+      "id": "conducta",
+      "nombre": "Conducta",
+      "descripcion": "Muerde una vez tras acercarse, o dos si ya está junto a la presa, reservando 1 PA. Encuentro sugerido: 2 ejemplares."
+    }
+  ],
+  "acciones": [
+    {
+      "id": "mordida",
+      "nombre": "Mordida",
+      "valor": 40,
+      "coste": 1,
+      "descripcion": "Físico, Melee, alcance 1. Daño punzante NE + 3 (Nivel de Vigor). Veneno 1 por herida: si el mordisco causa al menos una herida y la víctima es compatible con el Target de la formulación, suma 1 contador de ese veneno. Las exposiciones repetidas a la misma sustancia acumulan contadores. Comparar con la Tolerancia basada en Resistir; Dureza y armadura no descuentan contadores ni son una segunda defensa contra el veneno. Los efectos al activarse, ciclos y sobredosis corresponden a la formulación elegida."
+    },
+    {
+      "id": "evadir",
+      "nombre": "Evadir",
+      "valor": 35,
+      "descripcion": "Defensa básica con Evasión 35, conforme al enfoque y Arrebatado."
+    }
+  ]
+}
+

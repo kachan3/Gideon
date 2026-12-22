@@ -65,8 +65,8 @@ Bastión imponente en el centro del desierto, bajo un sol artificial. Magos elem
 
 **Comercio.** Producción de alimentos baja → muy dependiente del comercio. Relación de beneficio mutuo con los hombres lagarto (convivencia aprendida).
 
-#### 4.1.2 Yrga Lothgard — "La Ciudad de los Imperecederos"
-> **Ortografía canónica:** **Yrga Lothgard** ✅ (ratificado por Hassan).
+#### 4.1.2 Yrga Lothgard / Yrga Lordremor — "La Ciudad de los Imperecederos"
+> **Toponimia canónica:** **Yrga Lothgard** e **Yrga Lordremor** designan la misma Arcanópolis (ratificado por Hassan 2026-09-13; son nombres cooficiales e intercambiables en el uso histórico y doctrinario).
 
 Reino donde la muerte ha muerto. Habitantes serenos, despreocupados — pero con apariencia decrépita y actitud despectiva hacia forasteros. Fundado por **Mordrigar Moonchild**, archiliche hija directa de Diana, para preservar historia, conocimiento y magia durante la eternidad.
 
@@ -78,15 +78,18 @@ Reino donde la muerte ha muerto. Habitantes serenos, despreocupados — pero con
 
 **Esencia de Mortalidad.** Todo liche posee una esencia de mortalidad: un concepto, arma o criatura ligado a él, lo único que puede matarlo (y viceversa: si lo destruye, mueren todos los liches asociados). Al fundarse la ciudad se crearon también **bóvedas escondidas y custodiadas** que albergan estas esencias. `[ESQUELETO: cuántas bóvedas, dónde, qué se sabe de ellas]`
 
-#### 4.1.3 Ashiria — "Las Ruinas de arena y sangre"
-Uno de los asentamientos más al norte del continente, donde la arena y el océano chocan. Creció hasta volverse un imperio que tomó gran parte de las cordilleras y dominó los ríos. Linaje de Faraones: **la Casta de Lismadia**.
+**Tensiones Políticas y Red de Espías de Druuvax.** *(Canónico — Hassan 2026-09-07 / 2026-09-13).* La ciudad mantiene relaciones sumamente ásperas y hostiles con el archiliche **Druuvax el Constante** (§2.10). Druuvax, celoso del ardid arcano que le permite consumir años de vida que no tiene para castear conjuros devastadores impunemente, teme que otros archimagos de la Arcanópolis descubran y repliquen su método. Por ello, mantiene infiltrada la urbe con una activa red de espías y saboteadores que vigilan a la élite mágica local y sofocan cualquier avance que combine Yrgrammar y Cronibor, evitando activamente el surgimiento de rivales.
 
-**Fundación e historia** *(canónico, Hassan 2026-06-17)*. La fundó **Reorian** (§2.5.bis), hermano de Azara, durante el Exilio. Su desierto es el **Desierto de las Cenizas**, donde más tarde se hallaría el Gran Reloj de Arena (§1.11). Cuando Amaru reveló sus intenciones, Reorian masacró a los Dríades que se le opusieron y con su sangre, mediante un ritual, **despertó un ejército de las arenas** — los **soldados de sangre y arena** que **aún custodian las ruinas** (de ahí "Las Ruinas de arena y sangre"). Tras su caída huyó a las Islas Libres (§4.5).
+#### 4.1.3 Yava Nazmara - "El Descanso de Yava" *(canónico - Hassan, 2026-11-30)*
 
-**La Casta de Lismadia** *(Hassan 2026-06-17)* era el **clan que dominaba las regiones** del imperio (el linaje de Faraones), mientras en la capital **reinaba Reorian, adorado como un semidiós**. Lismadia **se mantuvo leal a Reorian en la traición**: lo ayudaron a ejecutar su plan —matar a los infieles a Amaru para levantar el ejército de arena— y **guardaron el secreto de Pibragaal**. `[ESQUELETO: estado actual de la Casta de Lismadia y de las ruinas hoy]`
+Arcanópolis de **Naial**, fundada por la poderosa hechicera **Yava**, amante de Diana (§2.10). Tras la desaparición de Diana, Yava reunió a sus seguidoras y fundó la ciudad en torno a una de las bibliotecas que Diana había ayudado a construir, situada en el **Zigurat Rosado**, el palacio que Yava construyó para honrar su amor.
+
+**Sociedad y jerarquía.** Yava Nazmara es una sociedad intrínsecamente **matriarcal**. La feminidad se considera la forma más refinada y capaz de los Dríades, y está estrechamente vinculada con el poder arcano. A los Dríades varones que demuestran grandes talentos arcanos se les puede permitir **travestirse y cambiar de nombre para pasar a ser mujeres**, accediendo así a los estratos sociales más elevados de la ciudadela.
+
+**El Zigurat Rosado y la protección de Diana.** Entre los vastos encantamientos del palacio hay uno ligado al **amor de Diana por Yava**: Yava **no puede morir mientras permanezca bajo su cuidado**. Esta protección la sitúa entre los Dríades no Adim más longevos, sin haber pasado por el proceso de la no muerte.
 
 #### 4.1.4 Otras Arcanópolis
-`[ESQUELETO: lista de Arcanópolis pendientes — L dice "entre las demás Arcanópolis se encuentra" y enumera sólo Yrga Lothgard y Ashiria. Frendamor se suma en §4.1.5. Faltan más]`
+`[ESQUELETO: otras Arcanópolis de Kindremor pendientes de desarrollo]`
 
 #### 4.1.5 Frendamor — "La Ciudad que quiso tocar el Cielo" *(canónico — Hassan 2026-06-04)*
 
@@ -232,3 +235,10 @@ Los Dríades sabían que sus enemigos principales serían **aéreos** — los dr
 `[ESQUELETO: mapa esquemático de rutas principales conocidas; qué tramos siguen siendo "seguros" y cuáles colapsaron o fueron invadidos; si existe algún esfuerzo por restaurar las protecciones; quién controla los accesos principales hoy; relación con la entrada de Pozo Pedraforte]`
 
 ---
+
+### 4.8 Ashiria — "Las Ruinas de arena y sangre"
+Uno de los asentamientos más al norte del continente, donde la arena y el océano chocan. Creció hasta volverse un imperio que tomó gran parte de las cordilleras y dominó los ríos. Linaje de Faraones: **la Casta de Lismadia**.
+
+**Fundación e historia** *(canónico, Hassan 2026-06-17)*. La fundó **Reorian** (§2.5.bis), hermano de Azara, durante el Exilio. Su desierto es el **Desierto de las Cenizas**, donde más tarde se hallaría el Gran Reloj de Arena (§1.11). Cuando Amaru reveló sus intenciones, Reorian masacró a los Dríades que se le opusieron y con su sangre, mediante un ritual, **despertó un ejército de las arenas** — los **soldados de sangre y arena** que **aún custodian las ruinas** (de ahí "Las Ruinas de arena y sangre"). Tras su caída huyó a las Islas Libres (§4.5).
+
+**La Casta de Lismadia** *(Hassan 2026-06-17)* era el **clan que dominaba las regiones** del imperio (el linaje de Faraones), mientras en la capital **reinaba Reorian, adorado como un semidiós**. Lismadia **se mantuvo leal a Reorian en la traición**: lo ayudaron a ejecutar su plan —matar a los infieles a Amaru para levantar el ejército de arena— y **guardaron el secreto de Pibragaal**. `[ESQUELETO: estado actual de la Casta de Lismadia y de las ruinas hoy]`

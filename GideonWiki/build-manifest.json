@@ -1,0 +1,1746 @@
+{
+  "generatedAt": "2026-12-18T03:09:02.796Z",
+  "articleCount": 113,
+  "sourceCount": 113,
+  "sources": [
+    {
+      "path": "10_Reglas/Sistema_1d100.md",
+      "sha256": "9167c90abf0dccdb20cde53b7cbf8e34ee06f89dedf31430234179a71f7b6df0"
+    },
+    {
+      "path": "10_Reglas/Distancias.md",
+      "sha256": "10b120bfb5ff10cb915ff1e093a98ad248512fdf380e9d3f0c29dd2b8b53d55e"
+    },
+    {
+      "path": "10_Reglas/Modificadores_a_las_Tiradas.md",
+      "sha256": "7ed290a428b7fc8133e625eb2727f91f606864d3be034dd13dfb21427bef68e3"
+    },
+    {
+      "path": "10_Reglas/Tiradas_Enfrentadas.md",
+      "sha256": "cd7a279f7cfd0f46e913a9b35f2f90df1ca928bd96abb8a2a46f02b535b500e1"
+    },
+    {
+      "path": "10_Reglas/Atributos_y_Habilidades.md",
+      "sha256": "27cd557c3a2f9ca311cd3662b3d5e51b257ab922b6a3e9d25cb68eb859f4ade0"
+    },
+    {
+      "path": "10_Reglas/Salvaciones.md",
+      "sha256": "b864b06db7c4c83926dbb9a3c3bf4791a3016d1bd2d150fc524a976b60edb72a"
+    },
+    {
+      "path": "10_Reglas/Inspiracion_y_Omen.md",
+      "sha256": "4022af9481f0099fe223357f9d14af4657fa2fa675053bf0739fb10ac3c3cd2f"
+    },
+    {
+      "path": "20_Contenido/Creacion_de_Personaje.md",
+      "sha256": "84884175e77aab74db3c69a9c57a9b2500c87ededbecfc3131ce5f977599c9c7"
+    },
+    {
+      "path": "20_Contenido/Entrenamiento_Universal.md",
+      "sha256": "d72b8742896052e3dc18105dd1e2cf396478d13c23d06b5edd4c64cc9a3de59b"
+    },
+    {
+      "path": "20_Contenido/Origenes_y_Oficios_Demo.md",
+      "sha256": "7b9373e8d8c439a13cde586790722b2dda929eef0ad19407bfc1218abd14728b"
+    },
+    {
+      "path": "20_Contenido/Linajes_Jugables.md",
+      "sha256": "106966effe0fbe44e9b94935cc875c60abfa32502ab6132bd80f60534713e4a7"
+    },
+    {
+      "path": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "sha256": "49757759dd259e43bd030828fc5fc21932cf16655bc4713e1b4ec2ec3c836721"
+    },
+    {
+      "path": "20_Contenido/Core_15_Talentos_y_Dotes.md",
+      "sha256": "1e25c5e5c4c62ce77a162586db76de8c75fe1e89457fc14a7175d6fa79e05d8f"
+    },
+    {
+      "path": "20_Contenido/Dotes/Index.md",
+      "sha256": "056fa7b86b3e598633eda68fa808dc578ec06006ec97dad72b4084c876abc242"
+    },
+    {
+      "path": "10_Reglas/Procedimientos_de_Combate_e_Iniciativas.md",
+      "sha256": "4a1ab690f133f24ec604a56ea6de354ec989e12dd9d3ef866d31d224be244a11"
+    },
+    {
+      "path": "10_Reglas/Acciones_y_Reacciones.md",
+      "sha256": "2c9a5a780450ae8484fb927dd3bd6da71f8ab009e8b1d2e2807391e3a19027de"
+    },
+    {
+      "path": "10_Reglas/Acciones_Genericas.md",
+      "sha256": "8397d13f2143a410694c126a6fd281626aea659d333d580b9fffbbd290142069"
+    },
+    {
+      "path": "10_Reglas/Reacciones_Defensivas.md",
+      "sha256": "f570d0142aeb30299706ce170f7e166566dcc723952d9b7049625a3044fff6fd"
+    },
+    {
+      "path": "10_Reglas/Coberturas.md",
+      "sha256": "7f8dbf0265be4c5a096adaec14c6f701a9f98f0774e6802f5f095e3c7cbfdc32"
+    },
+    {
+      "path": "10_Reglas/Combos.md",
+      "sha256": "873b34014d39f0f1ebdba52d06d93ab6c06c08c62d7f220da66a71525ca461e0"
+    },
+    {
+      "path": "10_Reglas/Zonas_de_Impacto_y_Apuntar.md",
+      "sha256": "4afa2019c6b50db14121cdb86ed0a59d7dac4c8a2e9a163b970d3a6a5650cac2"
+    },
+    {
+      "path": "10_Reglas/Monstruos_Jefes.md",
+      "sha256": "e26b07cc230e013a5801891baae71855d7b44b1ac1314cb8ff0606a248e3768b"
+    },
+    {
+      "path": "10_Reglas/Minions_y_Tropas.md",
+      "sha256": "cc66c65dccc11ffbd1545eaf2a6ed55a21e59d59825900d0c968c729e836fd05"
+    },
+    {
+      "path": "10_Reglas/Core_18bis_Sistema_de_Esbirros.md",
+      "sha256": "8b037480c4f76a86e2d276f649a0518bbf06a81c9e27009d8e950dfff93e9ed6"
+    },
+    {
+      "path": "10_Reglas/Core_19_Miedo_y_Coraje.md",
+      "sha256": "cc365132a2b9d44cf2c7662a0781d132fd9079fe8af1395db90ec7410c337cd3"
+    },
+    {
+      "path": "10_Reglas/Monturas.md",
+      "sha256": "60a8a42bfc68b4cef9e8f711c52def3cc32b9b124e669f94a8d0721adf237ce9"
+    },
+    {
+      "path": "10_Reglas/Combate_Aereo.md",
+      "sha256": "0574954b7f19c038cc6bee1a9158fb1303bec5d55b4a327e394e546e65f4e87b"
+    },
+    {
+      "path": "10_Reglas/Reglas_de_Vuelo.md",
+      "sha256": "68ac317527b9898b3b4b62624c0676f6cf90f0f54dcdd82cfde7f5e481596556"
+    },
+    {
+      "path": "10_Reglas/Combate_Acuatico.md",
+      "sha256": "7d76c61afd87e66e760fcee5b72eac9bf526c95ddc0885fe3f1034acf52deb98"
+    },
+    {
+      "path": "10_Reglas/Tamanos.md",
+      "sha256": "1c26ce6e630fdf1822378dccc9efc0a730c4b90deaf2576a4a4a1e95d98890ea"
+    },
+    {
+      "path": "10_Reglas/Vida_y_Salud.md",
+      "sha256": "dcb00473fefbb409cd6ff621cfecfd1d4e9c185223e62e86312dfa8d7c1eb32d"
+    },
+    {
+      "path": "10_Reglas/Dano_y_Defensas.md",
+      "sha256": "4a68717e032e05d28fb2b0fc2190fa79f65630f2bf909c56879391e5af9d0338"
+    },
+    {
+      "path": "10_Reglas/Dano_de_Caida.md",
+      "sha256": "0a7b1e36efc0fe6c74ab760758dab49a0c2e4381ce445435da6728b12b2ab829"
+    },
+    {
+      "path": "10_Reglas/Core_18_Estados_Alterados.md",
+      "sha256": "82511ca9679ed8f01db228ffa452b4ad435ac5331fcf1225fd9f7a57fc226613"
+    },
+    {
+      "path": "10_Reglas/Cansancio.md",
+      "sha256": "45443dc0b30c3871f8c62464a2a33a66a9db8080b8fd55c440fe5f491b13170a"
+    },
+    {
+      "path": "10_Reglas/Sofocacion.md",
+      "sha256": "04751422b1d5f489b76b08d43f7b72c579aa346dfbbb5deb69a9c18618fb779b"
+    },
+    {
+      "path": "10_Reglas/Descansos.md",
+      "sha256": "4544ee79c981a1bc9cb39292b6d81c45fda7ac7e902f47ad1fe6856ae65f7406"
+    },
+    {
+      "path": "10_Reglas/Visibilidad_Iluminacion_y_Sentidos.md",
+      "sha256": "c0cd0536320039e5f0fe9e0566676b9f37b25e9748b13aabb9d99982378b40f5"
+    },
+    {
+      "path": "10_Reglas/Reglas_de_Venenos_y_Antidotos.md",
+      "sha256": "bafc12d8a54e7b6382ecd02c509d2fc897151a5c9fe1a7918997d95d5c345746"
+    },
+    {
+      "path": "10_Reglas/Carga_y_Transporte.md",
+      "sha256": "a10d3dad6ffb4f6dcd0f02d6dd1d3bde85ea3b382da424f4d94590416639e2cd"
+    },
+    {
+      "path": "20_Contenido/Core_14_Equipamiento.md",
+      "sha256": "528854f882fe530a6ce48fb1ce64c3ce767f448fa49844a4701e2e0d69f514c9"
+    },
+    {
+      "path": "20_Contenido/DMs_Blacksmit.md",
+      "sha256": "a584e8fd37397516100f7c0d4a925eda02b89987b0db936aca311e2a8ea34737"
+    },
+    {
+      "path": "20_Contenido/Estructuras.md",
+      "sha256": "31235f8dbc0f3ada31f1e62f87029b5de32062d037781eecb301371a5fc4acaa"
+    },
+    {
+      "path": "20_Contenido/Core_22_Mantenimiento_y_Exploracion.md",
+      "sha256": "535e59753958dd3799b38b0620b7ffbd838b104e0f184fc06842cad635743976"
+    },
+    {
+      "path": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "sha256": "fbd8a4efb95460d766680b840fcfdda920a76d22e613a8747ae2785a1cc37078"
+    },
+    {
+      "path": "20_Contenido/Core_17_Ritos.md",
+      "sha256": "aacd5760048f0f82316648c364db73dc038cd5daa96f7fff759c32689c31e40a"
+    },
+    {
+      "path": "20_Contenido/Dotes/Corpse_Tailor.md",
+      "sha256": "8136f73ca541067160b6d26d4c3f70814dddc7dfc58bf41cac888d08eb1e4fff"
+    },
+    {
+      "path": "20_Contenido/Dotes/Lanzador_de_Conjuros.md",
+      "sha256": "61464552005f04408f83a4bbd4716e88289e9e58046a29a76271d6a873d980ef"
+    },
+    {
+      "path": "20_Contenido/Dotes/La_Herramienta_Correcta.md",
+      "sha256": "11fdd6280b48783c8c97506ed764145a6e2bcc5ff0427864c9c1afe8b06ca24c"
+    },
+    {
+      "path": "20_Contenido/Dotes/Golpe_Insistente.md",
+      "sha256": "ca2007563dc6b861e3142ebec9f55d36b14821961d54ce7c49d9c2892eebdac9"
+    },
+    {
+      "path": "20_Contenido/Dotes/Multi_Ataque.md",
+      "sha256": "f5f681984d873c2b8001186585620ea13d8156e15e225258054518adc3bdeff7"
+    },
+    {
+      "path": "20_Contenido/Dotes/Golpe_Poderoso.md",
+      "sha256": "dc90ea88e724d223b85b5a2f0d885f0ff55c5ee0c169bf1167c5fcf0693d60f5"
+    },
+    {
+      "path": "20_Contenido/Dotes/Danza_Dragon.md",
+      "sha256": "180f42fed01299e1c073487bc3f96f960f176becafb05ef91de2aa3b349079d8"
+    },
+    {
+      "path": "20_Contenido/Dotes/Golpe_Dual.md",
+      "sha256": "06129e41d83ceb5accb90d09844aafbe2b4c42fb5362786e7beae9ea26411061"
+    },
+    {
+      "path": "20_Contenido/Rasgos/Artes_Sombrias.md",
+      "sha256": "a570f713cc10b7896e5d003f45a4b9d26f0d7a7e342f3187d5cc4872aab47d13"
+    },
+    {
+      "path": "20_Contenido/Rasgos/Conocimiento_Tecnico.md",
+      "sha256": "bcfbbb0fb6f3ecf55135d8496cd40a2a698f4073a21d1c3f7702aaa9191cdb6e"
+    },
+    {
+      "path": "20_Contenido/Dotes/Traumatologo_de_campo.md",
+      "sha256": "a7a9470640d6f7d37f38cdf9aa4348174f3dd9739877972a70625b4d7f126000"
+    },
+    {
+      "path": "20_Contenido/Dotes/Cirujano.md",
+      "sha256": "a42000499010d88049b183416226675acb190beb1f1758560aacf00209e553df"
+    },
+    {
+      "path": "20_Contenido/Dotes/Ataque_Simultaneo.md",
+      "sha256": "7ab2fb7b4b496e20da92a8ccabe1416c35cbdf69d1af153b33741d9483695644"
+    },
+    {
+      "path": "20_Contenido/Dotes/Dual_Wielding_Enthusiast.md",
+      "sha256": "f109393a52cccd0527e50d2fe6c7f5a01a5717326ffa1f218746319bb72a1b0c"
+    },
+    {
+      "path": "20_Contenido/Dotes/Lanzamiento_Potente.md",
+      "sha256": "1ebbe63170395fcb5cf899624b05406a70588ac9261dc3ce9cd2b3ed33cdcf41"
+    },
+    {
+      "path": "20_Contenido/Dotes/Trucos_Bajo_la_Manga.md",
+      "sha256": "37fc72e297253216cd15d48e8cbc7babcd9e038c5b6eaf22f6f575916ca45cff"
+    },
+    {
+      "path": "20_Contenido/Dotes/Reflejos.md",
+      "sha256": "9125f235496392b2ba03da504fbd64e0b93356c778bf743500d8960744562f60"
+    },
+    {
+      "path": "20_Contenido/Dotes/Hostigador.md",
+      "sha256": "20821f542a75844726cfc5a566d890eb0627b4d5cac54e3e916f6d53f50b75a2"
+    },
+    {
+      "path": "20_Contenido/Dotes/Armas_Pesadas.md",
+      "sha256": "155ab57135c5ddfbffc231f59ff03b4c8f67d562364cc95f027565b7f35b69a7"
+    },
+    {
+      "path": "20_Contenido/Dotes/Combate_Magico.md",
+      "sha256": "c1dca762840a86b10cc2566c041ba500aea1ee05b475c2686b221f263a47cd91"
+    },
+    {
+      "path": "20_Contenido/Dotes/Riposte.md",
+      "sha256": "b1e3d1c02941815f5647952452b366fad19b2a85a167b66563267a86649d048b"
+    },
+    {
+      "path": "20_Contenido/Dotes/Just_a_Bad_Dream.md",
+      "sha256": "a50e3058397bff22e0527610dc9f121cce8809e1b06ec2490a808541fbae294e"
+    },
+    {
+      "path": "20_Contenido/Dotes/Truth_Speech.md",
+      "sha256": "0ea24dc01d7523898065731a98c897be0f908ae03fe44bb15cab15e75a49640c"
+    },
+    {
+      "path": "20_Contenido/Dotes/Rito_de_los_Caidos.md",
+      "sha256": "c0ba05c895d2d33153c2faf640a5af128b8aca9052b4d43d1b343c5ae181e229"
+    },
+    {
+      "path": "20_Contenido/Dotes/Adepto_Fiel.md",
+      "sha256": "3858d58afb6fae72855ba202db094d658b7ef18b14f9d89520f095159fdca8dd"
+    },
+    {
+      "path": "20_Contenido/Dotes/Mano_del_Juez.md",
+      "sha256": "3ab0740e92575d37c4cc070fcb68cc97aeee365602d5dce7ce637b82ad5d52fa"
+    },
+    {
+      "path": "20_Contenido/Dotes/Comunion_Inquebrantable.md",
+      "sha256": "9d798abbf868860dd6217875e4d31da84ca600afc8c744ff38556b4dd22d93a2"
+    },
+    {
+      "path": "20_Contenido/Senda_Honor/Honor_02_Juramento_Declarado.md",
+      "sha256": "a301838809df2001e1af3669abf0b0d8939b40200ef9bb73632ec778fd55f227"
+    },
+    {
+      "path": "20_Contenido/Dotes/Susurro_Tetrico.md",
+      "sha256": "462a7729bf8748ccdddcccd887de7b7dfe23038382a93f1593da4e53697deeb7"
+    },
+    {
+      "path": "20_Contenido/Dotes/Blade_in_the_Dark.md",
+      "sha256": "c3a491a68a2ca59bc1a28f3667c1574533590d03b1f148464243665a1284db6c"
+    },
+    {
+      "path": "20_Contenido/Dotes/Pose_de_la_Pluma.md",
+      "sha256": "da7123a6bc36be64b26c9caa28e925ef43544784779d1ca9f9f14cdba63edc93"
+    },
+    {
+      "path": "20_Contenido/Dotes/Salto_de_la_Pluma.md",
+      "sha256": "cf568350d27a95a83428d250946f5601ce95313c2271a7c8e7af3104377130a3"
+    },
+    {
+      "path": "20_Contenido/Dotes/Ojos_para_las_Eras.md",
+      "sha256": "d431c0df0d233295a460f99b232585050c2c89f5265675e9ec26e8c32b1eb76e"
+    },
+    {
+      "path": "20_Contenido/Linajes_Jugables/Hijos_del_Viento.md",
+      "sha256": "b26c455a2b1340c8b00a76a5b235f23cef73ff2a6c709697ae967da28a2e3277"
+    },
+    {
+      "path": "20_Contenido/Linajes_Jugables/Seres_del_Rio.md",
+      "sha256": "91c79d7404d67b7750b52ae4e67035a8e8f615d4aee688e678f98cc65f28a473"
+    },
+    {
+      "path": "20_Contenido/Linajes_Jugables/Hijos_de_las_Estrellas.md",
+      "sha256": "666543dee4a976a85b12ebeb099d187e96029162da4e781e27aa2262803bd8c9"
+    },
+    {
+      "path": "20_Contenido/Linajes_Jugables/Hijos_del_Bosque.md",
+      "sha256": "82109a9045bcbe9a4ee7184b0adb635c66dff768883f1d86631c70e08ba8d921"
+    },
+    {
+      "path": "20_Contenido/Linajes_Jugables/Hijos_de_la_Luna.md",
+      "sha256": "716387e7714502b2fb123965b857881efc11df880ba08f9da1a708ba442c6dec"
+    },
+    {
+      "path": "20_Contenido/Linajes_Jugables/Hijos_del_Hielo.md",
+      "sha256": "5e1bb498dfb40c9dccc497440f0e0b5968a4056b01ebe74c2cfa72bc87a4dcbe"
+    },
+    {
+      "path": "20_Contenido/Linajes_Jugables/Hijos_de_la_Tierra.md",
+      "sha256": "fd8b5f1567e366b92bfc7b8a81908957882decbe9a98f12aee3d6c67779a165b"
+    },
+    {
+      "path": "20_Contenido/Linajes_Jugables/Hijos_del_Sol.md",
+      "sha256": "202eb698f8975f013fea4cf0b2ddfdb5e332255f0615c494037b991bfa28b139"
+    },
+    {
+      "path": "20_Contenido/Senda_Arcanista/Arcanista_01_Habilidades_Insignia.md",
+      "sha256": "4f6ca81f2aaed21080eb2d7862eab79aca3ecf8b361e8994d989d1e1cee4ea55"
+    },
+    {
+      "path": "20_Contenido/Senda_Arcanista/Arcanista_02_Dotes_de_Senda.md",
+      "sha256": "2344c8a61b6277b4f9b323bac2579c14e7478e15c5300aec323981082899e6e3"
+    },
+    {
+      "path": "20_Contenido/Senda_Arcanista/Arcanista_03_Epifanias_y_Artefactos.md",
+      "sha256": "0546bc490c69b3f7ad2f845a0795cfaf85590bcb0527874eed54a5b1d9461a56"
+    },
+    {
+      "path": "20_Contenido/Senda_Arcanista/Arcanista_04_Multiclase_e_Integracion.md",
+      "sha256": "120af4d9ee7ef6c382523434e0ccc2ceb0fbe1ae125a4abc02c473bccc4f2fa3"
+    },
+    {
+      "path": "20_Contenido/Senda_Berserker/Berserker_01_Ira_y_Trance.md",
+      "sha256": "94fcbe5ef3d4522e2e9a3e9de004a895b8ab23ffbf264f0032195055361f7597"
+    },
+    {
+      "path": "20_Contenido/Senda_Berserker/Berserker_02_Dotes_de_Senda.md",
+      "sha256": "b945c01fab433890c15a61d9d058cbedb8b8601e070c5bc5b311570afbb5cf85"
+    },
+    {
+      "path": "20_Contenido/Senda_Berserker/Berserker_03_Enemigo_Declarado.md",
+      "sha256": "3cd93b66008652dc54abf7026619a74075bcb519ef88130b4b4ee01a116dee29"
+    },
+    {
+      "path": "20_Contenido/Senda_Berserker/Berserker_04_Multiclase_e_Integracion.md",
+      "sha256": "c11227ae399a5cc11efd29e7ecdc8363bb54df77e865a14eddc808a58aaa5c0c"
+    },
+    {
+      "path": "20_Contenido/Senda_Hierofante/Hierofante_01_Habilidades_Insignia.md",
+      "sha256": "039c3662babbc06b261c34994673e13b4a3b828643a31c04ce4d57efeaa9ee49"
+    },
+    {
+      "path": "20_Contenido/Senda_Hierofante/Hierofante_02_Dogmas_del_Bien_Mayor.md",
+      "sha256": "8c17afc0fb08ed56ab0ce3725e1e2c2e5719d5e504de21f0647d690c8ee473b7"
+    },
+    {
+      "path": "20_Contenido/Senda_Hierofante/Hierofante_03_Dotes_de_Senda.md",
+      "sha256": "a74153e4510b522724e9c915dd544098a37f68a658bf934ee4610eecbfa9f6bc"
+    },
+    {
+      "path": "20_Contenido/Senda_Hierofante/Hierofante_04_Multiclase_e_Integracion.md",
+      "sha256": "5ef747b46a2bf2721ed012c243cf71a51e7c42cb39c8593d6ae4f9274f57cb02"
+    },
+    {
+      "path": "20_Contenido/Senda_Honor/Honor_01_Atributo_Honor.md",
+      "sha256": "a1e01fd9bc80fd487ed9247f8933ade698e8ef819305a5cd221a6327ebb3c38a"
+    },
+    {
+      "path": "20_Contenido/Senda_Honor/Honor_03_Compromiso_Solemne.md",
+      "sha256": "f1c303be23c2bcc1da88cb97c93d1de9a9931d60d0413434fbd83e4c28d69c73"
+    },
+    {
+      "path": "20_Contenido/Senda_Sombra/Sombra_01bis_Mecanica_de_Olvido.md",
+      "sha256": "885ca0c88af0e074ecab555dcb38fe85e908a5fc154beec47df3c149ce7f48ad"
+    },
+    {
+      "path": "20_Contenido/Senda_Sombra/Sombra_01_Habilidades_Insignia.md",
+      "sha256": "6047b7f6eff100c2252969e37de813be1e068ee66dfe877074700f7b125ff96c"
+    },
+    {
+      "path": "20_Contenido/Senda_Sombra/Sombra_02_Artes_Tetricas.md",
+      "sha256": "b72b129701a78444e09f14a9aa872ebc33348caa2e3ce29edbae8be0d8970401"
+    },
+    {
+      "path": "20_Contenido/Senda_Sombra/Sombra_03_Dotes_de_Senda.md",
+      "sha256": "9d12e1ca264b1816f1ccd26a82b8b0eaeb41d11ff1061fe38cc8434a6f638b03"
+    },
+    {
+      "path": "20_Contenido/Senda_Sombra/Sombra_04_Consolidacion_Oscuridad.md",
+      "sha256": "edd0eb6f24832aaaa06b04df4a286f19bb304b5dea1a7d3bf248b6284788fb6b"
+    },
+    {
+      "path": "20_Contenido/Senda_Sombra/Venomancia_EN_PAUSA.md",
+      "sha256": "6d432b7635d5514495577cadf462e94f61797ccb8322f0d50cae5c587dd62e82"
+    },
+    {
+      "path": "20_Contenido/Senda_Valor/Valor_01_Habilidades_Insignia.md",
+      "sha256": "c8b24471e4df48a0c332f37716a1146278c5ecce1c459b107db3ec9f4a8a65d4"
+    },
+    {
+      "path": "20_Contenido/Senda_Valor/Valor_02_Dotes_y_Poses_de_Senda.md",
+      "sha256": "cc7c543825aa652b6913659ec1d4879f7a39a5049b326120c3238937601d954d"
+    },
+    {
+      "path": "20_Contenido/Senda_Valor/Valor_03_Multiclase_e_Integracion.md",
+      "sha256": "20e283ab8e76a16537979267c4366ab0f31f3e4b8b3789105ea99a2a969c8471"
+    },
+    {
+      "path": "20_Contenido/Herramientas_del_Lanzador.md",
+      "sha256": "f82c7597f975bff6d21a63685007b22606986cc74c12f0174bfe46bae295d8cb"
+    },
+    {
+      "path": "20_Contenido/Accion_Denme_Algo_de_Tiempo.md",
+      "sha256": "2b5feeef88cd2233bc3d5a4517fde47843b910a80625821fbd5afe10c1104267"
+    },
+    {
+      "path": "20_Contenido/Ordenes_de_Caballeria.md",
+      "sha256": "da0993fa64267a9144b641bbc2db9363dfe405805823f9f336218181f65e5198"
+    }
+  ],
+  "excluded": [
+    {
+      "source": "20_Contenido/Creacion_de_Personaje.md",
+      "reason": "contenido-inactivo",
+      "title": "> El techo de creación de las habilidades es 80. Se verifica tras aplicar los puntos y bonos de creación. La excepción que permite a los Regalos superar ese techo es intencional y "
+    },
+    {
+      "source": "20_Contenido/Creacion_de_Personaje.md",
+      "reason": "esqueleto",
+      "title": "Enclave. Campaña estructurada. Los personajes firman un contrato formal con el Enclave del Eclipse que establece obligaciones, límites de actuación y condiciones de remuneración. E"
+    },
+    {
+      "source": "20_Contenido/Creacion_de_Personaje.md",
+      "reason": "contenido-inactivo",
+      "title": "El trasfondo activo se compone de Dedicación y Nacimiento, que se combinan libremente. Regalos y Perjuicios quedan en cuarentena hasta su revisión."
+    },
+    {
+      "source": "20_Contenido/Creacion_de_Personaje.md",
+      "reason": "lore-o-editorial",
+      "title": "Tirada d100: pendiente de una nueva distribución para ocho opciones. Los rangos del catálogo anterior quedan históricos y no se aplican a esta selección directa. Los orígenes opcio"
+    },
+    {
+      "source": "20_Contenido/Creacion_de_Personaje.md",
+      "reason": "seccion-excluida",
+      "title": "Paso 5 — Regalos y Perjuicios — EN CUARENTENA"
+    },
+    {
+      "source": "20_Contenido/Creacion_de_Personaje.md",
+      "reason": "seccion-excluida",
+      "title": "Regla de Azar — EN CUARENTENA"
+    },
+    {
+      "source": "20_Contenido/Creacion_de_Personaje.md",
+      "reason": "lore-o-editorial",
+      "title": "Canonizado - Hassan 2026-07-30"
+    },
+    {
+      "source": "20_Contenido/Origenes_y_Oficios_Demo.md",
+      "reason": "lore-o-editorial",
+      "title": "Tirada aleatoria de Nacimiento: pendiente de una nueva distribución para ocho entradas. Los rangos antiguos no se reutilizan como si cubrieran este catálogo nuevo. La selección act"
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "lore-o-editorial",
+      "title": "> Módulo extraído literalmente de Gideon Core.md (última edición 2026-07-01) en la reestructuración documental del 2026-07-02. Contenido sin modificar. El documento maestro origina"
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "esqueleto",
+      "title": "| 1d6 | [ESQUELETO: umbral] |"
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "esqueleto",
+      "title": "| 1d8 | [ESQUELETO: umbral] |"
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "esqueleto",
+      "title": "| 1d10 | [ESQUELETO: umbral] |"
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "esqueleto",
+      "title": "> [ESQUELETO: umbrales intermedios de XP para 1d6 / 1d8 / 1d10. Hassan fijó sólo el techo: 1d12 = 50 XP invertida (2026-06-28).]"
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "esqueleto",
+      "title": "> [ESQUELETO: los breakpoints numéricos heredados \"(nv X)\" dentro de cada senda (p. ej. Daño Elemental nv 5/11/17, Desquite nv 4/8) deben re-escalarse a umbrales de XP de Senda — n"
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "esqueleto",
+      "title": "> Aviso. La frase \"Cada personajes,\" que precede a la descripción de Valor en M quedó cortada. [ESQUELETO: completar la regla]"
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "seccion-excluida",
+      "title": "12.1 Valor"
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "seccion-excluida",
+      "title": "12.2 Honor"
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "seccion-excluida",
+      "title": "12.3 Berserker"
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "lore-o-editorial",
+      "title": "Lore. Fuego, agua, viento y tierra son los elementos del mundo. Suelen ser muy leales a una facción y mostrar simpatía a otros elementalistas (comprenden el balance del mundo)."
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "lore-o-editorial",
+      "title": "\"Atrévanse a invadir nuestros hogares… les mostraré una tormenta de fuego y acero.\" ~ Tanwyn"
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "resumen-pendiente-de-migracion",
+      "title": "- Daño Elemental. 1d6 → 1d8 (nv 5) → 1d10 (nv 11) → 1d12 (nv 17)."
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "resumen-pendiente-de-migracion",
+      "title": "- Imbución Elemental. Gasta 1 carga para imbuir un arma en fuego/rayo/hielo durante 1 minuto, +1d6 por carga. 2 cargas a partir de nv 4, 3 a partir de nv 8. Restricciones de materi"
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "esqueleto",
+      "title": "- Dedicación. [ESQUELETO: la frase queda cortada en M — \"Dedicación: Puede\"]"
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "esqueleto",
+      "title": "[ESQUELETO: niveles 4+]"
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "esqueleto",
+      "title": "> Materiales especiales necesarios: Heliolita (descrita en §4.1.1), Plata Lunar [ESQUELETO], Cristal Brimar [ESQUELETO]."
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "seccion-excluida",
+      "title": "12.5 Hierofante (canónico, Hassan — antes \"Clérigo\" / \"Sacerdote\")"
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "seccion-excluida",
+      "title": "12.6 Arcanista"
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "seccion-excluida",
+      "title": "12.7 Senda de la Oscuridad (Los Silentes)"
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "lore-o-editorial",
+      "title": "Lore (M). Las palabras son poderosas: mueven ejércitos y derrumban imperios. Senda de elocuencia, estrategia y persuasión. Mediante edictos los heraldos imponen su presencia y volu"
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "lore-o-editorial",
+      "title": "- ~~Carisma desarmante.~~ (Olvidado por Hassan 2026-05-23 — pendiente de reformulación sin CA.)"
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "resumen-pendiente-de-migracion",
+      "title": "Nivel 2 — Edictos. Órdenes imperiosas que rigen un espacio determinado y afectan a las criaturas que entren. Para desobedecer un edicto, enfrentada de Voluntad del objetivo contra "
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "lore-o-editorial",
+      "title": "- Edicto del Coraje. 133⅓ unidades, 1 minuto. Las criaturas elegidas ganan un bono a tiradas de ataque y daño con armas; no pueden ser asustadas. (Bono +2 olvidado por Hassan 2026-"
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "esqueleto",
+      "title": "[ESQUELETO: niveles 3+; más edictos]"
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "lore-o-editorial",
+      "title": "Lore. Viven alejados de las grandes ciudades. Buscan mantener el equilibrio y la amistad con las bestias leales a Naya'il. Su misión: dar caza a aberraciones y monstruosidades."
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "lore-o-editorial",
+      "title": "- Arma Dedicada. Elige tipo de arma (espadas, hachas, boomerangs, arcos, ballestas, látigos, etc.). Sumas un bono al daño con ese tipo. (Bono +2 olvidado por Hassan 2026-05-23 — pe"
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "resumen-pendiente-de-migracion",
+      "title": "- Recolección. Al eliminar una criatura a la que infligiste heridas, extraes materiales para crear equipo de cazador. Sólo tú puedes portarlo (tu espíritu depredador asimila a las "
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "esqueleto",
+      "title": "[ESQUELETO: niveles 3+]"
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "lore-o-editorial",
+      "title": "Lore. No siguen senda predestinada. Crean la suya propia mediante entrenamiento y manipulación del propio espíritu y cuerpo. Fomentan desapego a posesiones materiales, humildad, co"
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "lore-o-editorial",
+      "title": "- ~~Defensa sin Armadura.~~ (Olvidado por Hassan 2026-05-23 — pendiente de reformulación sin CA.)"
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "esqueleto",
+      "title": "- Águila. Suma bono de Voluntad al daño con dichas armas. [ESQUELETO: ¿\"dichas armas\" se refiere a las arrojadizas? — el contexto se cortó]"
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "esqueleto",
+      "title": "[ESQUELETO: niveles 3+; posturas adicionales: Toro, Serpiente, etc.]"
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "resumen-pendiente-de-migracion",
+      "title": "> Nota canónica (Hassan). El Monje es la Senda de la Libertad, descubierta por Gideon. Es no divina (sin primigenio asociado) pero mecánicamente idéntica a las divinas. No tiene re"
+    },
+    {
+      "source": "20_Contenido/Core_12_Sendas_Mecanicas.md",
+      "reason": "seccion-excluida",
+      "title": "12.11 Otras Sendas — Esqueletos"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "contenido-inactivo",
+      "title": "Las fichas con prefijo _esqueleto contienen elementos pendientes. Cada propuesta conserva su estado en la ficha."
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Inhabilitación de la Muerte"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Fortaleza de Ultratumba"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Vigoris Mortis"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Eficiencia Avanzada"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Ojo Arcano"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Desquite"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Entrenado en Armadura Pesada"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Lanzador Cuidadoso"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Protección Arcana Mejorada"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Apuntar a la Cabeza"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Maestro Lanzador"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Defensivo"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Combate Dual"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Interceptor"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Combate a Rango"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Armas Arrojadizas"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Vuelo de la Pluma"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Juro por mi vida"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Juro por mi arma"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Juro por mis compañeros"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Luchar"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Proteger"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Guiar"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Duelista"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Pose de Tortuga"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Garras Mortales"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Movimiento Imprevisto"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Afinidad Pétrea"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Disolución"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Sintonía con la Oscuridad"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Identidad Falsa"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Agilidad Evasiva"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Asesinato"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Danza del Loto"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Postura Defensiva"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Paso del Viento"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Guía"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Profecía"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Absorber elementos"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Cristalización"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Reacción Eruptiva"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Memento Mori"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Sintonía con la Llama"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Emaptomancia"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Telekinesis"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Virtud Anima"
+    },
+    {
+      "source": "20_Contenido/Dotes/Index.md",
+      "reason": "esqueleto",
+      "title": "- Primera Paradoja"
+    },
+    {
+      "source": "10_Reglas/Monturas.md",
+      "reason": "lore-o-editorial",
+      "title": "> Separado para revisión. Texto trasladado sin corregir sus reglas, notas históricas ni pendientes. La limpieza se realizará después de esta separación."
+    },
+    {
+      "source": "10_Reglas/Tamanos.md",
+      "reason": "lore-o-editorial",
+      "title": "> Separado para revisión. Texto trasladado sin corregir sus reglas, notas históricas ni pendientes. La limpieza se realizará después de esta separación."
+    },
+    {
+      "source": "10_Reglas/Vida_y_Salud.md",
+      "reason": "lore-o-editorial",
+      "title": "> Revisión parcial — 2026-11-16. Estados críticos y heridas mortales actualizados. Los pendientes se señalan en sus apartados."
+    },
+    {
+      "source": "10_Reglas/Dano_y_Defensas.md",
+      "reason": "lore-o-editorial",
+      "title": "> Separado para revisión. Texto trasladado sin corregir sus reglas, notas históricas ni pendientes. La limpieza se realizará después de esta separación."
+    },
+    {
+      "source": "10_Reglas/Dano_y_Defensas.md",
+      "reason": "esqueleto",
+      "title": "| Sónico | Dureza (salvo modificadores) | Sonido; Vitalidad protege parcialmente. [ESQUELETO: fórmula canónica] |"
+    },
+    {
+      "source": "10_Reglas/Dano_y_Defensas.md",
+      "reason": "esqueleto",
+      "title": "| Radiante | [ESQUELETO: Voluntad o Carácter, pendiente de definir.] | |"
+    },
+    {
+      "source": "10_Reglas/Dano_y_Defensas.md",
+      "reason": "esqueleto",
+      "title": "| Necrótico | Nivel de Vitalidad + (Resistencia espiritual menor) | Drena vida; Vitalidad protege parcialmente. [ESQUELETO: fórmula canónica] |"
+    },
+    {
+      "source": "10_Reglas/Core_18_Estados_Alterados.md",
+      "reason": "lore-o-editorial",
+      "title": "> Módulo extraído literalmente de Gideon Core.md (última edición 2026-07-01) en la reestructuración documental del 2026-07-02. Contenido sin modificar. El documento maestro origina"
+    },
+    {
+      "source": "10_Reglas/Core_18_Estados_Alterados.md",
+      "reason": "esqueleto",
+      "title": "- [ESQUELETO general: Atontado, Aletargado, Enfermo, Sangrando, Restringido, Petrificado, etc.]"
+    },
+    {
+      "source": "20_Contenido/Core_14_Equipamiento.md",
+      "reason": "archivo-historico",
+      "title": "Motor anterior de armaduras — histórico, sin vigencia desde 2026-11-04"
+    },
+    {
+      "source": "20_Contenido/Core_14_Equipamiento.md",
+      "reason": "lore-o-editorial",
+      "title": "> Módulo extraído literalmente de Gideon Core.md (última edición 2026-07-01) en la reestructuración documental del 2026-07-02. Contenido sin modificar. El documento maestro origina"
+    },
+    {
+      "source": "20_Contenido/Core_14_Equipamiento.md",
+      "reason": "esqueleto",
+      "title": "[ESQUELETO: La tabla de M tiene los nombres pero sin datos]"
+    },
+    {
+      "source": "20_Contenido/Core_14_Equipamiento.md",
+      "reason": "esqueleto",
+      "title": "[ESQUELETO: vacía]"
+    },
+    {
+      "source": "20_Contenido/Core_14_Equipamiento.md",
+      "reason": "esqueleto",
+      "title": "> [ESQUELETO: fórmula exacta de Resistencia por Nivel de Equipo — pendiente. Posible: Resistencia = Nivel × constante.]"
+    },
+    {
+      "source": "20_Contenido/DMs_Blacksmit.md",
+      "reason": "archivo-historico",
+      "title": "Perfiles y fórmula anteriores — histórico, sin vigencia desde 2026-11-04"
+    },
+    {
+      "source": "20_Contenido/DMs_Blacksmit.md",
+      "reason": "archivo-historico",
+      "title": "Plantilla y ejemplos anteriores — histórico, sin vigencia desde 2026-11-04"
+    },
+    {
+      "source": "20_Contenido/DMs_Blacksmit.md",
+      "reason": "esqueleto",
+      "title": "> [ESQUELETO] Propiedades adicionales. Hassan indicó que agregará más propiedades a este catálogo."
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "lore-o-editorial",
+      "title": "> Módulo extraído literalmente de Gideon Core.md (última edición 2026-07-01) en la reestructuración documental del 2026-07-02. Contenido sin modificar. El documento maestro origina"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "lore-o-editorial",
+      "title": "> Stamina = Nivel de Vitalidad − (heridas graves activas) (NV eliminado — Hassan 2026-06-28; antes Nivel + Nivel de Vitalidad − graves)\n>\n> (Fórmula X a actualizar: era G31 = SUM(D"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "lore-o-editorial",
+      "title": "> Vigor deprecado. Cualquier mención previa a \"Vigor\" en este documento o en fuentes (M, T) debe leerse como Stamina."
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "esqueleto",
+      "title": "[ESQUELETO: completar las místicas de Ivganny, Naial, Yrgramar e Ignamor — Hassan]"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "lore-o-editorial",
+      "title": "Qué es la magia en Kindremor. La magia no es una habilidad ajena al mundo, sino una de las energías mismas con las que el mundo físico y espiritual rige sus normas. Los seis flujos"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "lore-o-editorial",
+      "title": "Naya'il como diosa de la magia. Al ser la Mente del eje Mente–Cuerpo (§1.4.0), Naya'il puede moldear estos aspectos del mundo — por eso es la diosa de la magia. Los Dríades, al ser"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "lore-o-editorial",
+      "title": "> Definición canónica de Magia (canon, Hassan). Para los Dríades y para la definición operativa del mundo: la magia es el intento de los mortales de controlar lo que no PUEDEN — es"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "lore-o-editorial",
+      "title": "> Propuesta de hechizos — vaciar el aire de una zona (Hassan, 2026-11-05; pendiente de diseño, no es un hechizo disponible). Principalmente vinculada a Gelmir, esta familia de efec"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "seccion-excluida",
+      "title": "13.3.3 Cronibor — Conciencia Intrínseca y Cargas de Paradoja (canónico — Hassan 2026-08-29)"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "seccion-excluida",
+      "title": "13.3.4 Yrgrammar — La Conciencia del Fin y la Indiferencia Absoluta (canónico — Hassan 2026-09-07)"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "seccion-excluida",
+      "title": "13.5 ~~Tejer~~ — Mecánica eliminada (Hassan, 2026-05-23)"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "esqueleto",
+      "title": "| Combustión Espontánea | Sintonía con la Llama (Ignamor) | 1 PL | Provocás una combustión instantánea en el objetivo del conjuro. El fuego inflige DG × PL del efecto de daño de Fu"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "esqueleto",
+      "title": "| Absorber Llamas | Sintonía con la Llama (Ignamor) | 1 PL (llamas no mágicas) | Extinguís las llamas alcanzadas por el conjuro. Las llamas no mágicas requieren 1 PL; para apagar l"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "esqueleto",
+      "title": "| Your End is Near | Memento Mori (Yrgrammar) | 1 PL | Maldecís a los objetivos durante 1 minuto para que sus próximas heridas puedan resultar más graves. El daño recibido aumenta "
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "esqueleto",
+      "title": "| Miedo | Emaptomancia (Ivganny) | 1 PL | Infundís temor en las criaturas afectadas que elijas. Cada una realiza una tirada de Miedo con un valor de amenaza igual a los PL invertid"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "esqueleto",
+      "title": "| Ímpetu | Emaptomancia (Ivganny) | 1 PL | Avivás el impulso agresivo de las criaturas afectadas, que deben dedicar todas sus acciones a actuar contra quienes ya consideran hostile"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "esqueleto",
+      "title": "| Empujón | Telekinesis (Gelmir) | 1 PL | Liberás una ráfaga de fuerza telequinética que aleja del origen a las criaturas u objetos afectados. El desplazamiento es de 2 bloques por"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "esqueleto",
+      "title": "| Atracción | Telekinesis (Gelmir) | 1 PL | Generás una fuerza telequinética que atrae hacia el origen a las criaturas u objetos afectados. El desplazamiento es de 2 bloques por PL"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "esqueleto",
+      "title": "| Jabalina de Odio | Virtud Anima (Naial) | 1 PL | Manifestás un proyectil de energía espiritual y lo lanzás contra una criatura que puedas percibir. Al impactar, inflige daño Espi"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "esqueleto",
+      "title": "| Anhelo | Virtud Anima (Naial) | 2 PL + 1 por objetivo adicional | Vinculás tu percepción con las criaturas u objetos afectados. Mientras se encuentren en tu misma dimensión, cono"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "esqueleto",
+      "title": "| Acelerar | Primera Paradoja (Cronibor) | 3 PL | Creás una esfera de influencia temporal que dura 1 minuto. El tiempo se acelera para las criaturas que entran en ella. Mientras pe"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "esqueleto",
+      "title": "| Ralentizar | Primera Paradoja (Cronibor) | 3 PL | Creás una esfera de influencia temporal que dura 1 minuto. El tiempo se ralentiza para las criaturas que entran en ella. Mientra"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "esqueleto",
+      "title": "[ESQUELETO: catálogo completo de Efectos por Epifanía — pendiente de definir]"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "esqueleto",
+      "title": "| [ESQUELETO: más Mediums] | — | — | — |"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "esqueleto",
+      "title": "| [ESQUELETO: más Modificadores] | — | — |"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "esqueleto",
+      "title": "Algunos hechizos pueden provocar Misscast: efectos adversos que se activan al fallar la tirada de manifestación, representando una canalización inestable o peligrosa de la magia. ["
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "seccion-excluida",
+      "title": "13.8 ~~Fatiga Mágica~~ (eliminada — canónico, Hassan)"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "recetas-historicas",
+      "title": "> Nota canónica (Hassan 2026-08-26 / 2026-08-28). Los niveles de conjuro de M (Nv 1–5) están descartados — ver §13.6.9. Los hechizos listados a continuación se reinterpretan como \""
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "esqueleto",
+      "title": "[ESQUELETO: migración formal de recetas §13.9 a fichas modulares completas — pendiente]"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "seccion-excluida",
+      "title": "13.9.1 Ivganny — Conjuros Nv 1"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "seccion-excluida",
+      "title": "13.9.2 Naial — Conjuros Nv 1"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "seccion-excluida",
+      "title": "13.9.3 Yrgramar — Filacteria y Ritual de Aprisionamiento"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "seccion-excluida",
+      "title": "13.9.4 Cronibor — Conjuros Nv 1"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "seccion-excluida",
+      "title": "13.9.5 Gelmir — Conjuros Nv 1"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "seccion-excluida",
+      "title": "13.9.6 Ignamor — Conjuros Nv 1"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "esqueleto",
+      "title": "[ESQUELETO: migración de los trucos antiguos listados abajo al nuevo formato prearmado sin dados d20]"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "esqueleto",
+      "title": "- Distracción. [ESQUELETO]"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "esqueleto",
+      "title": "- Shock. [ESQUELETO]"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "esqueleto",
+      "title": "- Prestidigitación. [ESQUELETO]"
+    },
+    {
+      "source": "10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md",
+      "reason": "seccion-excluida",
+      "title": "13.10 Sacrificio Arcano (canónico — Hassan 2026-05-25)"
+    },
+    {
+      "source": "20_Contenido/Core_17_Ritos.md",
+      "reason": "lore-o-editorial",
+      "title": "> Módulo extraído literalmente de Gideon Core.md (última edición 2026-07-01) en la reestructuración documental del 2026-07-02. Contenido sin modificar. El documento maestro origina"
+    },
+    {
+      "source": "20_Contenido/Core_17_Ritos.md",
+      "reason": "seccion-excluida",
+      "title": "17.1 Rito del Fénix"
+    },
+    {
+      "source": "20_Contenido/Core_17_Ritos.md",
+      "reason": "seccion-excluida",
+      "title": "17.2 Iniciación Druídica"
+    },
+    {
+      "source": "20_Contenido/Core_17_Ritos.md",
+      "reason": "seccion-excluida",
+      "title": "17.3 Ascensión Liche"
+    },
+    {
+      "source": "20_Contenido/Core_17_Ritos.md",
+      "reason": "seccion-excluida",
+      "title": "17.4 Juramento"
+    },
+    {
+      "source": "20_Contenido/Core_17_Ritos.md",
+      "reason": "seccion-excluida",
+      "title": "17.5 Regalo de Amaru"
+    },
+    {
+      "source": "20_Contenido/Core_17_Ritos.md",
+      "reason": "seccion-excluida",
+      "title": "17.6 Vínculo Dragón (canónico parcial — Hassan 2026-06-04)"
+    },
+    {
+      "source": "20_Contenido/Dotes/Corpse_Tailor.md",
+      "reason": "prosa-narrativa",
+      "title": "> \"La carne y los huesos son solo el receptáculo sobrante; el alma del invocador es la aguja que vuelve a unirlos.\""
+    },
+    {
+      "source": "20_Contenido/Dotes/Corpse_Tailor.md",
+      "reason": "contenido-inactivo",
+      "title": "| Propiedad | Zombi | Esqueleto |"
+    },
+    {
+      "source": "20_Contenido/Dotes/Corpse_Tailor.md",
+      "reason": "lore-o-editorial",
+      "title": "Contaminación Ósea: Los huesos de un esqueleto descontrolado contaminan otros osarios y restos óseos cercanos, haciendo que se alcen espontáneamente como Guerreros Esqueléticos, a "
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_01_Habilidades_Insignia.md",
+      "reason": "lore-o-editorial",
+      "title": "> Módulo canónico — Senda del Arcanista. Creado el 2026-08-17 como desarrollo completo de §12.6."
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_01_Habilidades_Insignia.md",
+      "reason": "prosa-narrativa",
+      "title": "> \"El verdadero sabio de lo arcano no fuerza el tejido del mundo con ímpetu desmedido; canaliza el flujo con la precisión exacta para que la magia responda sin devorar su esencia.\""
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_01_Habilidades_Insignia.md",
+      "reason": "prosa-narrativa",
+      "title": "> Los Arcanistas estudian y nacen de la curiosidad. Ya sea que se dediquen a la espada o la hechicería, la comprensión de los flujos arcanos es parte indivisible de su formación."
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_01_Habilidades_Insignia.md",
+      "reason": "prosa-narrativa",
+      "title": "> \"La primera chispa de comprensión. El momento en que el flujo deja de ser teoría y se vuelve realidad bajo tus dedos.\""
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_01_Habilidades_Insignia.md",
+      "reason": "origen-narrativo",
+      "title": "- Herencia institucional — una Arcanópolis de la Escuela de Diana."
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_01_Habilidades_Insignia.md",
+      "reason": "origen-narrativo",
+      "title": "- Deber militar — asignado por un cuerpo militar que requiere apoyo arcano."
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_01_Habilidades_Insignia.md",
+      "reason": "origen-narrativo",
+      "title": "- Linaje familiar — pasado de generación en generación."
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_01_Habilidades_Insignia.md",
+      "reason": "origen-narrativo",
+      "title": "- Legado de un maestro — el instrumento de un mentor que ya no lo necesita o que murió."
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_02_Dotes_de_Senda.md",
+      "reason": "lore-o-editorial",
+      "title": "> Módulo canónico — Senda del Arcanista. Creado el 2026-08-17 como desarrollo completo de §12.6."
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_02_Dotes_de_Senda.md",
+      "reason": "seccion-excluida",
+      "title": "Especialización Arcana: Nigromancia (Flujo Yrgrammar) (canónico — Hassan 2026-08-17 / expandido 2026-09-24)"
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_02_Dotes_de_Senda.md",
+      "reason": "esqueleto",
+      "title": "- Inhabilitación de la Muerte"
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_02_Dotes_de_Senda.md",
+      "reason": "esqueleto",
+      "title": "- Fortaleza de Ultratumba"
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_02_Dotes_de_Senda.md",
+      "reason": "esqueleto",
+      "title": "- Vigoris Mortis"
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_02_Dotes_de_Senda.md",
+      "reason": "seccion-excluida",
+      "title": "Catálogo de \"Chiches\" y Herramientas Tácticas de Yrgrammar (canónico — Hassan 2026-09-24)"
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_02_Dotes_de_Senda.md",
+      "reason": "seccion-excluida",
+      "title": "Dotes Descartados / Migrados"
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_03_Epifanias_y_Artefactos.md",
+      "reason": "lore-o-editorial",
+      "title": "> Módulo canónico — Senda del Arcanista. Creado el 2026-08-17 como desarrollo completo de §12.6."
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_03_Epifanias_y_Artefactos.md",
+      "reason": "lore-o-editorial",
+      "title": "> Nota de Lore: Títulos de Usuarios de Magia en Kindremor (canónico — Hassan 2026-08-17).\n> En Kindremor, los títulos convencionales como Mago, Brujo, Hechicero, Nigromante, Encant"
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_03_Epifanias_y_Artefactos.md",
+      "reason": "lore-o-editorial",
+      "title": "Alcance del desarrollo inicial (Hassan, 2026-11-22; selección de Cronibor, 2026-11-23). Se completará una Epifanía por cada una de las seis escuelas. Cada una tendrá un repertorio "
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_03_Epifanias_y_Artefactos.md",
+      "reason": "esqueleto",
+      "title": "- Memento Mori"
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_03_Epifanias_y_Artefactos.md",
+      "reason": "esqueleto",
+      "title": "- Sintonía con la Llama"
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_03_Epifanias_y_Artefactos.md",
+      "reason": "esqueleto",
+      "title": "- Emaptomancia"
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_03_Epifanias_y_Artefactos.md",
+      "reason": "esqueleto",
+      "title": "- Telekinesis"
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_03_Epifanias_y_Artefactos.md",
+      "reason": "esqueleto",
+      "title": "- Virtud Anima"
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_03_Epifanias_y_Artefactos.md",
+      "reason": "esqueleto",
+      "title": "- Primera Paradoja"
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_03_Epifanias_y_Artefactos.md",
+      "reason": "seccion-excluida",
+      "title": "Contexto Narrativo"
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_03_Epifanias_y_Artefactos.md",
+      "reason": "seccion-excluida",
+      "title": "Catálogo de Artefactos Arcanos Iniciales de la Demo"
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_03_Epifanias_y_Artefactos.md",
+      "reason": "esqueleto",
+      "title": "- [ESQUELETO: hechizo almacenado, PL fijo, cargas máximas, tasa de conversión Maná→cargas, recarga natural]"
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_03_Epifanias_y_Artefactos.md",
+      "reason": "esqueleto",
+      "title": "- [ESQUELETO: hechizo almacenado, PL fijo, cargas máximas, tasa de conversión Maná→cargas, recarga natural]"
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_04_Multiclase_e_Integracion.md",
+      "reason": "lore-o-editorial",
+      "title": "> Módulo canónico — Senda del Arcanista. Creado el 2026-08-17 como desarrollo completo de §12.6."
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_04_Multiclase_e_Integracion.md",
+      "reason": "esqueleto",
+      "title": "> Nota mecánica (Trance y Maná). El coste de Maná al entrar en Trance (= cargas de Ira = Nivel de Voluntad) no es un hechizo ni una activación de artefacto — es un coste automático"
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_04_Multiclase_e_Integracion.md",
+      "reason": "esqueleto",
+      "title": "El Compromiso Solemne cuesta Maná (Senda_Honor/Honor_03_Compromiso_Solemne.md). [ESQUELETO: ¿La Eficiencia aplica al coste de Compromiso Solemne? Es un gasto de Maná pero no es \"ma"
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_04_Multiclase_e_Integracion.md",
+      "reason": "seccion-excluida",
+      "title": "Con Elementalista (§12.4)"
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_04_Multiclase_e_Integracion.md",
+      "reason": "esqueleto",
+      "title": "[ESQUELETO: interacción Arcanista-Sombra — pendiente. La Sombra obtiene poderes de Valin (No Ser), lo cual tiene implicaciones con la naturaleza arcana del Arcanista. ¿La Eficienci"
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_04_Multiclase_e_Integracion.md",
+      "reason": "seccion-excluida",
+      "title": "Con Heraldo (§12.8)"
+    },
+    {
+      "source": "20_Contenido/Senda_Arcanista/Arcanista_04_Multiclase_e_Integracion.md",
+      "reason": "esqueleto",
+      "title": "[ESQUELETO: interacciones — pendiente. Probablemente mínimas al no ser sendas primariamente mágicas.]"
+    },
+    {
+      "source": "20_Contenido/Senda_Berserker/Berserker_01_Ira_y_Trance.md",
+      "reason": "lore-o-editorial",
+      "title": "> Módulo canónico — Senda del Berserker. Creado el 2026-08-12 como desarrollo completo de §12.3."
+    },
+    {
+      "source": "20_Contenido/Senda_Berserker/Berserker_01_Ira_y_Trance.md",
+      "reason": "esqueleto",
+      "title": "> [ESQUELETO: fuentes adicionales de Ira vía dotes o motivos narrativos — pendiente Hassan.]"
+    },
+    {
+      "source": "20_Contenido/Senda_Berserker/Berserker_02_Dotes_de_Senda.md",
+      "reason": "lore-o-editorial",
+      "title": "> Módulo canónico — Senda del Berserker. Creado el 2026-08-12 como desarrollo completo de §12.3."
+    },
+    {
+      "source": "20_Contenido/Senda_Berserker/Berserker_02_Dotes_de_Senda.md",
+      "reason": "esqueleto",
+      "title": "> [ESQUELETO] La lista de dotes está en desarrollo. Los aquí listados provienen de §12.3 del Core original y de las directrices de Hassan 2026-08-12."
+    },
+    {
+      "source": "20_Contenido/Senda_Berserker/Berserker_02_Dotes_de_Senda.md",
+      "reason": "esqueleto",
+      "title": "- Desquite"
+    },
+    {
+      "source": "20_Contenido/Senda_Berserker/Berserker_02_Dotes_de_Senda.md",
+      "reason": "esqueleto",
+      "title": "> [ESQUELETO: dotes adicionales de la Senda por definir.]"
+    },
+    {
+      "source": "20_Contenido/Senda_Berserker/Berserker_03_Enemigo_Declarado.md",
+      "reason": "lore-o-editorial",
+      "title": "> Módulo canónico — Senda del Berserker. Creado el 2026-08-12 como desarrollo completo de §12.3."
+    },
+    {
+      "source": "20_Contenido/Senda_Berserker/Berserker_04_Multiclase_e_Integracion.md",
+      "reason": "lore-o-editorial",
+      "title": "> Módulo canónico — Senda del Berserker. Creado el 2026-08-12 como desarrollo completo de §12.3."
+    },
+    {
+      "source": "20_Contenido/Senda_Berserker/Berserker_04_Multiclase_e_Integracion.md",
+      "reason": "seccion-excluida",
+      "title": "Conexión Cosmológica"
+    },
+    {
+      "source": "20_Contenido/Senda_Berserker/Berserker_04_Multiclase_e_Integracion.md",
+      "reason": "esqueleto",
+      "title": "> [ESQUELETO: interacciones específicas con Honor, Cazador, Sombra, Heraldo, Hierofante — pendiente Hassan.]"
+    },
+    {
+      "source": "20_Contenido/Senda_Hierofante/Hierofante_01_Habilidades_Insignia.md",
+      "reason": "lore-o-editorial",
+      "title": "> Módulo canónico — Senda del Hierofante. Creado el 2026-10-22 como desarrollo completo de §12.5."
+    },
+    {
+      "source": "20_Contenido/Senda_Hierofante/Hierofante_01_Habilidades_Insignia.md",
+      "reason": "lore-o-editorial",
+      "title": "Labor Imperial (Modo Eclipse): Labor de la Salud Inmediata y Purgación. Autoridad plena sobre tratamientos y cuarentenas en poblaciones enfermas, y mando prioritario para intercept"
+    },
+    {
+      "source": "20_Contenido/Senda_Hierofante/Hierofante_01_Habilidades_Insignia.md",
+      "reason": "prosa-narrativa",
+      "title": "> \"La mirada de los cielos exteriores se posó sobre ti. No eres un mago que hurta chispas al tejido; eres un emisario elegido para portar la luz o la ruina en este plano.\""
+    },
+    {
+      "source": "20_Contenido/Senda_Hierofante/Hierofante_01_Habilidades_Insignia.md",
+      "reason": "lore-o-editorial",
+      "title": "(Nota de gestión: Los Hierofantes emplean una hoja devocional adicional en su ficha para administrar el estado de su Plegaria activa, tokens y registros de devoción)."
+    },
+    {
+      "source": "20_Contenido/Senda_Hierofante/Hierofante_01_Habilidades_Insignia.md",
+      "reason": "lore-o-editorial",
+      "title": "A nivel narrativo, el Hierofante no teje el maná mediante fórmulas analíticas: abre portales efímeros hacia Demesteria delegando la agencia a su polo cósmico. Su magia se ejecuta a"
+    },
+    {
+      "source": "20_Contenido/Senda_Hierofante/Hierofante_01_Habilidades_Insignia.md",
+      "reason": "prosa-narrativa",
+      "title": "> \"¡Tu perversión es prueba de mi fe!\"\n> \"¡Y tu debilidad, orgullo de la mía!\""
+    },
+    {
+      "source": "20_Contenido/Senda_Hierofante/Hierofante_02_Dogmas_del_Bien_Mayor.md",
+      "reason": "lore-o-editorial",
+      "title": "> Módulo canónico — Senda del Hierofante. Creado el 2026-10-22 como desarrollo completo de §12.5."
+    },
+    {
+      "source": "20_Contenido/Senda_Hierofante/Hierofante_02_Dogmas_del_Bien_Mayor.md",
+      "reason": "prosa-narrativa",
+      "title": "> \"El Amor no calcula el coste ni teme el sacrificio; es el escudo que se interpone entre la herida y la vida.\""
+    },
+    {
+      "source": "20_Contenido/Senda_Hierofante/Hierofante_02_Dogmas_del_Bien_Mayor.md",
+      "reason": "prosa-narrativa",
+      "title": "> \"El Bien no puede ser pasivo ante el mal; un bondadoso débil solamente espera a que los villanos tengan piedad.\""
+    },
+    {
+      "source": "20_Contenido/Senda_Hierofante/Hierofante_02_Dogmas_del_Bien_Mayor.md",
+      "reason": "prosa-narrativa",
+      "title": "> \"Ningún tirano, ningún juramento injusto ni los propios hierros del mundo tienen derecho a retener a un alma nacida bajo la luz de Demesteria.\""
+    },
+    {
+      "source": "20_Contenido/Senda_Hierofante/Hierofante_03_Dotes_de_Senda.md",
+      "reason": "lore-o-editorial",
+      "title": "> Módulo canónico — Senda del Hierofante. Creado el 2026-10-22 como desarrollo completo de §12.5."
+    },
+    {
+      "source": "20_Contenido/Senda_Hierofante/Hierofante_04_Multiclase_e_Integracion.md",
+      "reason": "lore-o-editorial",
+      "title": "> Módulo canónico — Senda del Hierofante. Creado el 2026-10-22 como desarrollo completo de §12.5."
+    },
+    {
+      "source": "20_Contenido/Senda_Hierofante/Hierofante_04_Multiclase_e_Integracion.md",
+      "reason": "lore-o-editorial",
+      "title": "Afinidad Natural: Históricamente, los Leones de Pircar (Honor) y la Casta Hierofántica han colaborado estrechamente como garantes del orden civil tras el Alzamiento de los Cherax."
+    },
+    {
+      "source": "20_Contenido/Senda_Hierofante/Hierofante_04_Multiclase_e_Integracion.md",
+      "reason": "seccion-excluida",
+      "title": "Con Sombra / Silente (§12.7)"
+    },
+    {
+      "source": "20_Contenido/Senda_Hierofante/Hierofante_04_Multiclase_e_Integracion.md",
+      "reason": "lore-o-editorial",
+      "title": "Sinergia Diplomática y de Mando: El comando táctico del Heraldo y la elocuencia sagrada del Hierofante se potencian mutuamente. Un emisario con acceso a Comando y a Truth Speech po"
+    },
+    {
+      "source": "20_Contenido/Senda_Honor/Honor_01_Atributo_Honor.md",
+      "reason": "lore-o-editorial",
+      "title": "> Módulo canónico — Senda del Honor. Incorporado al Core el 2026-08-06 desde 30_Propuestas_No_Ratificadas/Propuesta_Senda_del_Honor_Filosofia_de_Diseño.md."
+    },
+    {
+      "source": "20_Contenido/Senda_Honor/Honor_01_Atributo_Honor.md",
+      "reason": "seccion-excluida",
+      "title": "Filosófico: Honor ≠ Bondad"
+    },
+    {
+      "source": "20_Contenido/Senda_Honor/Honor_03_Compromiso_Solemne.md",
+      "reason": "lore-o-editorial",
+      "title": "> Módulo canónico — Senda del Honor. Incorporado al Core el 2026-08-06 desde 30_Propuestas_No_Ratificadas/Propuesta_Senda_del_Honor_Filosofia_de_Diseño.md."
+    },
+    {
+      "source": "20_Contenido/Senda_Honor/Honor_03_Compromiso_Solemne.md",
+      "reason": "lore-o-editorial",
+      "title": "\"Juro que derrotaré al Dragón Ancestral.\" (el villano final de la campaña)\nEsto es legal y poderoso: otorga usos de \"¡Mi Honor lo Exige!\" para checks contra el Dragón. Pero:"
+    },
+    {
+      "source": "20_Contenido/Senda_Sombra/Sombra_01bis_Mecanica_de_Olvido.md",
+      "reason": "lore-o-editorial",
+      "title": "> Módulo canónico — Senda de la Sombra (Los Silentes). Canonizado por Hassan el 2026-09-04."
+    },
+    {
+      "source": "20_Contenido/Senda_Sombra/Sombra_01_Habilidades_Insignia.md",
+      "reason": "lore-o-editorial",
+      "title": "> Módulo canónico — Senda de la Sombra (Los Silentes). Actualizado el 2026-09-14 con las directivas canónicas de Hassan."
+    },
+    {
+      "source": "20_Contenido/Senda_Sombra/Sombra_01_Habilidades_Insignia.md",
+      "reason": "prosa-narrativa",
+      "title": "> \"El adversario cree tener la iniciativa; el Silente le demuestra que su turno le pertenece.\""
+    },
+    {
+      "source": "20_Contenido/Senda_Sombra/Sombra_01_Habilidades_Insignia.md",
+      "reason": "prosa-narrativa",
+      "title": "> \"No necesita ver con los ojos lo que la sombra ya toca y le susurra.\""
+    },
+    {
+      "source": "20_Contenido/Senda_Sombra/Sombra_02_Artes_Tetricas.md",
+      "reason": "lore-o-editorial",
+      "title": "> Módulo canónico — Senda de la Sombra (Los Silentes). Actualizado el 2026-09-04 con las directivas canónicas de Hassan."
+    },
+    {
+      "source": "20_Contenido/Senda_Sombra/Sombra_02_Artes_Tetricas.md",
+      "reason": "esqueleto",
+      "title": "2. Parte 2 — Dequi (Detonación Sombría):\n   - El Silente canaliza Maná para detonar las agujas ancladas en la carne del objetivo.\n   - Capacidad: Puede activar hasta 3 agujas clava"
+    },
+    {
+      "source": "20_Contenido/Senda_Sombra/Sombra_02_Artes_Tetricas.md",
+      "reason": "esqueleto",
+      "title": "- [ESQUELETO: Maniobras de Murder, bonificadores de daño letal y condiciones de ejecución silenciosa.]"
+    },
+    {
+      "source": "20_Contenido/Senda_Sombra/Sombra_03_Dotes_de_Senda.md",
+      "reason": "lore-o-editorial",
+      "title": "> Módulo canónico — Senda de la Sombra (Los Silentes). Creado el 2026-09-02 como desarrollo completo de §12.7."
+    },
+    {
+      "source": "20_Contenido/Senda_Sombra/Sombra_03_Dotes_de_Senda.md",
+      "reason": "esqueleto",
+      "title": "- [ESQUELETO: Dotes que permiten clavar más agujas por acción de Marcar Puntos, incrementar el límite de agujas activadas simultáneamente con Dequi más allá de 3, o reducir el cost"
+    },
+    {
+      "source": "20_Contenido/Senda_Sombra/Sombra_03_Dotes_de_Senda.md",
+      "reason": "esqueleto",
+      "title": "- [ESQUELETO: Dotes que otorgan reacciones adicionales dedicadas exclusivamente a Presteza o reducen penalizaciones al operar fuera de turno.]"
+    },
+    {
+      "source": "20_Contenido/Senda_Sombra/Sombra_03_Dotes_de_Senda.md",
+      "reason": "esqueleto",
+      "title": "- [ESQUELETO: Dotes que optimizan la tasa de absorción de habilidades o desbloquean facultades basadas en umbrales altos de Nivel de Olvido.]"
+    },
+    {
+      "source": "20_Contenido/Senda_Sombra/Sombra_03_Dotes_de_Senda.md",
+      "reason": "seccion-excluida",
+      "title": "2. Dotes Clásicos de §12.7 (En Revisión y Adaptación)"
+    },
+    {
+      "source": "20_Contenido/Senda_Sombra/Sombra_04_Consolidacion_Oscuridad.md",
+      "reason": "esqueleto",
+      "title": "[ESQUELETO: Precisar el alcance de «no sos detectado por una criatura» para resolver la presencia de aliados u otros observadores.]"
+    },
+    {
+      "source": "20_Contenido/Senda_Sombra/Sombra_04_Consolidacion_Oscuridad.md",
+      "reason": "esqueleto",
+      "title": "[ESQUELETO: Cantidad inicial de Poder Tétrico y tratamiento de la reserva fuera de combate.]"
+    },
+    {
+      "source": "20_Contenido/Senda_Sombra/Sombra_04_Consolidacion_Oscuridad.md",
+      "reason": "esqueleto",
+      "title": "[ESQUELETO: Costes de adquisición y requisitos posteriores de las Técnicas Negras aún no definidos en sus fichas. Las opciones iniciales conceden sus capacidades sin gasto de XP.]"
+    },
+    {
+      "source": "20_Contenido/Senda_Sombra/Sombra_04_Consolidacion_Oscuridad.md",
+      "reason": "esqueleto",
+      "title": "[ESQUELETO: Orden de aplicación e interacción con Eficiencia del Arcanista u otros modificadores del coste.]"
+    },
+    {
+      "source": "20_Contenido/Senda_Sombra/Venomancia_EN_PAUSA.md",
+      "reason": "esqueleto",
+      "title": "[ESQUELETO: Desarrollo de cada método, costes, efectos, cantidad de capacidad comprometida y condiciones de liberación de esa capacidad. No se presuponen vías de aplicación a parti"
+    },
+    {
+      "source": "20_Contenido/Senda_Sombra/Venomancia_EN_PAUSA.md",
+      "reason": "esqueleto",
+      "title": "- [ESQUELETO: Catálogo de fórmulas arcanas de venenos, costes de ingredientes y técnicas de inoculación rápida.]"
+    },
+    {
+      "source": "20_Contenido/Senda_Valor/Valor_01_Habilidades_Insignia.md",
+      "reason": "lore-o-editorial",
+      "title": "> Módulo canónico — Senda del Valor. Creado el 2026-10-22 mediante la recopilación de Core_12_Sendas_Mecanicas.md (§12.1), Core_18_Estados_Alterados.md (§18), Canva_Guia_Rapida_1e."
+    },
+    {
+      "source": "20_Contenido/Senda_Valor/Valor_01_Habilidades_Insignia.md",
+      "reason": "esqueleto",
+      "title": "> Aviso de fuente (M): La frase \"Cada personajes,\" que precedía a la descripción de Valor en el documento M original quedó cortada. [ESQUELETO: completar o descartar la frase corta"
+    },
+    {
+      "source": "20_Contenido/Senda_Valor/Valor_01_Habilidades_Insignia.md",
+      "reason": "esqueleto",
+      "title": "> [PENDIENTE DE RATIFICAR: alcance exacto de «habilidad marcial», tratamiento de Portentos y posibilidad de reasignar puntos de As.]"
+    },
+    {
+      "source": "20_Contenido/Senda_Valor/Valor_02_Dotes_y_Poses_de_Senda.md",
+      "reason": "lore-o-editorial",
+      "title": "> Módulo canónico — Senda del Valor. Creado el 2026-10-22 mediante la recopilación de Core_12_Sendas_Mecanicas.md (§12.1), Core_11_Nucleo_del_Sistema_1d100.md (§11.9) y Canva_Guia_"
+    },
+    {
+      "source": "20_Contenido/Senda_Valor/Valor_02_Dotes_y_Poses_de_Senda.md",
+      "reason": "esqueleto",
+      "title": "- Danza del Loto"
+    },
+    {
+      "source": "20_Contenido/Senda_Valor/Valor_02_Dotes_y_Poses_de_Senda.md",
+      "reason": "esqueleto",
+      "title": "- Postura Defensiva"
+    },
+    {
+      "source": "20_Contenido/Senda_Valor/Valor_02_Dotes_y_Poses_de_Senda.md",
+      "reason": "esqueleto",
+      "title": "> [ESQUELETO: dotes adicionales de la Senda del Valor (antiguos niveles 3 en adelante) — pendiente Hassan]"
+    },
+    {
+      "source": "20_Contenido/Senda_Valor/Valor_03_Multiclase_e_Integracion.md",
+      "reason": "lore-o-editorial",
+      "title": "> Módulo canónico — Senda del Valor. Creado el 2026-10-22 mediante la recopilación de Core_12_Sendas_Mecanicas.md, Senda_Berserker/Berserker_04_Multiclase_e_Integracion.md y Canva_"
+    },
+    {
+      "source": "20_Contenido/Senda_Valor/Valor_03_Multiclase_e_Integracion.md",
+      "reason": "seccion-excluida",
+      "title": "Sinergias de Linaje y Sistema"
+    },
+    {
+      "source": "20_Contenido/Senda_Valor/Valor_03_Multiclase_e_Integracion.md",
+      "reason": "seccion-excluida",
+      "title": "Valor + Honor (§12.2) o Heraldo (§12.8)"
+    },
+    {
+      "source": "20_Contenido/Senda_Valor/Valor_03_Multiclase_e_Integracion.md",
+      "reason": "seccion-excluida",
+      "title": "Ficha Pregenerada de Referencia (Canva 1e)"
+    },
+    {
+      "source": "20_Contenido/Accion_Denme_Algo_de_Tiempo.md",
+      "reason": "prosa-narrativa",
+      "title": "> \"El mago cierra los ojos, mueve los labios en silencio, y retrocede dos pasos. El guerrero entiende: algo se viene.\""
+    },
+    {
+      "source": "20_Contenido/Ordenes_de_Caballeria.md",
+      "reason": "esqueleto",
+      "title": "| Orden del Dragón Valeroso | 50 | Un Combo marcial y Portador de Armadura Pesada. |"
+    },
+    {
+      "source": "20_Contenido/Ordenes_de_Caballeria.md",
+      "reason": "esqueleto",
+      "title": "| Leones de Pircar | 60 | Un Combo marcial y Portador de Armadura Pesada. |"
+    },
+    {
+      "source": "20_Contenido/Ordenes_de_Caballeria.md",
+      "reason": "esqueleto",
+      "title": "| Gran Orden Armada de Tolfan | 55 | Luchador de Escudo y Portador de Armadura Pesada. |"
+    },
+    {
+      "source": "20_Contenido/Ordenes_de_Caballeria.md",
+      "reason": "esqueleto",
+      "title": "| Caballero Herrante | 30 + 5d6 (35–60) | Un Combo marcial y Portador de Armadura Pesada. |"
+    },
+    {
+      "source": "20_Contenido/Ordenes_de_Caballeria.md",
+      "reason": "contenido-inactivo",
+      "title": "<!-- CUARENTENA. Orden de la Serpiente: pendiente de desarrollo y fuera de las opciones de creación. -->"
+    }
+  ]
+}

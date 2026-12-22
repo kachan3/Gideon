@@ -1,0 +1,120 @@
+{
+  "id": "asistente_grieta",
+  "version": 1,
+  "nombre": "Asistente · 10 oro",
+  "perfil": "companero",
+  "origen": "La grieta de WindCutter",
+  "descripcion": "Compañero leal para iluminación, transporte y exploración. Contrato de 10 de oro.",
+  "atributos": {
+    "vigor": 30,
+    "mente": 40,
+    "destreza": 45
+  },
+  "combate": {
+    "melee": 25
+  },
+  "especialidades": {
+    "carga": 40,
+    "escalar": 50,
+    "mecanica": 45,
+    "percepcion": 45,
+    "evasion": 45
+  },
+  "velocidades": [
+    {
+      "tipo": "terrestre",
+      "valor": 6
+    }
+  ],
+  "sentidos": [
+    {
+      "tipo": "vista",
+      "precision": "preciso"
+    },
+    {
+      "tipo": "oido",
+      "precision": "impreciso"
+    },
+    {
+      "tipo": "olfato",
+      "precision": "impreciso"
+    }
+  ],
+  "defensas": {
+    "dureza": 3,
+    "armadura": {
+      "cortante": 0,
+      "punzante": 0,
+      "contundente": 0
+    },
+    "ug": 3
+  },
+  "salud": {
+    "tipo": "golpes"
+  },
+  "rasgos": [
+    {
+      "id": "vigoroso",
+      "nombre": "Vigoroso",
+      "cantidad": 2,
+      "descripcion": "Cae al recibir 2 golpes o una Herida Grave."
+    },
+    {
+      "id": "leal",
+      "nombre": "Compañero leal",
+      "descripcion": "Turno propio de 3 PA. Una Maniobra Defensiva básica por ronda, pagando 1 Reacción y libre de Arrebatado. Cubrirse puede usarse en su propio turno."
+    },
+    {
+      "id": "contrato",
+      "nombre": "Contrato · 10 oro",
+      "descripcion": "Servicio para este descenso, equipo incluido. Tamaño Normal, tier 0."
+    },
+    {
+      "id": "equipo",
+      "nombre": "Equipo",
+      "descripcion": "Mochila, cuerda de 15 m, gancho, linterna y combustible para la expedición. Sin armadura ni escudo."
+    },
+    {
+      "id": "funcion",
+      "nombre": "Función",
+      "descripcion": "Transporta iluminación, prepara cuerdas y gancho, examina mecanismos y ayuda a manejar el cofre. Sus tareas conservan los costes de las acciones generales; no conceden PA o bonos de ataque adicionales."
+    }
+  ],
+  "acciones": [
+    {
+      "id": "golpe_desarmado",
+      "nombre": "Golpe desarmado",
+      "valor": 25,
+      "coste": 1,
+      "descripcion": "Físico, Melee, alcance 1. Daño contundente NE + 3."
+    },
+    {
+      "id": "carga",
+      "nombre": "Levantar o desplazar carga",
+      "valor": 40,
+      "coste": 1,
+      "descripcion": "Carga 40, con los límites de peso, movimiento y costes del procedimiento utilizado."
+    },
+    {
+      "id": "escalar",
+      "nombre": "Trepar",
+      "valor": 50,
+      "coste": 1,
+      "descripcion": "Escalar 50 conforme a las condiciones de la superficie y equipo disponible."
+    },
+    {
+      "id": "mecanica",
+      "nombre": "Examinar mecanismo",
+      "valor": 45,
+      "coste": 1,
+      "descripcion": "Mecánica 45 para Analizar un mecanismo o resolver una tarea pertinente; el DM aplica sus condiciones."
+    },
+    {
+      "id": "evadir",
+      "nombre": "Evadir",
+      "valor": 45,
+      "descripcion": "Evasión 45, defensa básica. Cuesta 1 Reacción; máximo una Maniobra Defensiva por ronda, libre de Arrebatado."
+    }
+  ]
+}
+

@@ -7,23 +7,28 @@ Seres orgullosos y temperamentales; expresan emociones de forma directa. Poseen 
 
 **Subrazas (linajes):**
 
-| Linaje | Velocidad | Tamaño | Resistencias | Escalado Vital | Debilidad | Rasgos clave |
+Los bonos y las capacidades de los dríades de la demo se consultan en el [catálogo de linajes jugables](../20_Contenido/Linajes_Jugables.md).
+
+| Linaje | Tamaño | Ficha |
+|---|---|---|
+| Hijos de la Tierra | Por definir | [Hijos de la Tierra](../20_Contenido/Linajes_Jugables/Hijos_de_la_Tierra.md) |
+| Hijos de las Estrellas | Mediano | [Hijos de las Estrellas](../20_Contenido/Linajes_Jugables/Hijos_de_las_Estrellas.md) |
+| Hijos del Bosque | Mediano | [Hijos del Bosque](../20_Contenido/Linajes_Jugables/Hijos_del_Bosque.md) |
+| Hijos del Sol | Mediano | [Hijos del Sol](../20_Contenido/Linajes_Jugables/Hijos_del_Sol.md) |
+| Hijos de la Luna | Mediano | [Hijos de la Luna](../20_Contenido/Linajes_Jugables/Hijos_de_la_Luna.md) |
+| Hijos del Hielo | Mediano | [Hijos del Hielo](../20_Contenido/Linajes_Jugables/Hijos_del_Hielo.md) |
+| Seres del Río | Por definir | [Seres del Río](../20_Contenido/Linajes_Jugables/Seres_del_Rio.md) |
+| Hijos del Viento | Mediano | [Hijos del Viento](../20_Contenido/Linajes_Jugables/Hijos_del_Viento.md) |
+
+| Otra opción | Velocidad | Tamaño | Resistencias | Escalado Vital | Debilidad | Rasgos clave |
 |---|---|---|---|---|---|---|
-| Hijos de la Tierra | 6m + Atletismo | `[ESQUELETO]` | — | **×3** | — | Numerosos, versátiles. `[ESQUELETO: rasgos mecánicos]` |
-| Hijos de las Estrellas | 6m + Atletismo | Mediano | — | **×2.5** | — | Premonición (no sorprendibles), Guía 3/día, Profecía (3 preguntas al DM con respuesta Propenso/Ambiguo/Improbable) |
-| Hijos del Bosque | 6m + Atletismo | Mediano | Inmunidad veneno, enfermedades | **×2.5** | Fuego | Afinidad forestal, Sangre venenosa, Puntería natural |
-| Hijos del Sol | 6m + Atletismo | Mediano | Fuego | **×3** | `[ESQUELETO]` | Emitir luz (30 ft), Reacción Eruptiva (1d6→2d6 según herida) |
-| Hijos de la Luna | 6m + Atletismo | Mediano | Psíquico | **×2.5** | Radiante | Ilusiones menores, Visión que desvela ilusiones a la luz lunar, Visión en la oscuridad *(ver §4.0.3)* |
-| Hijos del Hielo | 6m + Atletismo | Mediano | Frío | **×3** | `[ESQUELETO]` | Absorber elementos (reducir herida fuego/frío/rayo), Cristalización (crioestasis al agonizar) |
 | Jotunkind / Jottun *(ver §3.2.bis)* | 6m + Atletismo | Grande (3–4 m) | A elegir | **×5** | Veneno + **Magia** (Grilletes) | Fuerza descomunal (límite 24, +4 al subir nivel), Golpes lentos (+1 PA al atacar), Afinidad elemental, Banquete necesario (7× raciones de un Dríade), Runas |
-| Seres del Río | 6m + Atletismo | `[ESQUELETO]` | Trueno | **×2** | Rayo | Anfibio, Piel escamosa (+1 de Armadura física), Acondicionamiento acuático |
-| Hijos del Viento | 8m + Atletismo | Mediano | Trueno | **×2** | Fuego | Paso del Viento (medio mov. extra/turno), Ligereza (resistencia caída, daño desde 20 ft) |
 
 > **Naturaleza canónica de los Hijos de la Luna — ciclo circadiano** *(canónico — Hassan 2026-06-09)*. Los MoonChild son **nocturnos por naturaleza**. Pueden invertir su ciclo de sueño —vivir de día, dormir de noche— pero con los mismos efectos que un humano que vive habitualmente a la inversa: malestar progresivo y problemas de salud a largo plazo. **Sin impacto mecánico en campañas ni aventuras**; es información de lore y caracterización. Ver §4.0.3 para la relación de las Lunas con la magia y los sueños.
 
 > **Naturaleza canónica de los Hijos del Bosque.** Quedan en un **gris**: para la gente común son Dríades, pero técnicamente son Abdríades adaptados a la jungla. **Mecánicamente cuentan como Dríades** y portan la etiqueta **Dríade**; pero **también portan la etiqueta Abdríade** (efectos, conjuros e interacciones que apunten a cualquiera de las dos los afectan). Es información ambigua que los propios Hijos del Bosque pueden ignorar.
 
-> **Psicología dríade ante el poder superior** *(canónico, Hassan 2026-06-17)*. Los Dríades son **independientes, autocentrados y susceptibles**, y se **maravillan ante poderes superiores** — **no** son autómatas descerebrados. Pero ante la imponencia de un ser que puede matarlos sin esfuerzo (un dragón, p. ej.), no es raro que —sobre todo **a lo largo de generaciones** y **sin otras influencias culturales**— terminen **adorándolo como un ser superior**. Es el mecanismo tras culturas como el **Continente Rojo** (§4.6) y el **Clan Lismadia** de Ashiria, que veneró y ocultó a **Pibragaal** (§4.1.3 / §2.5.bis).
+> **Psicología dríade ante el poder superior** *(canónico, Hassan 2026-06-17)*. Los Dríades son **independientes, autocentrados y susceptibles**, y se **maravillan ante poderes superiores** — **no** son autómatas descerebrados. Pero ante la imponencia de un ser que puede matarlos sin esfuerzo (un dragón, p. ej.), no es raro que —sobre todo **a lo largo de generaciones** y **sin otras influencias culturales**— terminen **adorándolo como un ser superior**. Es el mecanismo tras culturas como el **Continente Rojo** (§4.6) y el **Clan Lismadia** de Ashiria, que veneró y ocultó a **Pibragaal** (§4.8 / §2.5.bis).
 
 #### 3.1.0 Sociedad Dríade — Estructura Matriarcal *(canónico — Hassan 2026-06-10)*
 
@@ -92,9 +97,27 @@ Bípedos humanoides corpulentos. **Son tan inteligentes como los Dríades** y po
 - Saurios — `[ESQUELETO]`
 
 ### 3.3 Magos de Sangre / Seres de la Sangre
-Personajes que pueden manipular sangre propia y ajena, con progresión basada en mutaciones y especializaciones (no en sendas). `[ESQUELETO: estadísticas iniciales, árbol de mutaciones, costes, requisitos]`
+Para convertirse en **Mago de Sangre**, un Dríade debe beber la **sangre pura de Amaru** y atravesar una fractura que lo transforma. En esa sangre reside la esencia de toda forma de vida. Quien la bebe puede acabar convertido en cualquiera de ellas.
 
-Ver también §6 Culto Drakaris y §7 Señores de la Sangre.
+#### La transformación
+
+Sin preparación, apenas **una de cada diez mil** personas que beben la sangre de Amaru logra convertirse en Mago de Sangre (**0,01 %**). Más de la mitad sufre una sucesión de mutaciones que solo se detiene con la muerte. Con la guía y la asistencia de alguien que domina el rito, la probabilidad de éxito asciende a cerca del **10 %**.
+
+Algunos sobreviven bajo otras formas. Entre ellos se cuentan los **Seres de la Sangre** de aspecto bestial, por lo general de tamaño humano, con mutaciones grotescas, fuerza extraordinaria y un temperamento violento. Otros se convierten en criaturas amorfas y pacíficas, en plantas, en insectos o en otros animales.
+
+#### El precio de la Hematomancia
+
+Quien logra convertirse en Mago de Sangre **pierde su alma, su Senda y todos los puntos de XP que haya invertido en Dotes de Senda**. A partir de entonces puede aprender **Hematomancia**, el arte de manipular la sangre propia y ajena. Su progresión se basa en mutaciones y especializaciones.
+
+#### Descendencia y linajes
+
+Los Magos de Sangre son prácticamente estériles. Su probabilidad de tener descendencia es comparable a la de completar el rito con éxito. Incluso cuando lo consiguen, pueden engendrar criaturas monstruosas.
+
+Los Magos de Sangre suelen criar a estas criaturas como hijos. Los híbridos pueden reproducirse entre sí y dar origen a linajes de formas extraordinariamente dispares. En la guerra, los propios Magos de Sangre suelen emplear a los descendientes de estos linajes como infantería de descarte.
+
+`[ESQUELETO: estadísticas iniciales, árbol de mutaciones, costes, requisitos]`
+
+Ver también [Culto Drakaris (§5.7)](Core_05_Facciones_y_Organizaciones.md#57-culto-drakaris-magos-de-sangre), [Señores de la Sangre (§7)](Core_07_Senores_de_la_Sangre.md) y [Regalo de Amaru (§17.5)](../20_Contenido/Core_17_Ritos.md#175-regalo-de-amaru).
 
 ### 3.4 Abdríades / Pseudodríades
 Híbridos formados por reproducción entre Avatares de Naya'il/Amaru y Dríades. Siguen siendo Dríades pero presentan deformaciones o características únicas. Algunos son estériles o asexuales; otros se reproducen normalmente. **La naturaleza divina suele dominar la progenie** (ej.: una cría de centauro + dríade casi siempre será centauro). Algunos Abdríades se forman por adaptación a ambientes extremos (Hijos del Bosque, por ejemplo).

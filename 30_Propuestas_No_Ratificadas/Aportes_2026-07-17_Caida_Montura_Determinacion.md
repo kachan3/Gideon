@@ -10,12 +10,12 @@
 
 **Cruces con canon:**
 - §11.11.ter ya usa **Acrobacias al caer** para *reducir daño* (NE = daño reducido). **Cruce a resolver:** ¿es la MISMA tirada (un solo Acrobacias resuelve daño + prone, p. ej. "éxito = no Tumbado, NE reduce daño") o son dos tiradas? Dos tiradas por cada caída es exactamente el engorro que se quiere evitar. *(Una sola tirada con doble lectura sería lo más elegante y ya es el patrón NE del motor.)*
-- Hoy **ninguna regla dice que caer te deja Tumbado** — sólo Caída Suave lo implica ("aterrizan de pie"). Este aporte llena ese hueco: conviene canonizar primero la premisa base ("toda caída ≥ X te deja Tumbado salvo check") y desde qué altura aplica (¿también caídas <3 m, que no dañan?).
+- Hoy **ninguna regla dice que caer te deja Tumbado** — sólo Caída Suave lo implica ("aterrizan de pie"). Este aporte llena ese hueco: conviene canonizar primero la premisa base ("toda caída ≥ X te deja Tumbado salvo check") y desde qué altura aplica (¿también caídas <2 unidades, que no dañan?).
 - **Firmeza** se define como "resistir ser desplazado, derribado o empujado — mantener posición bajo presión **externa**". Aterrizar una caída estira esa definición; **Acrobacias** ("caídas controladas, equilibrio dinámico") es el encaje natural. La dupla alternativa tiene precedente (abanico de guerra: Artes Marciales en vez de Acrobacias, "intencional") — pero ahí es por equipo, acá sería universal. **A definir:** ¿Firmeza aplica siempre o sólo en casos donde plantarse tiene sentido (p. ej. caída corta)?
 - Terreno agravante mapea limpio a la **escala circunstancial** existente. ✔ Sin falencia.
 
 **Definiciones de Hassan (2026-07-17, segunda pasada):**
-- **Gatillante del riesgo de Tumbado:** quedás expuesto a caer Tumbado **cuando recibís daño por una caída** *o* **cuando caés en terreno complicado** (aunque la caída no dañe — p. ej. resbalar desde 1 m sobre hielo). Cubre limpiamente ambos mundos: caídas altas y superficies traicioneras. ✔
+- **Gatillante del riesgo de Tumbado:** quedás expuesto a caer Tumbado **cuando recibís daño por una caída** *o* **cuando caés en terreno complicado** (aunque la caída no dañe — p. ej. resbalar desde 0.6666666667 unidades sobre hielo). Cubre limpiamente ambos mundos: caídas altas y superficies traicioneras. ✔
 - **Firmeza queda como alternativa válida** — imagen canónica de diseño: *el Terminator que cae como una piedra y se mantiene rígido y de pie*. No es aterrizar con técnica (Acrobacias): es **plantarse por dureza**.
 
 **Cruces derivados (nuevos):**

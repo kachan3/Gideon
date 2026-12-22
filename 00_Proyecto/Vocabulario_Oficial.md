@@ -7,7 +7,15 @@
 
 | Canónico | Alias / obsoletos | Fuente de la decisión |
 |---|---|---|
+| **Unidad de distancia** | Bloque; casilla. Escala definida en [Distancias](../10_Reglas/Distancias.md) | Hassan, 2026-11-23 |
+| **Etiqueta** — clasificación que define, cataloga y estructura las interacciones de reglas de Gideon | Tag; Rasgo cuando se usa como clasificación. «Rasgo» como capacidad de personaje no se redefine por esta decisión | Hassan, 2026-11-02 |
+| **Etiquetas de Senda: Valor, Sombra, Arcanista, Berserker, Hierofante, etc.** | La forma anterior «Clase [Senda]» se lee como el nombre directo de la Senda. Silente / Sombras se normaliza como Sombra en etiquetas | Hassan, 2026-11-03 |
+| **General** — cualquier personaje puede comprar el dote en cualquier momento si cumple sus requisitos de obtención y paga su coste en XP | Se conserva como etiqueta propia; no equivale a la ausencia de etiqueta de Senda | Hassan, 2026-11-03 |
+| **Bienaventurado** — nombre provisional para criaturas, poderes, ataques, objetos y efectos vinculados al Bien Mayor | «Bien Mayor» y «Celestial» cuando se usaban como etiquetas; los usos narrativos conservan su significado | Hassan, 2026-11-03 |
 | **Stamina** | ~~Vigor~~ | Core §13.1 — "toda mención a Vigor se lee Stamina" |
+| **Combo** · [Etiqueta de los Combos](../10_Reglas/Combos.md) | | Hassan, 2026-12-22 |
+| **Dotes Marciales**, etiqueta (tag) **`Marcial`** | Incluye Combos y dotes con requisitos de activación; se elimina la categoría rígida «Estilos de Combate» y su regla de un único estilo activo | Hassan, 2026-11-02 — Core §15.0 y §11.10 |
+| **Dual Wielding (DW)** · **Dual Wielding Enthusiast (DWE)** | «Dual Whielding», «Dual Whielder Enthusiast» (grafías de sesión); Ver Core §15.0 para DWE y §11.10 para Golpe Dual | Hassan, 2026-11-02 — Core §15.0 y §11.10 |
 | **Hierofante** | ~~Clérigo~~ (informal), Sacerdote (reservado a cultos endógenos, NO es la senda) | Hassan, resuelve INCONG #70 |
 | **Amaru** | Carmivor (nombre alternativo cultural; en documentos se usa Amaru por defecto) | Hassan 2026-05-25, resuelve #54 |
 | **Tanwyn** | ~~Claudfield~~ (placeholder), ~~Talwin~~ (typo) | Hassan 2026-06-17 / 2026-06-20 (#163 serie A, #180) |
@@ -24,6 +32,8 @@
 | **Regalo & …** (ver disputa Falencia/Perjuicio) | reemplaza ~~Virtudes y Desgracias~~ | Hassan 2026-06-29 — §16 eliminada |
 | **Guardia Dorada / Leones de Pircar** | mismo cuerpo, dos nombres de uso legítimo | §5.14 entrada unificada |
 | **Kindremor** | "La tierra de los hermanos" | §4.0.1 |
+| **Yrga Lothgard / Yrga Lordremor** | Misma ciudad (Arcanópolis de los Imperecederos); nombres cooficiales | Hassan 2026-09-13 (§4.1.2) |
+| **Druuvax el Constante** | Archiliche, discípulo de Diana; escuela Yrgrammar + Cronibor | Hassan 2026-09-07 / 2026-09-13 (§2.8, §2.10) |
 
 ## Desambiguación obligatoria de «Nivel»
 
@@ -46,5 +56,5 @@ Toda aparición suelta de "Nivel" o "(nv X)" en documentos heredados debe re-exp
 |---|---|---|---|
 | ~~Desventaja de origen~~ | — | — | **✅ RESUELTO (C-5, 2026-07-03): Perjuicio.** Aplicado en Creacion, Core_11 §11.15 y Core_16 |
 | ~~Crítico por capicúa~~ | — | — | **✅ RESUELTO (aclaración de Hassan, 2026-07-03):** la capicúa es crítico **siempre**, también dentro de las bandas; nombres canónicos **Portento / Pifia** — ver tabla de términos ratificados |
-| Inspiración | **Inspiración (Omen)** (T) | reglas viejas de **Puntos de Profecía (PP)** sin migrar | §11.13, pendiente #18 de nucleo_jugable |
-| ~~Mecánica de mejora~~ | — | — | **✅ RESUELTO (C-4, 2026-07-03): versión canónica única en `20_Contenido/Feat_Entrenamiento.md`** |
+| Inspiración | **Inspiración (Omen)** | Puntos de Profecía (PP), término histórico | [Inspiración y Omen](../10_Reglas/Inspiracion_y_Omen.md) |
+| ~~Mecánica de mejora~~ | — | — | **✅ RESUELTO (C-4, 2026-07-03): versión canónica única en `20_Contenido/Entrenamiento_Universal.md`** |

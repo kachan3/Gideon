@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Assets · Gideon Companion</title>
+<link rel="stylesheet" href="../../css/companion.css">
+<link rel="stylesheet" href="../../css/content.css">
+<link rel="stylesheet" href="../../css/assets.css">
+</head>
+<body>
+<header class="mast"><a href="../../">‹ &nbsp; Gideon <small>Companion</small></a><span>Biblioteca de componentes</span></header>
+<main>
+<div class="intro"><div><h1>Assets</h1><p>Ejemplos de la base de Gideon. Tus ediciones solo se guardan en este navegador.</p></div>
+<input type="search" id="search" placeholder="Buscar por nombre, tipo o etiqueta" aria-label="Buscar muestras"></div>
+<div id="action-key" role="group" aria-label="Símbolos de acciones"></div>
+<nav id="filters" aria-label="Categorías"></nav>
+<div class="tools"><span id="count" role="status"></span><button id="toggle">Plegar tarjetas</button></div>
+<div id="gallery">Cargando muestras…</div>
+<dialog id="editor" aria-labelledby="title">
+<form><h2 id="title"></h2><div id="fields"></div>
+<h3>Vista previa</h3><div id="preview"></div>
+<p role="alert" id="warning"></p>
+<div class="actions"><button type="button" id="reset">Restaurar original</button><button type="button" id="cancel">Cancelar</button><button class="primary">Guardar muestra</button></div>
+</form></dialog>
+</main>
+<script type="module" src="../../js/assets.js"></script>
+</body></html>

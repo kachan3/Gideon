@@ -22,7 +22,11 @@ Los **Ritos** son prácticas arcaicas que transforman alma o cuerpo de forma **i
 `[ESQUELETO]` — Probablemente asociado a Honor.
 
 ### 17.5 Regalo de Amaru
-`[ESQUELETO]` — ¿Convertirse en Mago de Sangre/Señor de la Sangre menor? ¿Adquirir el Toque de Amaru en forma controlada?
+El Dríade bebe la sangre pura de Amaru. Si la transformación tiene éxito, se convierte en **Mago de Sangre**. Pierde su alma, su Senda y toda la XP invertida en Dotes de Senda. Desde ese momento puede aprender Hematomancia.
+
+Ver [Magos de Sangre (§3.3)](../40_Mundo/Core_03_Razas_y_Subrazas_Jugables.md#33-magos-de-sangre--seres-de-la-sangre) para las probabilidades de éxito, las demás formas que puede adoptar quien bebe la sangre y las consecuencias para su descendencia.
+
+`[ESQUELETO: requisitos y procedimiento de asistencia. Queda abierto si existen variantes para convertirse en Señor de la Sangre menor o adquirir el Toque de Amaru de forma controlada.]`
 
 ### 17.6 Vínculo Dragón *(canónico parcial — Hassan 2026-06-04)*
 

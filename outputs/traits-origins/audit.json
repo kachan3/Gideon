@@ -1,0 +1,10 @@
+{
+  "version": 14,
+  "personajes_preservados": 1,
+  "skills_preservadas": 63,
+  "respuestas_preservadas": 0,
+  "identificadores_rasgos_preservados": 31,
+  "integridad": "ok",
+  "claves_externas": "ok",
+  "base_prueba": "C:\\Users\\Hassan\\Documents\\Claude\\Projects\\Gideon\\Gideon\\outputs\\traits-origins\\audit-1793908692360.db"
+}

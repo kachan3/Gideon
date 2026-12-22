@@ -29,7 +29,9 @@ Monjes que entrenan años para ser dignos de portar una espada legendaria resgua
 Ver §4.1.1.
 
 ### 5.7 Culto Drakaris (Magos de Sangre)
-**Los mayores traidores de la historia.** Dríades que renunciaron a su alma y senda a cambio de poder banal. Manipulan sangre propia y ajena. No se limitan a hechizos: aplican sus habilidades al combate cuerpo a cuerpo, defensa y destreza. **Sin alma → presa fácil de los magos verdaderos**, pero todos los demás son presa fácil para ellos.
+**Los mayores traidores de la historia.** Los Magos de Sangre del culto son Dríades que perdieron el alma y la Senda al beber la sangre pura de Amaru. Manipulan sangre propia y ajena. Además de lanzar hechizos, emplean sus poderes para luchar cuerpo a cuerpo, defenderse y mejorar su destreza. **Sin alma, son presa fácil de los magos verdaderos**, pero todos los demás son presa fácil para ellos.
+
+**La adopción de los supervivientes.** El Culto Drakaris y otros grupos suelen dar de beber la sangre de Amaru a niños esclavizados o a prisioneros que ya pensaban ejecutar. Si la [transformación (§3.3)](Core_03_Razas_y_Subrazas_Jugables.md#33-magos-de-sangre--seres-de-la-sangre) tiene éxito, quienes dirigieron el rito pueden haber creado un enemigo capaz de volverse contra ellos. Por eso se apresuran a adoptar al nuevo Mago de Sangre y a darle un lugar entre los suyos con la esperanza de ganarse su amistad.
 
 Reúnen adeptos de todos los estratos sociales y recurren al rapto de niños para adoctrinamiento. Conspiran constantemente para traer de vuelta a los Dragones — sus aliados número uno. Considerados enemigo público #1 de la sociedad actual.
 
@@ -53,7 +55,7 @@ Polémicos. Enemigos prácticos de casi todas las facciones, pero con un noble p
 
 **Origen de la doctrina (canónico — Hassan).** La conclusión del Tribunal **no es una herencia popular ni un dogma religioso**: es **una conclusión teológica orquestada**, derivada de retazos de conocimiento oculto, meditación y entendimiento cósmico. Sus arquitectos:
 
-- **El Oculto (Theledar)** — orquestador principal.
+- **El Oculto (Valin, alias póstumo: Theledar)** — orquestador principal.
 - **Gideon** — colaborador clave.
 - **El Cerebro de Amaru** — *(definido — Hassan)*. **No es un artefacto físico**: es la **mente cósmica del propio Amaru**, el aspecto del dios como **maestro del instinto y de la psicología profunda de todos los seres con cerebro** (ver §1.1). Amaru diseñó la circuitería electroquímica de cada ser vivo y sabe qué químicos libera cada mente con cada palabra e imagen. Acceder al "Cerebro de Amaru" en el contexto del Tribunal significa **canalizar/consultar esa inteligencia psicológica cósmica** — algo posible gracias a que Amaru murió pero su sangre (y por tanto su mente residual) sigue dentro de cada Dríade (§1.1, §10.1). `[ESQUELETO: protocolo de acceso, riesgos psicológicos del contacto, qué entrega como información y qué exige a cambio]`
 - **Notas privadas de Diana** — algunos de sus apuntes sobre el secreto del sistema mágico alimentan la doctrina.
@@ -131,7 +133,7 @@ Orden de caballeros de pesada armadura que sigue la **Senda del Honor** (§12.2)
 
 **Estructura interna.** `[ESQUELETO: rangos, número aproximado, criterios de admisión — pendiente Hassan]`
 
-> **Tensión Corderos/Honor.** El código del Honor protege a los inocentes y débiles. Los Corderos (§5.15) son niños sometidos a un régimen ascético que los priva de afecto y libertad para servir como insumo arcano. Un Paladín que conoce El Secreto de Gawain —el hombre que murió por defender niños indefensos— y aun así custodia el sistema de los Corderos carga una carga moral específica. `[ESQUELETO: cómo resuelven esta tensión internamente — Hassan]`
+> **Tensión Corderos/Honor.** El código del Honor protege a los inocentes y débiles. Los Corderos (§5.15) son niños sometidos a un régimen ascético que los priva de afecto y libertad para servir como insumo arcano. Un Paladín que custodia a Gawain el Protector en las catacumbas y también sostiene el sistema de los Corderos carga con esa contradicción. `[ESQUELETO: cómo resuelven esta tensión internamente — Hassan]`
 
 ### 5.15 Los Corderos *(canónico — Hassan 2026-05-25)*
 

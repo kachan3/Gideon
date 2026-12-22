@@ -1,0 +1,9 @@
+{
+  "backup": "C:\\Users\\Hassan\\Documents\\Claude\\Projects\\Gideon\\Gideon\\GideonCompanion\\outputs\\character-access\\before-access-1793914319885.db",
+  "version": 18,
+  "integridad": "ok",
+  "referencias_invalidas": 0,
+  "personajes_preservados": 2,
+  "tokens_creados": 2,
+  "archivo_local_de_tokens": "C:\\Users\\Hassan\\Documents\\Claude\\Projects\\Gideon\\Gideon\\GideonCompanion\\sql\\gideon_companion.db.initial-character-tokens.json"
+}

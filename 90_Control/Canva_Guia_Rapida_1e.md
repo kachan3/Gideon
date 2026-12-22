@@ -1,5 +1,7 @@
 # Transcripción — Canva "Gideon 1e · Guía Rápida" *(fuente: Canva DAG2YUXJk-s; leída 2026-06-28)*
 
+> **Version desactualizada Ignorar**. Transcripción histórica. Para jugar consultá el [índice de reglas](../10_Reglas/Index.md).
+
 > Material pre-proyecto que Hassan "dio por resuelto". **Posible fuente de alta autoridad** (a confirmar dónde entra en la jerarquía X > T > M > L). Donde contradice al Core, ver §"Contradicciones" al final.
 
 ---
@@ -20,7 +22,7 @@ Opuestos (positivo y negativo) **se restan mutuamente pero no se cancelan**.
 2. **Dado de Penalización / Bonificación** (d extra; penaliza = peor resultado, bonifica = mejor).
 3. **Bloqueo y Suma de Éxitos** (±NE; no transforma éxito↔fallo).
 4. **Mitigación y Agravio de Fallos** (±NF; no transforma).
-5. **Dificultad y Salvataje** (umbral X: Dificultad = NE debe ≥ X; Salvataje = NF debe ≥ X para fallar).
+5. **Dificultad y Salvataje** (umbral X: Dificultad = NE debe ≥ X; **Salvataje convierte un fallo con NF ≤ X en éxito de NE = NF original**; con NF > X permanece fallo. Aclarado por Hassan, 2026-11-05; conserva bandas de fallo automático y reglas de críticos).
 
 **Circunstancia:** Muy Fácil +30 / Fácil +20 / Sencilla +10 / Normal 0 / Complicada −10 / Difícil −20 / Muy Difícil −30 / Extrema −40.
 
@@ -29,36 +31,35 @@ Opuestos (positivo y negativo) **se restan mutuamente pero no se cancelan**.
 > **Daño = NE + Daño del arma + Nivel de Fuerza** (cuerpo a cuerpo y arrojadizas) · **+ Nivel de Voluntad** (ataques mágicos) · **las armas a distancia NO suman bono de habilidad.**
 
 ## Resistencias
-Daño se clasifica por tipo; se le resta **Dureza** + protecciones (armadura). **Resistencia** ÷2, **Vulnerabilidad** ×2, **Fragilidad** +daño fijo, **Afín** sana en vez de dañar. **Dureza = Nivel de Vitalidad**, pero **NO** se resta de Electricidad, Ácido, Fuego, Veneno, Psíquico, Mágico, etc. — solo protege daño físico al cuerpo (no células, espíritu ni mente).
+Daño se clasifica por tipo; se le resta **Dureza** + protecciones (armadura). **Resistencia** ÷2, **Vulnerabilidad** ×2, **Fragilidad** +daño fijo, **Afín** sana en vez de dañar. **Dureza = Nivel de Vitalidad
 
 ## Salud y Daño
 El daño se suma a las heridas; si superás las que podés aguantar → **fuera de combate**. Si una **única instancia** inflige ≥ la mitad de tus heridas máximas → 1d6 de zona y marcás **Herida Grave** ahí. Otra grave **en la misma ubicación**, o recibir el máximo de heridas en un solo golpe → **Herida Mortal**.
 Las heridas graves **reducen tu máximo de heridas en un cuarto** de su total, además de penalizar por zona. La mayoría de ciudadanos/bandidos/bestias débiles se rinden tras una grave o mortal. Al llegar al límite: tirada de Vitalidad — fallar = te levantás en horas+1; éxito = 1h − 10 min × NE. Con herida mortal: fallar = morir; éxito = aguantás turnos según NE.
 
-## Reacciones Defensivas
-Cada una tiene **versión básica** (sin gastar Reacción) y **mejorada** (gastando Reacción). En ambas, no estar **Arrebatado**.
-- **Tres pares:** **Evadir / Rodar** · **Deflectar / Parry** · **Interceptar / Cubrirse**. *(Una segunda copia llamaba "Sparring" a la básica de armas → **resuelto: es Deflectar**, #170. Nota: la skill de Deflectar/Parry es **Paradas**, no "Parry".)*
+## Maniobras Defensivas
 
-**Interceptar y Cubrirse (escudo).** Interceptar: escudo equipado + no Arrebatado → enfrentada de Melee (Bloqueo) vs ataques melee. Cubrirse (1 acción): suma Protección del escudo a todo ataque recibido mientras estés Cubierto; si es tu última acción, no quedás Arrebatado; podés defender vs ataques a Rango; si quedás Incapacitado, lo perdés.
+- **Movimiento** · Evadir / Rodar
+- **Arma** · Deflectar / Parry
+- **Escudo** · Interceptar / Cubrirse
+- **Área de efecto** · ¡A CUBIERTO!
 
-**Evadir y Rodar.** Evadir: no Arrebatado; vs ataque melee, enfrentada de **Evasión**; éxito = evitado. Éxito o fallo, si Velocidad ≠ 0, podés usar **Step** como Reacción para alejarte (Rodada).
-
-**Deflectar y Parry.** Requiere arma con rasgo **Guardia** + no Arrebatado, vs criatura no más de 2 tamaños mayor. Podés **Deflectar**; si además tenés una Reacción, **Parry**. Ambos usan la habilidad **Guardia**, enfrentada vs atacante; éxito = evitado. Parry vs un Combo lo interrumpe. Con la dote **Riposte**, atacás al atacante con esa misma Reacción.
+Para el enfoque, los requisitos y la resolución, ver Core 11 §11.9.
 
 ---
 
 ## Fichas pre-hechas (Gideon 1e) — datos clave
 
-**1. Valor / Hijo del Viento** — Fue 50, Vit 40, Agi 45, Int 35, Melee 55; Vel 8. Espada Bastarda (daño 3 C/P, Versátil+1, ~~Sparring~~ *[obsoleto → **Guardia**, C-2/C-10 2026-07-03]*); Jabalinas (2, Arrojadiza 60). Senda: *Espíritu Incansable* (gastar todo en atacar/mover/acciones Valor → sin Arrebatado si gastás 1 Stamina), *As Marcial*. Entrenamiento+: Atletismo 5, Cardio 10, Una Mano 10, Bloqueo 5, Guardia 5, Tenacidad 10, Coraje 10, Acrobacias 6, Evasión 5.
+**1. Valor / Hijo del Viento** — Fue 50, Vit 40, Agi 45, Int 35, Melee 55; Vel 8. Espada Bastarda (daño 3 C/P, Versátil+1, ~~Sparring~~ *[obsoleto → **Guardia**, C-2/C-10 2026-07-03]*); Jabalinas (2, Arrojadiza 60). Rasgos de la ficha histórica: *Espíritu Incansable* (gastar todo en atacar/mover/acciones Valor → sin Arrebatado si gastás 1 Stamina), *As Marcial*. Para las reglas vigentes, ver §12.1. Entrenamiento+: Atletismo 5, Cardio 10, Una Mano 10, Bloqueo 5, Guardia 5, Tenacidad 10, Coraje 10, Acrobacias 6, Evasión 5.
 
-**2. Arcanista / Hijo de las Estrellas** — Fue 20, Vit 35, Int 60, Melee 40. Cimitarra (3+4+NE, ~~Sparring~~ *[obsoleto → **Guardia**]* Ligera); Jabalina Arcana (1d4+4+NE). Senda: *Spellcasting* (3 trucos, 3 conjuros, 1 ritual, 1 Mística), *Herramienta de Lanzador* (usar Voluntad en vez de Fuerza para daño). Entrenamiento+: Historia 5, Medicina 5, Naturaleza 5, Alquimia 5, C. Mágico 5, Una mano 10, Naial 10, Cronibor 5.
+**2. Arcanista / Hijo de las Estrellas** — Fue 20, Vit 35, Int 60, Melee 40. Cimitarra (3+4+NE, ~~Sparring~~ *[obsoleto → **Guardia**]* Ligera); Jabalina Arcana (1d4+4+NE). Senda: *Spellcasting Modular v3* (3 trucos, 3 conjuros, 1 ritual, 1 Mística), *Herramienta de Lanzador* (usar Voluntad en vez de Fuerza para daño). Entrenamiento+: Historia 5, Medicina 5, Naturaleza 5, Alquimia 5, C. Mágico 5, Una mano 10, Naial 10, Cronibor 5.
 
-**3. Hierofante / Hijo del Sol** — Vit 50, Melee 40, Car 50. Maza (2 Cont +4+NE, Penetración 2). *Iniciado en el Dogma del Bien Mayor (Amor Incondicional)*: 1 plegaria + 2 milagros; plegarias/milagros/intervenciones requieren chequeo de **Fe** y usan NE; gastar Omen = éxito automático con tu NE/NF original. Resist: Fuego 3, Frío 1. Entrenamiento+: Cardio 10, Fe 15, Tenacidad 5, Coraje 5, Bloqueo 5, Una Mano 10, Evasión 5, Percepción 5, Detectar Int. 5, Orientación 5.
+**3. Hierofante / Hijo del Sol** — Vit 50, Melee 40, Car 50. Maza (2 Cont +4+NE, Penetración 2). *Iniciado en el Dogma del Bien Mayor (Amor Incondicional)*: 1 plegaria + 2 milagros; plegarias/milagros/intervenciones requieren chequeo de **Fe** y usan NE. Ver [Inspiración y Omen](../10_Reglas/Inspiracion_y_Omen.md). Resist: Fuego 3, Frío 1. Entrenamiento+: Cardio 10, Fe 15, Tenacidad 5, Coraje 5, Bloqueo 5, Una Mano 10, Evasión 5, Percepción 5, Detectar Int. 5, Orientación 5.
 
 **4. Silente / Hijo de la Luna** — Vit 50, Agi 45, Melee 40, Inst 45. Arco Corto (4 P, Rango 20); Daga (2+4 P/S, Arrojadiza 6, Ágil, Ligera). *Asesinato (Táctico/Emboscador)*: 1/turno, al impactar suma 2× dado de clase (1d4) por acción invertida (1× si a rango); 1 Stamina. *Golpeador Ágil*. Entrenamiento+: Una mano 10, Coacción 10, Enfoque 10, Arcos 10, Percepción 5, Detectar Int. 5, Sigilo 15, Acrobacias 5, Evasión 10.
 
 ## Catálogo (dotes/conjuros con Tag)
-- **Dotes** (Tag/Tipo): Couch Sigiloso (Silente), Antropólogo (General, 5% vs Humanoides), Concentrar Hechizo (Arcanista), Curiosidad Peligrosa (Arcanista), Riposte (Valor, 1S), Postura Defensiva (Valor, 3 acc), Tratar Heridas (Clase; chequeo Medicina, cura NE/daña NF, kit cierra grave), Adepto Fiel (Hierofante), Golpeador Ágil, As Marcial, etc.
+- **Dotes** (Tag/Tipo): Couch Sigiloso (Silente), Antropólogo (General, 5% vs Humanoides), Concentrar Hechizo (Arcanista), Curiosidad Peligrosa (Arcanista), Riposte (Marcial, 2 XP; §15.2.bis), Postura Defensiva (Valor, 3 acc), Tratar Heridas (Clase; chequeo Medicina, cura NE/daña NF, kit cierra grave), Adepto Fiel (Hierofante), Golpeador Ágil, As Marcial, etc.
 - **Linaje:** Escurridizo (Viento), Instintos Astrológicos (Luna), Cabello Radiante (Sol), Influencia Lunar (Luna).
 - **Conjuros/Trucos/Rituales:** Jabalina Arcana (Naial, "dados = dado de clase × NE"), Cadenas de Culpa (Naial, paraliza NE turnos), Lengua Ardiente (Ignamor, cono, daño = dado de clase × NE), Escudo de Alma (truco Naial, Bloqueo 1, 1S), Leer el Flujo (ritual Naial, escanea 1 km), Carrera (truco Cronibor, +3 mov, 1S), Golpe de Ira (truco Naial).
 - **Místicas:** "Un Mago nunca llega tarde" (Cronibor), "¿Te conozco?" (Naial).

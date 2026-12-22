@@ -79,7 +79,7 @@ Lo que **sí requiere, sin excepción, haber sido aprendido de una fuente verifi
 
 La fuente puede ser un maestro, una escuela, un artefacto que transmita el saber o un tomo de tradición arcana. No hay Spellcasting técnico sin fuente. Hay magos que encontraron esa fuente por caminos no convencionales —pero la fuente existe.
 
-**El Daño Crónico es crónico.** La degradación de Maná por exceder el Límite Seguro se recupera, pero a un ritmo muy lento: aproximadamente un punto cada dos meses de forma natural. Los magos que deseen una vida larga usando conjuros tendrán que administrarse. La magia funciona también como disuasión: amenazar con incinerar a unos bandidos es mejor estrategia que gastar Maná haciéndolo. Un mago tiene pocos conjuros por día, muy versátiles y poderosos —no puede abusar de ellos sin consecuencias acumulativas. Existen vías alternativas de recuperación (artefactos, rituales), pero ninguna elimina el costo fundamental. La imagen canónica es la del ser destruido por su propio poder.
+**El coste de forzar la magia.** Un mago que quiera seguir conjurando durante años tiene motivos para administrarse. Ante unos bandidos, la amenaza de un conjuro puede bastar para disuadirlos y conservar el Maná. La imagen del mago que se destruye por abusar de su propio poder se sostiene en la regla de [Límite Seguro y Daño Crónico](../10_Reglas/Core_13_Sistema_de_Magia_y_Energia.md#límite-seguro-y-daño-crónico).
 
 **Maná inato.** Los seres con magia inata —criaturas dotadas por Naya'il, Dríades canalizando su senda— usan el mismo sistema de Maná. La diferencia es que la mayoría nunca excede su Límite Seguro: lo sienten como un umbral que no se debe cruzar. No existe un sistema separado para la magia inata; el marco de §13.1 aplica universalmente.
 

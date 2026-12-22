@@ -806,14 +806,14 @@ Seres orgullosos y temperamentales; expresan emociones de forma directa. Poseen 
 | Linaje | Estadísticas | Velocidad | Tamaño | Resistencia | Debilidad | Rasgos clave |
 |---|---|---|---|---|---|---|
 | Hijos de la Tierra | `[ESQUELETO]` | `[ESQUELETO]` | `[ESQUELETO]` | — | — | Numerosos, versátiles. `[ESQUELETO: rasgos mecánicos]` |
-| Hijos de las Estrellas | +2/+1 o +1/+1/+1 | 30 ft | Mediano | — | — | Premonición (no sorprendibles), Guía 3/día, Profecía (3 preguntas al DM con respuesta Propenso/Ambiguo/Improbable) |
-| Hijos del Bosque | +2/+1 o +1/+1/+1 | 30 ft | Mediano | Inmunidad veneno, enfermedades | Fuego | Afinidad forestal, Sangre venenosa, Puntería natural |
-| Hijos del Sol | +2/+1 o +1/+1/+1 | 30 ft | Mediano | Fuego | `[ESQUELETO]` | Emitir luz (30 ft), Reacción Eruptiva (1d6→2d6 según herida) |
-| Hijos de la Luna | +2/+1 o +1/+1/+1 | 30 ft | Mediano | Psíquico | Radiante | Ilusiones menores, Visión que desvela ilusiones a la luz lunar, Visión en la oscuridad *(ver §4.0.3)* |
-| Hijos del Hielo | `[ESQUELETO]` | 30 ft | Mediano | Frío | `[ESQUELETO]` | Absorber elementos (reducir herida fuego/frío/rayo), Cristalización (crioestasis al agonizar) |
-| Jotunkind / Jottun *(ver §3.2.bis)* | +4 Fuerza | 30 ft | Grande (3–4 m) | A elegir | Veneno + **Magia** (Grilletes) | Fuerza descomunal (límite 24, +4 al subir nivel), Golpes lentos (+1 PA al atacar), Afinidad elemental, Banquete necesario (7× raciones de un Dríade), Runas |
+| Hijos de las Estrellas | +2/+1 o +1/+1/+1 | 6 unidades | Mediano | — | — | Premonición (no sorprendibles), Guía 3/día, Profecía (3 preguntas al DM con respuesta Propenso/Ambiguo/Improbable) |
+| Hijos del Bosque | +2/+1 o +1/+1/+1 | 6 unidades | Mediano | Inmunidad veneno, enfermedades | Fuego | Afinidad forestal, Sangre venenosa, Puntería natural |
+| Hijos del Sol | +2/+1 o +1/+1/+1 | 6 unidades | Mediano | Fuego | `[ESQUELETO]` | Emitir luz (6 unidades), Reacción Eruptiva (1d6→2d6 según herida) |
+| Hijos de la Luna | +2/+1 o +1/+1/+1 | 6 unidades | Mediano | Psíquico | Radiante | Ilusiones menores, Visión que desvela ilusiones a la luz lunar, Visión en la oscuridad *(ver §4.0.3)* |
+| Hijos del Hielo | `[ESQUELETO]` | 6 unidades | Mediano | Frío | `[ESQUELETO]` | Absorber elementos (reducir herida fuego/frío/rayo), Cristalización (crioestasis al agonizar) |
+| Jotunkind / Jottun *(ver §3.2.bis)* | +4 Fuerza | 6 unidades | Grande (3–4 m) | A elegir | Veneno + **Magia** (Grilletes) | Fuerza descomunal (límite 24, +4 al subir nivel), Golpes lentos (+1 PA al atacar), Afinidad elemental, Banquete necesario (7× raciones de un Dríade), Runas |
 | Seres del Río | +2/+1 o +1/+1/+1 | `[ESQUELETO]` | `[ESQUELETO]` | Trueno | Rayo | Anfibio, Piel escamosa (+1 de Armadura física), Acondicionamiento acuático |
-| Hijos del Viento | +2/+1 o +1/+1/+1 | 40 ft | Mediano | Trueno | Fuego | Paso del Viento (medio mov. extra/turno), Ligereza (resistencia caída, daño desde 20 ft) |
+| Hijos del Viento | +2/+1 o +1/+1/+1 | 8 unidades | Mediano | Trueno | Fuego | Paso del Viento (medio mov. extra/turno), Ligereza (resistencia caída, daño desde 4 unidades) |
 
 > **Naturaleza canónica de los Hijos de la Luna — ciclo circadiano** *(canónico — Hassan 2026-06-09)*. Los MoonChild son **nocturnos por naturaleza**. Pueden invertir su ciclo de sueño —vivir de día, dormir de noche— pero con los mismos efectos que un humano que vive habitualmente a la inversa: malestar progresivo y problemas de salud a largo plazo. **Sin impacto mecánico en campañas ni aventuras**; es información de lore y caracterización. Ver §4.0.3 para la relación de las Lunas con la magia y los sueños.
 
@@ -961,7 +961,7 @@ Bastión imponente en el centro del desierto, bajo un sol artificial. Magos elem
 
 **Reliquia: Martillo de Hierro de Durnn** *(canónico, Hassan 2026-05-28)*. Aurelia posee el **Martillo de Hierro (también llamado de Acero)** de Durnn el Creador (§1.9.1). El Boost que otorga explica la **maestría auleliana en forja, acero y maquinaria** — sus armas y armaduras "que arden como el sol", su producción ininterrumpida y la altísima calidad de su herrería son consecuencia operativa de la reliquia, no sólo de la cultura piromántica.
 
-**Defensa.** Muros de 200 m de alto y varios de grosor. Si se ven amenazados pueden aumentar la temperatura de la ciudad y los alrededores al punto de matar a cualquiera sin dotes elementales o protección especial. Gran parte de la ciudad está tallada en **Heliolita** — piedra meteórica caída del sol, frágil en condiciones normales pero resistente como el acero al calentarse; sin punto de fusión conocido. Sólo se encuentra en Aurelia.
+**Defensa.** Muros de 133.3333333333 unidades de alto y varios de grosor. Si se ven amenazados pueden aumentar la temperatura de la ciudad y los alrededores al punto de matar a cualquiera sin dotes elementales o protección especial. Gran parte de la ciudad está tallada en **Heliolita** — piedra meteórica caída del sol, frágil en condiciones normales pero resistente como el acero al calentarse; sin punto de fusión conocido. Sólo se encuentra en Aurelia.
 
 **Comercio.** Producción de alimentos baja → muy dependiente del comercio. Relación de beneficio mutuo con los hombres lagarto (convivencia aprendida).
 
@@ -1757,7 +1757,7 @@ Cada herida grave que tienes activa **reduce tu MH efectivo en una mitad**. Con 
 
 **Penalizaciones por parte afectada (herida Grave = temporal; herida Mortal = mutilación permanente):**
 - **Brazo** — −3 NE a acciones que usen esa mano.
-- **Pierna** — Pierdes 10 ft de movimiento.
+- **Pierna** — Pierdes 2 unidades de movimiento.
 - **Torso** — Pierdes 1 acción por turno.
 - **Cabeza** — Ganas tantos contadores de **Aturdimiento** como el NE del impacto.
 - **Cabeza mutilada → muerte inmediata.**
@@ -2150,19 +2150,19 @@ Cada Senda da dotes de clase fijos y desbloquea dotes adicionales que requieren 
 > *Si gastas todas tus acciones desplazándote, atacando o usando acciones con el tag "Valor", **no quedas Arrebatado**.*
 
 #### Pose de la Pluma ◆◆◆ *(requiere: Senda Valor)*
-Cuando estás en esta pose te meces como una pluma en el viento mientras atacas. Cuando realizas la acción de **Ataque**, inmediatamente puedes hacer la acción **Step** para alejarte del objetivo de tu ataque. **Si eres Hijo del Viento, este step aumenta a 10 ft.**
+Cuando estás en esta pose te meces como una pluma en el viento mientras atacas. Cuando realizas la acción de **Ataque**, inmediatamente puedes hacer la acción **Step** para alejarte del objetivo de tu ataque. **Si eres Hijo del Viento, este step aumenta a 2 unidades**
 
 **Requisito de mantener:** atacar y hacer step **una vez por turno**, y tu Speed no puede ser 0.
 
 ##### Salto de la Pluma *(requiere: Pose de la Pluma)*
-Tu elegancia y evasividad aumentan. Cuando haces parry a un ataque o sparring, puedes hacer step para alejarte de tu oponente. **Tu step aumenta a 10 ft (15 para Hijos del Viento).**
+Tu elegancia y evasividad aumentan. Cuando haces parry a un ataque o sparring, puedes hacer step para alejarte de tu oponente. **Tu step aumenta a 2 unidades (15 para Hijos del Viento).**
 
 ##### Vuelo de la Pluma *(requiere: Salto de la Pluma)*
-Cuando entres en la pose, si eliges entrar en modo Salto de la Pluma, debes atacar a un oponente a hasta 20 ft. Luego de eso estarás volando en el aire. Este vuelo es especial:
-- Vuelas **10 ft por encima** de la altura de la criatura que impactaste.
+Cuando entres en la pose, si eliges entrar en modo Salto de la Pluma, debes atacar a un oponente a hasta 4 unidades Luego de eso estarás volando en el aire. Este vuelo es especial:
+- Vuelas **2 unidades por encima** de la altura de la criatura que impactaste.
 - **Sólo puedes volar en línea recta.**
 - Para cambiar de dirección debes atacar, hacer sparring o parry a un oponente.
-- Puedes volar **30 ft** antes de atacar a un oponente.
+- Puedes volar **6 unidades** antes de atacar a un oponente.
 - Este vuelo **no produce ataques de oportunidad**.
 - Todos los oponentes tienen **desventaja** al atacarte mientras estés en Vuelo de Pluma.
 
@@ -2182,7 +2182,7 @@ Cuando entres en la pose, si eliges entrar en modo Salto de la Pluma, debes atac
 - **Entrenamiento Superior.** Elige una dote marcial.
 
 **Nivel 2:**
-- **Danza del Loto** (acción de turno completo). Iniciar serie de ataques continuos con un arma. Sin penalización habitual por ataques adicionales, pero cada ataque consecutivo sufre **-2 acumulativo** (-2, -4, -6, …). Fallar interrumpe la danza. Cuerpo a cuerpo: ataca a todos los enemigos a tu alcance. A distancia: elige área 10×10 ft dentro de rango; sólo atacas dentro.
+- **Danza del Loto** (acción de turno completo). Iniciar serie de ataques continuos con un arma. Sin penalización habitual por ataques adicionales, pero cada ataque consecutivo sufre **-2 acumulativo** (-2, -4, -6, …). Fallar interrumpe la danza. Cuerpo a cuerpo: ataca a todos los enemigos a tu alcance. A distancia: elige área 2×2 unidades dentro de rango; sólo atacas dentro.
 
 `[ESQUELETO: niveles 3 en adelante]`
 
@@ -2210,7 +2210,7 @@ Cuando entres en la pose, si eliges entrar en modo Salto de la Pluma, debes atac
 **Nivel 2:**
 - **Ataque Temerario.** Primer ataque del turno: ventaja en cuerpo a cuerpo y armas arrojadizas; los enemigos tienen ventaja para atacarte hasta el inicio de tu próximo turno.
 - **Enemigo Declarado** (acción, declaración interna). Beneficios:
-  - +10 ft velocidad acercándote a ese enemigo.
+  - +2 unidades velocidad acercándote a ese enemigo.
   - Desquite no consume Furia contra él.
   - El miedo no puede impedirte acercarte.
   - El vínculo se rompe sólo si muere; si sigue vivo, debes pasar un descanso largo meditando para cortar el vínculo.
@@ -2253,7 +2253,6 @@ Cuando entres en la pose, si eliges entrar en modo Salto de la Pluma, debes atac
 
 > **Nombre canónico:** **Hierofante**. A nivel mecánico esta es **siempre la clase** asociada a la senda divina #5 (la de Mirra). El término "Sacerdote" queda reservado, fuera de mecánicas, para **líderes de cultos endógenos** de Kindremor (ej.: el culto del Sol de Aurelia) — esos no son una clase de personaje, son un rol cultural. "Clérigo" queda como sinónimo descriptivo informal pero no como nombre de clase. *[Resuelve INCONG #70]*
 
-**Proficiencias iniciales:** Religión, Historia, Medicina (1 experto, 2 entrenadas) + 1 arte marcial o escuela de magia entrenada.
 
 **Nivel 1:**
 - **Intervenciones Divinas.** Los Hierofantes se comunican con Mirra para proteger a los leales y castigar a los impíos. Obtienes Oraciones e Intervenciones.
@@ -2265,7 +2264,7 @@ Cuando entres en la pose, si eliges entrar en modo Salto de la Pluma, debes atac
 
 **Nivel 2 — Intervenciones** (se recuperan tras descanso corto):
 - **Protección.** Escudo a una criatura como reacción al recibir golpe. Umbral = mitad de Voluntad. Se rompe tras recibir un golpe del umbral; mientras está activo, no sufre daño.
-- **Fervor.** Imbuye a una criatura: +2 daño, +10 ft velocidad, -2 penalización por multiataque.
+- **Fervor.** Imbuye a una criatura: +2 daño, +2 unidades velocidad, -2 penalización por multiataque.
 - **Piedad.** Cura una herida y todas las heridas leves de una criatura.
 - **Castigo.** Al golpear, infliges +2d8 (1d8 contra aberraciones).
 
@@ -2338,12 +2337,12 @@ Cuando entres en la pose, si eliges entrar en modo Salto de la Pluma, debes atac
 - **Orden imperiosa.** Acción: ordenar a una criatura que realice una acción no agresiva ni dañina. Se resuelve con una **tirada opuesta: Carácter (Heraldo) vs Voluntad (objetivo)**. Si el Heraldo gana la oposición, la criatura debe cumplir la demanda en el momento: si tiene reacción, la gasta; si no, gana una acción extra para cumplir.
 
 **Nivel 2 — Edictos.** Órdenes imperiosas que rigen un espacio determinado y afectan a las criaturas que entren. Para desobedecer un edicto, salvación de Voluntad contra tu Salvación de Carácter. Elige 2 al principio; cambiables al subir nivel. Si usas **Proyectar Voz** al pronunciar el edicto, gastas 2 usos de Proyectar Voz y sumas tu bono de Voluntad a la tirada. Usos/día: 1 (nv 1-4), 2 (5-8), 3 (9+). Sólo uno activo al mismo tiempo; si dos áreas de edicto colisionan, el de mayor nivel de Heraldo decide si reemplaza o comparte el área.
-- **Edicto de la Paz.** 200 ft². Las criaturas no pueden atacar ni causar efectos agresivos sobre otras. Si son atacadas pueden superar salvación y actuar normalmente; si se mantienen en paz tras el ataque, el atacante queda sometido al edicto. 1 minuto.
-- **Edicto de la Vida.** 200 ft, 10 minutos. Dificulta la muerte; los que caen agonizando o están agonizando superan sus salvaciones de agonía. Los milagros curativos duplican efectos.
-- **Edicto del Silencio.** 300 ft, 1 minuto. No se produce ningún sonido; inmunidad al daño de trueno. Salvación para hablar.
-- **Edicto de la Verdad.** 100 ft. Las criaturas hablan con sinceridad; mentir requiere salvación. El Heraldo nota a quien falla la salvación intentando mentir (no a quien la supera). Magias de engaño más fáciles de detectar.
+- **Edicto de la Paz.** 8 unidades². Las criaturas no pueden atacar ni causar efectos agresivos sobre otras. Si son atacadas pueden superar salvación y actuar normalmente; si se mantienen en paz tras el ataque, el atacante queda sometido al edicto. 1 minuto.
+- **Edicto de la Vida.** 40 unidades, 10 minutos. Dificulta la muerte; los que caen agonizando o están agonizando superan sus salvaciones de agonía. Los milagros curativos duplican efectos.
+- **Edicto del Silencio.** 60 unidades, 1 minuto. No se produce ningún sonido; inmunidad al daño de trueno. Salvación para hablar.
+- **Edicto de la Verdad.** 20 unidades Las criaturas hablan con sinceridad; mentir requiere salvación. El Heraldo nota a quien falla la salvación intentando mentir (no a quien la supera). Magias de engaño más fáciles de detectar.
 - **Edicto del Coraje.** 200 m, 1 minuto. Las criaturas elegidas ganan un bono a tiradas de ataque y daño con armas; no pueden ser asustadas. *(Bono +2 olvidado por Hassan 2026-05-23 — pendiente de redefinir en escala 1d100.)*
-- **Edicto de la Muerte.** 100 ft, 1 minuto. Las heridas no sanan; sanar requiere salvación. Duplica el número de heridas recibidas.
+- **Edicto de la Muerte.** 20 unidades, 1 minuto. Las heridas no sanan; sanar requiere salvación. Duplica el número de heridas recibidas.
 
 `[ESQUELETO: niveles 3+; más edictos]`
 
@@ -2375,7 +2374,7 @@ Cuando entres en la pose, si eliges entrar en modo Salto de la Pluma, debes atac
 - **Tigre.** Suma bono de Voluntad al daño con desarmados.
 - **Mono.** Suma mitad (redondeado abajo) del bono de Voluntad al daño con un arma que sostengas.
 - **Águila.** Suma bono de Voluntad al daño con dichas armas. `[ESQUELETO: ¿"dichas armas" se refiere a las arrojadizas? — el contexto se cortó]`
-- **Ciervo.** +5 ft velocidad por punto de bono de Voluntad; lo mismo a distancia de salto.
+- **Ciervo.** +1 unidad velocidad por punto de bono de Voluntad; lo mismo a distancia de salto.
 - **Cuervo.** Suma bono de Voluntad al daño de tus trucos y conjuros.
 
 **Deflectar flechas.** Como reacción defensiva, atrapa flechas y armas arrojadizas. Tirada de **Agilidad** que iguale o supere la tirada de ataque enemiga. Puedes contraatacar con ese proyectil (tirada de ataque del estilo monástico, daño de ataque desarmado).
@@ -2643,13 +2642,13 @@ Bastones, varitas y otros dispositivos arcanos son **Artefactos**, creados por l
 
 #### 13.9.2 Naial — Conjuros Nv 1
 - ~~**Coraza Arcana.**~~ *(Olvidado por Hassan 2026-05-23 — pendiente de reformulación sin CA.)*
-- **Misil Arcano.** Rango: 1 criatura a 120 ft. V, S, pizca de polvo de diamante. 2 PA. Inmediato. Lanza un proyectil mágico imposible de fallar → 1d6 + bono de Voluntad.
-- **Invocar Familiar.** Rango: 10 ft. V, S, M (10 gp de carbón, incienso y hierbas consumidas por fuego en un brasero de bronce). 1 hora. Invocas espíritu en forma de animal (murciélago, gato, cangrejo, sapo, halcón, lagarto, pulpo, búho, serpiente venenosa, pez, rata, cuervo, caballito de mar, araña o comadreja). Aparece en espacio desocupado a tu alcance; estadísticas del animal pero clasifica como **espíritu**, no bestia.
+- **Misil Arcano.** Rango: 1 criatura a 24 unidades V, S, pizca de polvo de diamante. 2 PA. Inmediato. Lanza un proyectil mágico imposible de fallar → 1d6 + bono de Voluntad.
+- **Invocar Familiar.** Rango: 2 unidades V, S, M (10 gp de carbón, incienso y hierbas consumidas por fuego en un brasero de bronce). 1 hora. Invocas espíritu en forma de animal (murciélago, gato, cangrejo, sapo, halcón, lagarto, pulpo, búho, serpiente venenosa, pez, rata, cuervo, caballito de mar, araña o comadreja). Aparece en espacio desocupado a tu alcance; estadísticas del animal pero clasifica como **espíritu**, no bestia.
   - Independiente, pero obedece. No puede atacar; sí otras acciones.
   - Al recibir todas las heridas que puede soportar: desaparece. Sólo reinvocable lanzando el conjuro otra vez.
-  - Puedes despedirlo a una dimensión de bolsillo y reaparecerlo en un espacio a 30 ft (acción).
-  - Comunicación telepática a menos de 100 ft; ver por sus ojos como acción (te quedas ciego/sordo respecto a tus sentidos hasta el inicio de tu siguiente turno).
-  - Si lanzas un hechizo de toque, el familiar puede entregarlo si está a menos de 100 ft y usa su reacción.
+  - Puedes despedirlo a una dimensión de bolsillo y reaparecerlo en un espacio a 6 unidades (acción).
+  - Comunicación telepática a menos de 20 unidades; ver por sus ojos como acción (te quedas ciego/sordo respecto a tus sentidos hasta el inicio de tu siguiente turno).
+  - Si lanzas un hechizo de toque, el familiar puede entregarlo si está a menos de 20 unidades y usa su reacción.
 - `[ESQUELETO: el resto de conjuros de Naial nv 1]`
 
 #### 13.9.3 Yrgramar — Filacteria y Ritual de Aprisionamiento
@@ -2659,9 +2658,9 @@ Al aprender Yrgramar obtienes conocimiento para fabricar una **filacteria** sint
 
 La filacteria sólo almacena **1 alma consciente** simultánea (ocupa un espacio igual al resto). Pierde la mayoría de sus recuerdos tras 1d10 días (secreto del DM).
 
-**Espíritus controlables.** *(Estadísticas mecánicas eliminadas por Hassan 2026-05-23 — pendiente de reformulación sin CA / bono de competencia.)* Se desvanecen al recibir herida. Umbral 5. Resistencia a daño físico no mágico. Inmunes al veneno. 1 acción y velocidad 40 ft (volando). No provocan AdO.
+**Espíritus controlables.** *(Estadísticas mecánicas eliminadas por Hassan 2026-05-23 — pendiente de reformulación sin CA / bono de competencia.)* Se desvanecen al recibir herida. Umbral 5. Resistencia a daño físico no mágico. Inmunes al veneno. 1 acción y velocidad 8 unidades (volando). No provocan AdO.
 
-**Conjuros Nv 1 — Invocar Espíritu:** Rango 5 ft libre. V, S, un alma que se consume. 2 PA. Duración = competencia en Yrgramar (en Leyenda dura hasta que sean derrotados). Elige:
+**Conjuros Nv 1 — Invocar Espíritu:** Rango 1 unidad libre. V, S, un alma que se consume. 2 PA. Duración = competencia en Yrgramar (en Leyenda dura hasta que sean derrotados). Elige:
 - **Envidioso.** Muerde con tu bonificador de ataque mágico. 1d8 + bono de Voluntad de daño necrótico.
 - **Fastidioso.** Asusta a una criatura (salvación de Voluntad o aterrada hasta fin de su próximo turno). Puede usar reacción para restar 1d4 a un ataque enemigo. Debe estar cuerpo a cuerpo.
 - **Combativo.** Posee un arma; brilla en tono verdoso opaco, frío sepulcral. +1 ataque y daño con esa arma. Requiere invertir puntos de influencia para la posesión. `[ESQUELETO: ¿qué son los "puntos de influencia"?]`
@@ -2672,25 +2671,25 @@ La filacteria sólo almacena **1 alma consciente** simultánea (ocupa un espacio
 - ~~**Letargo.**~~ *(Eliminado por Hassan 2026-05-23.)*
 
 #### 13.9.5 Gelmir — Conjuros Nv 1
-- **Tirón de Gravedad.** 60 ft. V, S. 1 acción. 1 ronda. Esfera de 10 ft de radio centrada en un punto visible: gravedad aumenta. Cada criatura dentro tira **Vitalidad** vs tu **Spellcasting**. Fallo: 2d8 fuerza, ½ velocidad hasta fin del próximo turno. Éxito: mitad de daño, sin reducción de velocidad. Hasta inicio de tu próximo turno, objetos no llevados/usados dentro requieren tirada de **Fuerza vs tu Spellcasting** para moverlos. Nv superiores: +1d8 por nivel.
-- **Caída Suave.** 60 ft. V, M (pluma o plumón). 1 reacción al caer tú u otra criatura. 1 minuto. Hasta 5 criaturas en rango: descenso a 60 ft/ronda. Si aterrizan antes de que acabe, no sufren daño, aterrizan de pie.
+- **Tirón de Gravedad.** 12 unidades V, S. 1 acción. 1 ronda. Esfera de 2 unidades de radio centrada en un punto visible: gravedad aumenta. Cada criatura dentro tira **Vitalidad** vs tu **Spellcasting**. Fallo: 2d8 fuerza, ½ velocidad hasta fin del próximo turno. Éxito: mitad de daño, sin reducción de velocidad. Hasta inicio de tu próximo turno, objetos no llevados/usados dentro requieren tirada de **Fuerza vs tu Spellcasting** para moverlos. Nv superiores: +1d8 por nivel.
+- **Caída Suave.** 12 unidades V, M (pluma o plumón). 1 reacción al caer tú u otra criatura. 1 minuto. Hasta 5 criaturas en rango: descenso a 12 unidades/ronda. Si aterrizan antes de que acabe, no sufren daño, aterrizan de pie.
 - **Endurecimiento de Piel.** Toque. V, M (polvo de granito). 3 acciones. 1 minuto concentración. +2 armadura mágica, +1 a todos los umbrales.
-- **Crear o Destruir Agua.** Transmutación nv 1. 30 ft. V, S, M (gota de agua o granos de arena). 1 acción. Instantáneo. Crear hasta 40 L de agua limpia (en contenedor abierto o como lluvia en cubo de 30 ft, extinguiendo llamas). Destruir hasta 40 L (o niebla en cubo de 30 ft). Nv superior: +40 L o +5 ft de cubo por nivel.
+- **Crear o Destruir Agua.** Transmutación nv 1. 6 unidades V, S, M (gota de agua o granos de arena). 1 acción. Instantáneo. Crear hasta 40 L de agua limpia (en contenedor abierto o como lluvia en cubo de 6 unidades, extinguiendo llamas). Destruir hasta 40 L (o niebla en cubo de 6 unidades). Nv superior: +40 L o +1 unidad de cubo por nivel.
 
 #### 13.9.6 Ignamor — Conjuros Nv 1
-- **Lanzallamas.** Cono de 15 ft frente a ti. V, S, puñado de fósforo. 2 PA. 3 turnos de concentración. Chorro de fuego: tirada de **Agilidad** o 2d6 fuego (mitad en éxito). Mantenible 3 turnos extra como acción de turno completo (puedes moverte mitad de velocidad y cambiar dirección). Criaturas que entren o inicien turno en área rehacen tirada. Daño consecutivo: +1d6 por instancia (2d6 primera vez, 3d6 segunda, 4d6 tercera).
-- **Absorción de Área** [sic; probable "Absolución de Área"]. Punto visible a 60 ft. V, S, lágrima de vidrio. 2 PA. Congela área de 30 ft de radio: tirada de **Vitalidad** o herida por frío (herida leve si éxito). Quienes fallen: velocidad 0. Si **no** usaste carga elemental para potenciar y al menos una criatura falló, **ganas una carga elemental**.
-- **Rayo en Cadena.** Criatura a 30 ft. V, S, fragmento de cristal. 2 PA. Tirada de **Agilidad** o herida por rayo (leve si éxito). Si falla, las criaturas a 10 ft repiten la tirada; si hay 1+ que falla, se elige aleatoriamente a quién rebota el rayo (hasta 3 rebotes).
+- **Lanzallamas.** Cono de 3 unidades frente a ti. V, S, puñado de fósforo. 2 PA. 3 turnos de concentración. Chorro de fuego: tirada de **Agilidad** o 2d6 fuego (mitad en éxito). Mantenible 3 turnos extra como acción de turno completo (puedes moverte mitad de velocidad y cambiar dirección). Criaturas que entren o inicien turno en área rehacen tirada. Daño consecutivo: +1d6 por instancia (2d6 primera vez, 3d6 segunda, 4d6 tercera).
+- **Absorción de Área** [sic; probable "Absolución de Área"]. Punto visible a 12 unidades V, S, lágrima de vidrio. 2 PA. Congela área de 6 unidades de radio: tirada de **Vitalidad** o herida por frío (herida leve si éxito). Quienes fallen: velocidad 0. Si **no** usaste carga elemental para potenciar y al menos una criatura falló, **ganas una carga elemental**.
+- **Rayo en Cadena.** Criatura a 6 unidades V, S, fragmento de cristal. 2 PA. Tirada de **Agilidad** o herida por rayo (leve si éxito). Si falla, las criaturas a 2 unidades repiten la tirada; si hay 1+ que falla, se elige aleatoriamente a quién rebota el rayo (hasta 3 rebotes).
 
 #### 13.9.7 Trucos
-- **Misil Ígneo.** 60 ft. V, S. 2 PA. Esfera de fuego: ataque mágico → 1d10 fuego.
+- **Misil Ígneo.** 12 unidades V, S. 2 PA. Esfera de fuego: ataque mágico → 1d10 fuego.
 - **Golpe de Llamas.** Cuerpo a cuerpo. V, S, arma que sostengas. 2 PA. Enciende tu arma y golpea; si conecta, suma bono de Voluntad al daño.
-- **Onda de Trueno.** 5 ft. V, S. 2 PA. Aplauso atronador (audible a 500 ft). Criaturas alrededor reciben 1d8 trueno; tirada de **Vitalidad** o desventaja en su próximo ataque.
-- **Rotura Mental.** 1 criatura a 60 ft. V, S. 2 PA. Salvación de Voluntad o herida leve psíquica; resta 1d4 de su próxima salvación de Voluntad hasta el final de tu próximo turno.
+- **Onda de Trueno.** 1 unidad V, S. 2 PA. Aplauso atronador (audible a 100 unidades). Criaturas alrededor reciben 1d8 trueno; tirada de **Vitalidad** o desventaja en su próximo ataque.
+- **Rotura Mental.** 1 criatura a 12 unidades V, S. 2 PA. Salvación de Voluntad o herida leve psíquica; resta 1d4 de su próxima salvación de Voluntad hasta el final de tu próximo turno.
 - **Distracción.** `[ESQUELETO]`
 - **Shock.** `[ESQUELETO]`
 - **Prestidigitación.** `[ESQUELETO]`
-- **Tirón de Alma.** 1 criatura a 60 ft. V, S. 2 PA. Salvación de Voluntad o herida leve necrótica; si la criatura ya tiene herida normal o grave, recibe dos heridas leves. Si la matas con este hechizo y tienes filacteria → ganas un alma.
+- **Tirón de Alma.** 1 criatura a 12 unidades V, S. 2 PA. Salvación de Voluntad o herida leve necrótica; si la criatura ya tiene herida normal o grave, recibe dos heridas leves. Si la matas con este hechizo y tienes filacteria → ganas un alma.
 - **Regreso.** 1 reacción. Regresas una pieza de munición o arma arrojada segundos atrás a tu mano.
 
 ### 13.10 Sacrificio Arcano *(canónico — Hassan 2026-05-25)*
@@ -2793,7 +2792,7 @@ Niveles 1-10. Las nv 1 son improvisadas de madera y piedra; las nv 10 son maravi
 - **Látigo y Látigo Cadena.** A discreción del DM da ventaja en Acrobacias/Atletismo para escalar/trepar. Puede hacer grapple a rango (criatura supera Atletismo/Acrobacias vs tirada de ataque).
 - **Daga.** Por cada nivel de proficiencia en arte marcial de dagas, el umbral crítico baja en 1 (máx. 15). Ventaja atacando a enemigos que te agarran o a los que agarras.
 - **Boomerangs.** Ataque especial gastando una acción más: si fallas, el boomerang golpea al volver (tirada de **Agilidad** contra el ataque inicial).
-- **Lanza de Caballería.** Pierde la propiedad A Dos Manos si se usa a caballo. Desventaja atacando enemigos a 5 ft.
+- **Lanza de Caballería.** Pierde la propiedad A Dos Manos si se usa a caballo. Desventaja atacando enemigos a 1 unidad
 - **Abanicos de Guerra** *(fuente: T — "Abanicos")*. Armas que utilizan los **Pueblos del Aire** (ver nota). Sirven tanto para utilidad como para batalla.
 
 > **Pueblos del Aire vs Hijos del Viento (canónico).** **No son lo mismo.** Los **Pueblos del Aire** son un **grupo cultural** (cultura, costumbres, organización social — abarcan varias etnias). Los **Hijos del Viento** son una **etnia** (linaje racial concreto, §3.1). Los Hijos del Viento son típicamente miembros de los Pueblos del Aire, pero los Pueblos del Aire pueden incluir miembros de otras etnias que comparten esa cultura.
@@ -2909,7 +2908,7 @@ Los escudos se rigen por la **misma lógica que las armaduras**: aportan **Blind
 - **Danza Dragón.** Acción de turno completo, requiere arma cuerpo a cuerpo. Sólo puedes tomar AdO o parry como reacciones; pero puedes tomar tantas como el doble de tus acciones normales. AdO también cuando alguien entre a tu rango de ataque.
 - **Reflejos.** Sin armadura pesada: suma tu Nivel de Instinto a tu **Evasión**.
 - **Hostigador.** 1/turno, como parte de un ataque a distancia, te mueves la mitad de tu velocidad sin provocar AdO.
-- **Maestro Lanzador.** Lanzar armas y objetos no diseñados para ser lanzados. Hacha de Batalla, Mazo de Guerra, Lanza, Gran Hacha y Gran Maza ganan Arrojadiza 30/60 ft. Objetos cotidianos (lápices, botellas, cubiertos, platos) → armas arrojadizas 1d4. Usas Fuerza, Destreza o Instinto. Competencia maestra al lanzar objetos cotidianos.
+- **Maestro Lanzador.** Lanzar armas y objetos no diseñados para ser lanzados. Hacha de Batalla, Mazo de Guerra, Lanza, Gran Hacha y Gran Maza ganan Arrojadiza 6/12 unidades Objetos cotidianos (lápices, botellas, cubiertos, platos) → armas arrojadizas 1d4. Usas Fuerza, Destreza o Instinto. Competencia maestra al lanzar objetos cotidianos.
 - **Estilo de Combate.** Elige uno; re-elegible para conocer varios (sólo uno activo). Una hora de calentamiento (descanso corto o largo) para intercambiar.
   - ~~**Defensivo:**~~ *(Olvidado por Hassan 2026-05-23 — usaba CA, pendiente de reformulación.)*
   - **Combate Dual:** Suma ½ (arriba) del modificador al segundo ataque en combate dual; penalización pasa a -2. Combinable con Combate con Armas Arrojadizas.
@@ -3134,7 +3133,7 @@ Para que Hassan decida la versión canónica. Numeradas según referencias `[INC
 
 47. 🔶 **Linajes en inglés (sufijo "kind") — DIFERIDA (Hassan 2026-06-05).** El sufijo "-kind" se conserva por ahora — Hassan lo valora por su connotación de hermandad. Posible cambio futuro a propuesta de Hassan. No bloquea nada.
 
-48. ✅ **Unidad de velocidad — RESUELTA (Hassan 2026-06-05).** La unidad canónica es el **bloque**. 1 bloque = 5 ft. Velocidad base = 6 bloques = 30 ft.
+48. ✅ **Unidad de velocidad — RESUELTA (Hassan 2026-06-05).** La unidad canónica es el **bloque**. 1 bloque = 1 unidad Velocidad base = 6 bloques = 6 unidades
 
 ### Falencias nuevas detectadas en esta vuelta de aclaraciones
 
