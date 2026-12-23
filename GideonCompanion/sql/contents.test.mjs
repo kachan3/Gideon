@@ -113,6 +113,8 @@ test('la galería conserva la dirección de las referencias y distingue las etiq
   assert.equal(feats.length,2);
   assert.equal(feats.filter(row=>row.etiquetas.includes('Combo')).length,1);
   assert.ok(!samples.some(row=>row.tipo==='Combo'));
+  const combo=feats.find(row=>row.etiquetas.includes('Combo'));
+  assert.match(contentCard({contenido:combo}),/Golpe Dual.*: <span class="content-xp"/);
   const sample=tipo=>samples.find(r=>r.tipo===tipo);
   assert.deepEqual(c.rasgos.find(r=>r.nombre==='Brillo Solar').contenido.etiquetas,['Hijos del Sol']);
   assert.ok(!sample('Rasgo').datos.some(d=>d.nombre==='Linaje'));

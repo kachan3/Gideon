@@ -68,7 +68,11 @@ export function contentCard(row,{type,open=false,collapsible=true,classes='',att
  const {actions,badges,data,classifiers,xpValues,texto,clean}=presentation(c,facts);
  const cost=actions.length?`<span class="content-actions">${actions.map(a=>a.icon).join(' ')}</span>`:'';
  const xp=xpValues.map(value=>`<span class="content-xp" title="Adquisición">${esc(value)}</span>`).join('');
- const name=esc(c.nombre)+cost+xp;
+ // Los Dotes usan un encabezado compacto: nombre, coste de acción y XP.
+ // El resto del contenido conserva su presentación anterior.
+ const name=c.tipo==='Dote'
+  ? esc(c.nombre)+cost+(xp?': '+xp:'')
+  : esc(c.nombre)+cost+xp;
  const title=collapsible?`<span class="content-name">${name}</span>`:`<h${heading}>${name}</h${heading}>`;
  const summary=badges.map(f=>`<span title="${esc(f.nombre)}">${factValue(f)}</span>`).join('');
  const details=[nameDetail,status].filter(Boolean).map(value=>`<span class="content-status">${esc(value)}</span>`).join('');
