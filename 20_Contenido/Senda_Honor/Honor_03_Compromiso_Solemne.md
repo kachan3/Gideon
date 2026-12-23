@@ -7,11 +7,7 @@
 - El personaje **declara en voz alta** qué va a lograr.
 - **Coste Dinámico:** Moldear la realidad cuesta **Maná igual a tu Nivel de Honor**.
 - Como regla general, solo podés tener **1 Compromiso Solemne activo** a la vez. Declarar uno nuevo reemplaza el anterior (ver § Reemplazo). Una capacidad que permita expresamente la coexistencia, como [La ley será respetada en mi presencia](Honor_02_Juramento_Declarado.md#la-ley-será-respetada-en-mi-presencia), prevalece sobre ese límite.
-<<<<<<< HEAD
 - **Acción Gratuita — "¡Mi Honor lo Exige!":** Mientras el compromiso esté activo, una vez por turno. Si fallas una tirada relacionada con cumplir tu compromiso, puedes usarla para lanzar una **tirada de Honor**. Si tienes éxito, este éxito reemplaza al fallo anterior empleando los Nuevos NE.
-=======
-- **Acción Gratuita — "¡Mi Honor lo Exige!":** Mientras el compromiso esté activo, obtienes acceso a esta Free Action (una vez por turno). Si fallas una tirada relacionada con cumplir tu compromiso, puedes usarla para lanzar una **tirada de Honor**. Si tienes éxito, este éxito reemplaza al fallo anterior.
->>>>>>> db6edc9596054db82638d858741f56996623ff74
 - **Reserva de Usos:** Tienes un número de usos de "¡Mi Honor lo Exige!" igual a tu **Nivel de Honor**.
 - **Recarga Castigadora:** Si agotas tus usos antes de cumplir el voto, estás atascado. Para recuperar usos debes declarar un Nuevo Compromiso (pagando el Maná), lo que cuenta como un **Abandono** del anterior y aplica su penalización correspondiente.
 

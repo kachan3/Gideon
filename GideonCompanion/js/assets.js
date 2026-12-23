@@ -10,12 +10,15 @@ $('action-key').innerHTML='<strong>Acciones</strong>'+actionKey.map(actionCost).
 let samples=[];
 try{
  samples=await loadSamples();
+ if(!samples.length)throw Error('El catálogo está vacío.');
 }catch(error){
- $('gallery').textContent='No se pudieron cargar los ejemplos. '+(error instanceof Error?error.message:'Revisá la conexión con el servidor local.');
+ $('gallery').textContent='No se pudieron cargar las muestras. Recargá la página para volver a intentar.';
+ $('search').disabled=true;
  $('count').textContent='';
  $('filters').replaceChildren();
  $('toggle').disabled=true;
  console.error('Error al cargar Assets',error);
+ throw error;
 }
 const categories=['Todo',...new Set(samples.map(s=>s.category))];
 const normalize=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase();

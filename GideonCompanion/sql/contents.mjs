@@ -7,11 +7,7 @@ export function contentReader(db){
   if(table==='trucos'&&row.accion_id){const action=db.prepare('SELECT * FROM acciones WHERE id=?').get(row.accion_id);if(action)row={...action,...row};}
   const key=table+':'+(row.referencia_id??row.id);
   if(cache.has(key))return {...row,contenido:cache.get(key)};
-<<<<<<< HEAD
   const type=table==='dotes'&&row.tipo==='Combo'?'Combo':table==='acciones'&&['Intervención','Milagro','Combo','Maniobra','Truco'].includes(row.tipo)?row.tipo:table==='all_skills'?row.tipo:kinds[table]??row.tipo;
-=======
-  const type=table==='acciones'&&['Intervención','Milagro','Combo','Maniobra','Truco'].includes(row.tipo)?row.tipo:table==='all_skills'?row.tipo:kinds[table]??row.tipo;
->>>>>>> db6edc9596054db82638d858741f56996623ff74
   const facts=[],tags=[],requirements=[],sections=[];
   const fact=(label,value)=>{if(value!==null&&value!==undefined&&value!=='')facts.push({nombre:label,valor:String(value)});};
   const tag=value=>{if(value&&!tags.includes(value))tags.push(value);};
@@ -22,7 +18,6 @@ export function contentReader(db){
    const relation=table==='dotes'?'dotes_tags':'rasgos_tags',column=table==='dotes'?'dote_id':'rasgo_id';
    for(const t of all(`SELECT r.nombre FROM ${relation} x JOIN rasgos r ON r.id=x.${table==='dotes'?'rasgo_id':'etiqueta_id'} WHERE x.${column}=? AND r.tipo='Etiqueta' ORDER BY r.id`,row.id))tag(t.nombre);
   }
-<<<<<<< HEAD
   // The action representing the Dote itself shares its tags. Other granted actions do not.
   if(table==='acciones'){
    for(const t of all(`SELECT DISTINCT r.id,r.nombre FROM dotes_acciones da
@@ -45,13 +40,6 @@ export function contentReader(db){
   }
   if(row.nro_acciones_pa!=null){timing=row.coste_texto??(row.es_reaccion?(row.nro_acciones_pa?`${row.nro_acciones_pa} PA o 1 reacción`:'1 reacción'):`${row.nro_acciones_pa} PA`);fact('Acciones',timing);}
   if(row.costo_xp>0)fact('Adquisición',row.costo_xp+' XP');
-=======
-  fact('Flujo',row.escuela);
-  if(row.clase_id){const path=db.prepare('SELECT nombre FROM clases WHERE id=?').get(row.clase_id);fact('Senda',path?.nombre);}
-  let timing=null;
-  if(row.nro_acciones_pa!=null){timing=row.coste_texto??(row.es_reaccion?(row.nro_acciones_pa?`${row.nro_acciones_pa} PA o 1 reacción`:'1 reacción'):`${row.nro_acciones_pa} PA`);fact('Acciones',timing);}
-  if(row.costo_xp!=null)fact('Adquisición',row.costo_xp+' XP');
->>>>>>> db6edc9596054db82638d858741f56996623ff74
   const costs=[row.coste_mana?row.coste_mana+' PM':'',row.coste_stamina?row.coste_stamina+' Stamina':'',row.coste_omen?row.coste_omen+' Omen':''].filter(Boolean);
   if(costs.length)fact('Coste',costs.join(' · '));
   if(row.coste_recurso!=null)fact('Coste',row.coste_recurso+' '+(row.recurso==='Mana'?'Maná':row.recurso??''));
@@ -85,12 +73,9 @@ export function contentReader(db){
    for(const [,label,value] of fields)if(!facts.some(f=>f.nombre===label))fact(label,value.replace(/\*\*([^*]+)\*\*/g,'$1').trim());
    return false;
   }).join('\n').trim();
-<<<<<<< HEAD
   // Show an explicitly linked subtype first, independently of insertion order.
   const subtype=tags.indexOf(type);
   if(subtype>0)tags.unshift(...tags.splice(subtype,1));
-=======
->>>>>>> db6edc9596054db82638d858741f56996623ff74
   const content={id:key,tipo:type,nombre:row.nombre??row.intervalo,texto:text,etiquetas:tags,datos:facts,requisitos:[...new Set(requirements)],secciones:sections,acciones:timing};
   cache.set(key,content);return {...row,contenido:content};
  }
@@ -108,7 +93,6 @@ export function contentReader(db){
  })}));}
  function catalogue(c){
   if(!db.prepare('SELECT 1 FROM schema_migrations WHERE version=44').get())return c;
-<<<<<<< HEAD
   const historical=new Set(all('SELECT dote_id FROM dotes_senda_reclasificadas').map(r=>r.dote_id));
   c.dotes=c.dotes.filter(d=>!historical.has(d.id));
   for(const [key,table] of [['rasgos','rasgos'],['skills','all_skills'],['dotes','dotes'],['clases','clases']])c[key]=list(table,c[key]);
@@ -116,9 +100,6 @@ export function contentReader(db){
    const byId=new Map(c.dotes.map(d=>[d.id,d.contenido]));
    c.ordenes_y_juramento.combos=c.ordenes_y_juramento.combos.map(d=>({...d,contenido:byId.get(d.id)}));
   }
-=======
-  for(const [key,table] of [['rasgos','rasgos'],['skills','all_skills'],['dotes','dotes'],['clases','clases']])c[key]=list(table,c[key]);
->>>>>>> db6edc9596054db82638d858741f56996623ff74
   c.epifanias=(c.epifanias??[]).map(epiphany);
   c.clases_rasgos=(c.clases_rasgos??[]).map(r=>({...r,contenido:model('rasgos',db.prepare('SELECT * FROM rasgos WHERE id=?').get(r.rasgo_id)??r).contenido}));
   c.preguntas_senda=questions(c.preguntas_senda);c.elecciones_rasgos=choices(c.elecciones_rasgos);
@@ -127,12 +108,9 @@ export function contentReader(db){
  }
  function character(p){
   if(!db.prepare('SELECT 1 FROM schema_migrations WHERE version=44').get())return p;
-<<<<<<< HEAD
   const historical=new Set(all(`SELECT h.dote_id FROM dotes_senda_reclasificadas h
     JOIN v_rasgos_senda_estado r ON r.rasgo_id=h.rasgo_id WHERE r.personaje_id=? AND r.activo=1`,p.id).map(r=>r.dote_id));
   p.adquisiciones=p.adquisiciones.filter(a=>!historical.has(a.dote_id));
-=======
->>>>>>> db6edc9596054db82638d858741f56996623ff74
   p.skills=list('all_skills',p.skills);p.rasgos=list('rasgos',p.rasgos);p.acciones=list('acciones',p.acciones);p.plegarias=list('hierophant_passives',p.plegarias);
   p.rasgos_senda=(p.rasgos_senda??[]).map(r=>({...r,contenido:model('rasgos',db.prepare('SELECT * FROM rasgos WHERE id=?').get(r.rasgo_id)??r).contenido}));
   p.adquisiciones=p.adquisiciones.map(a=>({...a,elemento:a.dote_id?model('dotes',a.elemento):a.epifania_id?model('epifanias',a.elemento):a.elemento}));

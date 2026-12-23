@@ -2,7 +2,6 @@ import {ensureShadow,shadowContent} from './shadow.mjs';
 import {ensureDevotion,devotionContent} from './devotion.mjs';
 // Text updates use stable identities and never replace the visitor's database.
 export function ensurePathTraits(db, paths) {
-<<<<<<< HEAD
   // Las fichas antiguas conservan la fila original para el historial de XP.
   db.exec(`CREATE TABLE IF NOT EXISTS dotes_senda_reclasificadas (
     dote_id INTEGER PRIMARY KEY REFERENCES dotes(id),
@@ -24,16 +23,6 @@ export function ensurePathTraits(db, paths) {
         db.prepare('INSERT OR IGNORE INTO dotes_senda_reclasificadas(dote_id,rasgo_id) VALUES(?,?)').run(old.id,row.id);
         db.prepare('DELETE FROM clases_dotes WHERE clase_id=? AND dote_id=?').run(parent.id,old.id);
       }
-=======
-  for(const path of paths){
-    const parent=db.prepare('SELECT id FROM clases WHERE nombre=?').get(path.nombre);if(!parent)continue;
-    for(const trait of path.rasgos){
-      if(db.prepare('SELECT id FROM clases_rasgos WHERE clase_id=? AND nombre=?').get(parent.id,trait.nombre))continue;
-      let row=db.prepare("SELECT id FROM rasgos WHERE nombre=? AND tipo='Capacidad'").get(trait.nombre);
-      if(!row)row={id:Number(db.prepare("INSERT INTO rasgos(nombre,descripcion,tipo) VALUES(?,?,'Capacidad')").run(trait.nombre,trait.descripcion).lastInsertRowid)};
-      db.prepare('INSERT INTO clases_rasgos(clase_id,rasgo_id,nombre,descripcion,xp_clase_requerida,es_insignia) VALUES(?,?,?,?,?,?)')
-        .run(parent.id,row.id,trait.nombre,trait.descripcion,trait.xp_requerida,Number(trait.xp_requerida===0));
->>>>>>> db6edc9596054db82638d858741f56996623ff74
     }
   }
   // As Marcial specifically requires investment in Valor feats, whereas the

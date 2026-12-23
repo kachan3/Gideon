@@ -34,11 +34,7 @@ La ubicación de las heridas se determina según [Zonas de impacto y apuntar](Zo
 - **Brazo** — −3 NE a acciones que usen esa mano.
 - **Pierna** — Pierdes 2 unidades de movimiento.
 - **Torso** — Pierdes 1 acción por turno.
-<<<<<<< HEAD
 - **Cabeza** — Ganás tantos contadores de **Aturdimiento** como los NE del impacto, menos tu **Nivel de Vitalidad**. *(Hassan, 2026-12-15.)*
-=======
-- **Cabeza** — Ganas tantos contadores de **Aturdimiento** como el NE del impacto.
->>>>>>> db6edc9596054db82638d858741f56996623ff74
 
 ## Vida Temporal
 

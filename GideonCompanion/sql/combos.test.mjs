@@ -77,7 +77,6 @@ test('corregir una base anterior conserva fichas, equipo e historial y no duplic
   assert.deepEqual(db.prepare('PRAGMA foreign_key_check').all(),[]);
  }finally{db.close();}
 });
-<<<<<<< HEAD
 
 test('tipo y Etiquetas se recuperan de SQLite sin depender de Assets ni de la descripción',async()=>{
  const {synchronizeCore}=await import('./core-sync.mjs');
@@ -110,5 +109,3 @@ test('tipo y Etiquetas se recuperan de SQLite sin depender de Assets ni de la de
   assert.deepEqual(db.prepare('PRAGMA foreign_key_check').all(),[]);
  }finally{db.close();}
 });
-=======
->>>>>>> db6edc9596054db82638d858741f56996623ff74

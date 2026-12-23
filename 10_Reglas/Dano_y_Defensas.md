@@ -4,7 +4,6 @@
 
 ### 11.5 Tipos de Daño y Resistencias *(canónico — Hassan)*
 
-<<<<<<< HEAD
 #### Instancias de daño (ticks)
 
 *Canónico — Hassan, 2026-12-15.*
@@ -15,8 +14,6 @@ Si un efecto o ataque desencadena otro efecto de daño, pueden ser **instancias 
 
 La **Dureza (Toughness)** y las Resistencias, vulnerabilidades y demás defensas o modificadores aplicables se aplican **una sola vez por instancia de daño**, aunque esta combine varias fuentes, efectos o tipos de daño. En instancias separadas se vuelven a aplicar los que correspondan a cada una.
 
-=======
->>>>>>> db6edc9596054db82638d858741f56996623ff74
 #### Clasificación de las amenazas
 
 Cada amenaza que inflige daño indica su **categoría de fuente**, su **medio de ataque** y su **tipo de daño**. La categoría indica si una barrera física puede interponerse. El medio describe cómo llega la amenaza. El tipo indica qué mitigación general corresponde.

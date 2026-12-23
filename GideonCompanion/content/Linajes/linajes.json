@@ -396,10 +396,7 @@
         },
         {
           "nombre": "Brillo Solar",
-<<<<<<< HEAD
           "etiquetas": ["Hijos del Sol"],
-=======
->>>>>>> db6edc9596054db82638d858741f56996623ff74
           "descripcion": "Emite luz Clara desde su cuerpo en un radio de 2 unidades. Cuesta 1 maná por 1 hora; no está limitado a una hora diaria. Capacidad inicial exclusiva de Hijos del Sol.",
           "efectos": [
             [

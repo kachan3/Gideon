@@ -5,12 +5,8 @@ import {mkdir,readFile,writeFile,copyFile,readdir,access} from 'node:fs/promises
 import {resolve,dirname,join} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
-<<<<<<< HEAD
 import {assetSamples} from '../sql/asset-samples.mjs';
 import {openDatabase,catalogue} from '../sql/server.mjs';
-=======
-import {openDatabase} from '../sql/server.mjs';
->>>>>>> db6edc9596054db82638d858741f56996623ff74
 import {rulebook} from '../sql/rulebook.mjs';
 
 const here=dirname(fileURLToPath(import.meta.url)),base=resolve(here,'..');
@@ -50,11 +46,8 @@ export async function build(){
   await copyFile(temporary,join(output,'catalogue.sqlite'));
   const {unlink}=await import('node:fs/promises');await unlink(temporary);
   await writeFile(join(output,'player-copy.json'),JSON.stringify(exportPlayerCopy(db,pathContent.sendas)));
-<<<<<<< HEAD
   await mkdir(join(output,'Companion/Assets'),{recursive:true});
   await writeFile(join(output,'Companion/Assets/samples.json'),JSON.stringify(assetSamples(db,catalogue(db))));
-=======
->>>>>>> db6edc9596054db82638d858741f56996623ff74
   const schemaVersion=db.prepare('SELECT MAX(version) n FROM schema_migrations').get().n;
   await writeFile(join(output,'catalogue-manifest.json'),JSON.stringify({format:'gideon-pages',version:1,schemaVersion,catalogueVersion,created:new Date().toISOString(),personalTables:tables.filter(t=>personal.has(t))},null,2));
  }finally{db.close();}
@@ -83,10 +76,7 @@ export async function build(){
  async function copyTree(from,to){await mkdir(to,{recursive:true});for(const e of await readdir(from,{withFileTypes:true}))if(e.isDirectory())await copyTree(join(from,e.name),join(to,e.name));else if(/\.(js|css|svg|ico|jpg|jpeg|png|webp)$/i.test(e.name))await copyFile(join(from,e.name),join(to,e.name));}
  await copyTree(join(base,'js'),join(output,'js'));await copyTree(join(base,'js'),join(output,'engine/js'));await copyTree(join(base,'css'),join(output,'css'));
  await copyTree(join(base,'src'),join(output,'src'));
-<<<<<<< HEAD
  await copyFile(join(base,'Companion/Assets/index.html'),join(output,'Companion/Assets/index.html'));
-=======
->>>>>>> db6edc9596054db82638d858741f56996623ff74
  let html=await readFile(join(base,'index.html'),'utf8');
  html=html.replace('src="js/companion.js"','src="runtime/bootstrap.js"').replace('</head>','<link rel="stylesheet" href="runtime/pages.css"></head>');
  await writeFile(join(output,'index.html'),html);await writeFile(join(output,'.nojekyll'),'');

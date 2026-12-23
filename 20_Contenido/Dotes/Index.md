@@ -19,11 +19,8 @@ Las fichas con prefijo _esqueleto contienen elementos pendientes. Cada propuesta
 
 ## Combos
 
-<<<<<<< HEAD
 [Reglas y etiquetas comunes](../../10_Reglas/Combos.md)
 
-=======
->>>>>>> db6edc9596054db82638d858741f56996623ff74
 - [Golpe Insistente](Golpe_Insistente.md)
 - [Multi Ataque](Multi_Ataque.md)
 - [Golpe Poderoso](Golpe_Poderoso.md)

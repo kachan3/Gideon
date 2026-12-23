@@ -26,20 +26,7 @@ Deflectar y Parry normalmente quedan fuera de las defensas contra **Ataques Mág
 
 ## Defensa con escudo
 
-<<<<<<< HEAD
 Las bases de escudo y la Protección que aportan se describen en [DM’s Blacksmith — Escudos](../20_Contenido/DMs_Blacksmit.md#147-escudos--bases-y-nivel). Las maniobras **Interceptar** y **Cubrirse** se detallan en los registros del catálogo.
-=======
-**Bases de escudo.** Broquel, Rodela y Torre aportan Protección física igual a 0,5 / 1 / 1,5 por Nivel de Equipo, redondeada hacia arriba. El Broquel permite Deflectar y Parry con Bloqueo en lugar de Paradas, cumpliendo los demás requisitos habituales. Al alzar un Torre mediante Cubrirse, también contás con Cobertura Media mientras permanezca alzado y se interponga ante la amenaza.
-
-El escudo solo puede bloquear amenazas con el tag `Físico`. Para interponerlo, necesitás tenerlo equipado en una mano.
-
-- **Interceptar · Básica.** Enfrentá **Melee (Bloqueo)** a un ataque **Melee** con el tag `Físico`. Si ganás, evitás el impacto.
-- **Cubrirse · Avanzada.** Gastá **1 PA** o **1 Reaccion** en tu turno para alzar el escudo y quedar **Cubierto**. Podés hacerlo sin percibir a un atacante y sin gastar tu enfoque gratuito. Si es tu última acción del turno, no quedás Arrebatado. También podés alzarlo ante un ataque físico melee o de proyectil gastando **1 Reacción**. Quedás Cubierto y resolvés de inmediato **Interceptar** con sus beneficios, sujeto a las reglas de percepción y enfoque.
-
-Mientras estés **Cubierto**, restá la **Protección del escudo** del daño de las fuentes con el tag `Físico` que te alcancen, una vez por impacto. Con una maniobra disponible, podés usar **Interceptar** contra cualquier ataque físico que vaya a impactarte y que puedas interceptar con el escudo. Contra un Ataque de **Área de efecto** **Fisico** puedes interceptar restándo del daño los **NE** de **Melee (Bloqueo)** además de la Protección del escudo establecida por estar a Cubierto no se aplica dos veces.
-
-**Cubierto termina al inicio de tu próximo turno o al quedar Incapacitado.**
->>>>>>> db6edc9596054db82638d858741f56996623ff74
 
 ## Defensa contra Área de efecto
 

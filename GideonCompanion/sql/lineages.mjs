@@ -7,7 +7,6 @@ export const lineageContent=JSON.parse(readFileSync(new URL('../content/Linajes/
 const SOURCE='Core: linajes ratificados '+lineageContent.revision;
 const source=(db,table,id)=>run(db,'INSERT OR REPLACE INTO contenido_fuentes VALUES(?,?,?,0)',table,id,SOURCE);
 
-<<<<<<< HEAD
 // Link only classifications explicitly declared on a granted capability.
 export function syncLineageTags(db){
  const link=db.prepare(`INSERT OR IGNORE INTO rasgos_tags(rasgo_id,etiqueta_id)
@@ -23,8 +22,6 @@ export function syncLineageTags(db){
  }
 }
 
-=======
->>>>>>> db6edc9596054db82638d858741f56996623ff74
 export function migrateLineages(db){
  db.exec(readFileSync(new URL('./migrations/010_lineages.sql',import.meta.url),'utf8'));
  const skill=name=>{const s=one(db,"SELECT * FROM all_skills WHERE nombre=? AND tipo='Habilidad'",name);if(!s)throw Error('Habilidad canónica no encontrada: '+name);return s;};

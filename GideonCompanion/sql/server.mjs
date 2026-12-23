@@ -28,7 +28,7 @@ import {migrateEquipment,migrateArmorProfiles,equipmentCatalogue,inventoryRows,e
 import {damagePreview,chronicIncrease,ZONAS,FUENTES,MEDIOS} from '../js/combat-rules.js';
 import {checkSpend,spendResource,skillRoll,spellOperation,magicState,useTrick} from './magic.mjs';
 import {canWeave} from '../js/magic-rules.js';
-import {migrateLineages,grantLineage,applyLineage,initialLineageXP} from './lineages.mjs';
+import {syncLineageTags,migrateLineages,grantLineage,applyLineage,initialLineageXP} from './lineages.mjs';
 import {lineageBonuses} from '../js/lineage-rules.js';
 import {migratePaths,reconcilePaths,migrateValor,migrateSombra,migrateBerserker} from './paths.mjs';
 import {migrateBackground,validateBackground} from './background.mjs';
@@ -261,6 +261,7 @@ export function openDatabase(path=resolve(SQL,'gideon_companion.db')) {
     ensureOrders(db);
     ensureTechnicalSkills(db);
     ensureShadow(db);
+    syncLineageTags(db);
     ensureDevotion(db);
     synchronizeCore(db);
   });
