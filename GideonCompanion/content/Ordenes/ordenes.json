@@ -144,32 +144,5 @@
         ]
       }
     ]
-  },
-  "combos": [
-    {
-      "nombre": "Golpe Insistente",
-      "descripcion": "**Tipo:** Combo, etiqueta Marcial. Ver [reglas de Combos](../../10_Reglas/Combos.md).\n\n**Coste: 2 PA y 1 Stamina.** Realizá hasta **3 intentos de ataque**, uno después de otro, hasta conseguir un impacto. El Combo termina en cuanto impactás; los intentos restantes no se realizan.\n\nSi un defensor interrumpe cualquiera de los intentos con un **Parry**, el Combo termina inmediatamente y perdés los intentos restantes.",
-      "fuente": "20_Contenido/Dotes/Golpe_Insistente.md"
-    },
-    {
-      "nombre": "Multi Ataque",
-      "descripcion": "**Tipo:** Combo, etiqueta Marcial. Ver [reglas de Combos](../../10_Reglas/Combos.md).\n\n**Coste: 2 PA.** Hacé hasta tres ataques en orden contra el mismo objetivo. Un fallo en tu propia tirada de ataque interrumpe la secuencia. Si el defensor evita un ataque con Deflectar, Bloqueo o Evasión, podés continuar.\n\n**Mejora DWE de Multi Ataque.** Podés continuar una vez por ejecución tras una interrupción por fallo propio o por Parry exitoso. El golpe fallido o detenido sigue sin impactar y el máximo sigue siendo tres ataques.",
-      "fuente": "20_Contenido/Dotes/Multi_Ataque.md"
-    },
-    {
-      "nombre": "Golpe Poderoso",
-      "descripcion": "**Tipo:** Combo, etiqueta Marcial. Ver [reglas de Combos](../../10_Reglas/Combos.md).\n\n**Coste: 2–3 PA.** Hacé un solo ataque. **Daño = NE + Daño del Arma + (PA invertidos × Nivel de Fuerza)**. Concentrar el daño en un impacto lo hace útil contra enemigos con Dureza alta. Para defenderse de este golpe con un arma se exige **Parry**.",
-      "fuente": "20_Contenido/Dotes/Golpe_Poderoso.md"
-    },
-    {
-      "nombre": "Danza Dragón",
-      "descripcion": "**Tipo:** Combo, etiqueta Marcial. Ver [reglas de Combos](../../10_Reglas/Combos.md).\n\n**Coste: 2 PA.** Atacá a tres objetivos dentro de tu alcance cuerpo a cuerpo. Resolvé los ataques en orden.",
-      "fuente": "20_Contenido/Dotes/Danza_Dragon.md"
-    },
-    {
-      "nombre": "Golpe Dual",
-      "descripcion": "**Tipo:** Combo, etiqueta Marcial. Ver [reglas de Combos](../../10_Reglas/Combos.md).\n\n**Coste: 2 PA.** Requiere [Dual Wielding Enthusiast](Dual_Wielding_Enthusiast.md) aprendido y **Dual Wielding 85%**. Declarás el Combo antes de realizar el ataque y atacás **en conjunto con ambas armas**. Al daño del ataque con la primera arma sumás únicamente el **Daño del Arma** de la segunda. Combinás ambos aportes antes de aplicar las defensas y resistencias correspondientes. Si el ataque impacta, aplicás también los **efectos de impacto de la segunda arma**.",
-      "fuente": "20_Contenido/Dotes/Golpe_Dual.md"
-    }
-  ]
+  }
 }

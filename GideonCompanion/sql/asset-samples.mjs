@@ -43,7 +43,7 @@ export function assetSamples(db,c){
  const doteActions=rows('SELECT dote_id,accion_id FROM dotes_acciones');
  const dotes=c.dotes.map(d=>{
   const linked=actions.filter(a=>doteActions.some(l=>l.dote_id===d.id&&l.accion_id===a.id));
-  const entry=card(d,{'Inversión adicional':d.permite_inversion_adicional?'Sí':null},{tipo:d.contenido.tipo});
+  const entry=card(d,{'Inversión adicional':d.permite_inversion_adicional?'Sí':null});
   // Keep the costs of the matching action on its own Dote. Distinct actions retain their cards.
   const same=linked.find(a=>a.nombre===d.nombre);
   if(same)for(const fact of same.contenido.datos){
@@ -52,9 +52,9 @@ export function assetSamples(db,c){
   entry.children=related(linked.filter(a=>a!==same));
   return entry;
  });
- const isCombo=d=>d.tipo==='Combo';
+ const isCombo=d=>d.etiquetas.includes('Combo');
  add('Dote',dotes.filter(d=>!isCombo(d)));
- add('Combo',dotes.filter(isCombo));
+ add('Dote',dotes.filter(isCombo));
  const action=a=>card(a,{},a.tipo==='Reaccion'&&!a.coste_texto&&a.nro_acciones_pa===0?
   {datos:a.contenido.datos.filter(d=>d.nombre!=='Acciones')}:{}); // Zero PA alone doesn't specify a reaction cost.
  add('Acción',actions.filter(a=>a.tipo==='Generica').map(action));

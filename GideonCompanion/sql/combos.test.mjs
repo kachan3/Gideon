@@ -78,25 +78,48 @@ test('corregir una base anterior conserva fichas, equipo e historial y no duplic
  }finally{db.close();}
 });
 
+test('el Rasgo Combo determina la selección sin cambiar el tipo del Dote',()=>{
+ const db=openDatabase(':memory:');
+ try{
+  const feat=db.prepare("SELECT id,tipo FROM dotes WHERE nombre='Riposte'").get();
+  const tag=db.prepare("SELECT id FROM rasgos WHERE nombre='Combo' AND tipo='Etiqueta'").get();
+  const selected=()=>catalogue(db).ordenes_y_juramento.combos.some(d=>d.id===feat.id);
+  assert.equal(selected(),false);
+  db.prepare('INSERT INTO dotes_tags VALUES(?,?)').run(feat.id,tag.id);
+  assert.equal(selected(),true);
+  assert.equal(db.prepare('SELECT tipo FROM dotes WHERE id=?').get(feat.id).tipo,feat.tipo);
+  db.prepare('DELETE FROM dotes_tags WHERE dote_id=? AND rasgo_id=?').run(feat.id,tag.id);
+  assert.equal(selected(),false);
+ }finally{db.close();}
+});
+
 test('tipo y Etiquetas se recuperan de SQLite sin depender de Assets ni de la descripción',async()=>{
  const {synchronizeCore}=await import('./core-sync.mjs');
  const {contentReader}=await import('./contents.mjs');
  const db=openDatabase(':memory:');
  try{
-  const combos=db.prepare("SELECT id FROM dotes WHERE tipo='Combo'").all();
+  db.exec("INSERT INTO acciones(nombre,tipo,descripcion) VALUES('Combo','Combo','Clasificación anterior')");
+  const combos=catalogue(db).ordenes_y_juramento.combos;
   assert.equal(combos.length,comboDefinitions.length);
-  db.exec("DELETE FROM dotes_tags WHERE dote_id IN (SELECT id FROM dotes WHERE tipo='Combo'); UPDATE dotes SET tipo='Marcial' WHERE tipo='Combo'");
+  for(const {id} of combos){
+   db.prepare("UPDATE dotes SET tipo='Combo' WHERE id=?").run(id);
+   db.prepare("DELETE FROM dotes_tags WHERE dote_id=?").run(id);
+   db.prepare("UPDATE acciones SET tipo='Combo' WHERE id IN (SELECT accion_id FROM dotes_acciones WHERE dote_id=?)").run(id);
+  }
   for(let pass=0;pass<2;pass++)transaction(db,()=>{ensureCombos(db);synchronizeCore(db);});
+  assert.equal(db.prepare("SELECT count(*) n FROM reglas_atomicas WHERE id='accion-combo'").get().n,0);
+  assert.ok(db.prepare("SELECT 1 FROM reglas_atomicas WHERE nombre='Etiqueta Combo'").get());
   const c=catalogue(db),reader=contentReader(db);
   assert.deepEqual(c.ordenes_y_juramento.combos.map(r=>r.id),combos.map(r=>r.id));
   for(const {id} of combos){
    const d=c.dotes.find(d=>d.id===id);
    const a=db.prepare('SELECT a.* FROM acciones a JOIN dotes_acciones l ON l.accion_id=a.id WHERE l.dote_id=?').get(id);
-   assert.equal(a.tipo,'Combo');
-   assert.equal(d.tipo,'Combo');
-   for(const row of [d,reader.model('acciones',a),c.ordenes_y_juramento.combos.find(o=>o.id===id)]){
-    assert.equal(row.contenido.tipo,'Combo');
-    assert.deepEqual(row.contenido.etiquetas,['Combo','Marcial']);
+   assert.equal(a.tipo,'Dote');
+   assert.equal(d.tipo,'Marcial');
+   const action=reader.model('acciones',a);
+   for(const row of [d,action,c.ordenes_y_juramento.combos.find(o=>o.id===id)]){
+    assert.equal(row.contenido.tipo,row===action?'Acción':'Dote');
+    assert.deepEqual([...row.contenido.etiquetas].sort(),['Combo','Marcial']);
     assert.doesNotMatch(row.descripcion,/Tipo: Combo|etiqueta Marcial|Ver reglas de Combos/i);
     assert.ok(row.contenido.datos.some(f=>f.valor==='1 Stamina'));
    }

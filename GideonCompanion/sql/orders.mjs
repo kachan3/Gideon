@@ -1,9 +1,8 @@
 import {readFileSync} from 'node:fs';
 import {randomInt} from 'node:crypto';
 import {playerText} from '../js/player-text.js';
-import {comboDefinitions,ensureCombos} from './combos.mjs';
+import {ensureCombos} from './combos.mjs';
 const content=JSON.parse(readFileSync(new URL('../content/Ordenes/ordenes.json',import.meta.url),'utf8'));
-content.combos=comboDefinitions;
 export const orderContent=content;
 const one=(db,sql,...args)=>db.prepare(sql).get(...args);
 const honorClass=db=>one(db,"SELECT id FROM clases WHERE nombre='Senda del Honor'")?.id;
@@ -25,7 +24,10 @@ export function ensureOrders(db){
 }
 export function orderCatalogue(db){
  return {fuente:content.fuente,ordenes:content.ordenes,clase_honor_id:honorClass(db),
-  combos:db.prepare("SELECT id,nombre,descripcion FROM dotes WHERE tipo='Combo' ORDER BY id").all(),
+  combos:one(db,'SELECT 1 FROM schema_migrations WHERE version=43')?db.prepare(`SELECT d.id,d.nombre,d.descripcion FROM dotes d
+    JOIN dotes_tags dt ON dt.dote_id=d.id
+    JOIN rasgos r ON r.id=dt.rasgo_id
+    WHERE r.tipo='Etiqueta' AND r.nombre='Combo' ORDER BY d.id`).all():[],
   posiciones:content.juramento.posiciones.map(p=>({...p,opciones:p.opciones.map(o=>({...o,descripcion:playerText(o.descripcion).replace(/\*\*|`/g,'')}))}))};
 }
 export function validateOrder(db,b){

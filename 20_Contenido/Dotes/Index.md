@@ -17,7 +17,7 @@ Las fichas con prefijo _esqueleto contienen elementos pendientes. Cada propuesta
 
 - [Desquite](_esqueleto_Desquite.md)
 
-## Combos
+## Dotes con el Rasgo Combo
 
 [Reglas y etiquetas comunes](../../10_Reglas/Combos.md)
 

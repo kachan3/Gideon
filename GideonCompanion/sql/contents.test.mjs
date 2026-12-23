@@ -38,7 +38,7 @@ test('la franja de tags muestra solo Etiquetas vinculadas en SQL, sin clasificac
 
 test('todos los tipos de Contenido usan el mismo contrato y reflejan cambios directos del SQL',()=>{
  const db=openDatabase(':memory:');try{
-  for(const [table,type,where] of [['rasgos','Rasgo',"tipo='Capacidad'"],['dotes','Dote',"tipo<>'Combo'"],['dotes','Combo',"tipo='Combo'"],['all_skills','Habilidad',"tipo='Habilidad'"],['acciones','Acción',"tipo='Generica'"],['acciones','Intervención',"tipo='Intervención'"],['acciones','Milagro',"tipo='Milagro'"],['efectos','Efecto mágico','1'],['trucos','Truco','1'],['misticas','Mística','1'],['hierophant_passives','Plegaria','1']]){
+  for(const [table,type,where] of [['rasgos','Rasgo',"tipo='Capacidad'"],['dotes','Dote','1'],['all_skills','Habilidad',"tipo='Habilidad'"],['acciones','Acción',"tipo='Generica'"],['acciones','Intervención',"tipo='Intervención'"],['acciones','Milagro',"tipo='Milagro'"],['efectos','Efecto mágico','1'],['trucos','Truco','1'],['misticas','Mística','1'],['hierophant_passives','Plegaria','1']]){
    const row=db.prepare('SELECT * FROM '+table+' WHERE '+where+' LIMIT 1').get(),field=table==='efectos'?'efecto_base':'descripcion';
    const text='Contenido SQL de '+type;
    db.prepare('UPDATE '+table+' SET '+field+'=? WHERE id=?').run(text,row.id);
@@ -109,6 +109,10 @@ test('la galería conserva la dirección de las referencias y distingue las etiq
  try{
   syncLineageTags(db);syncLineageTags(db);
   const c=catalogue(db),samples=assetSamples(db,c);
+  const feats=samples.filter(row=>row.tipo==='Dote');
+  assert.equal(feats.length,2);
+  assert.equal(feats.filter(row=>row.etiquetas.includes('Combo')).length,1);
+  assert.ok(!samples.some(row=>row.tipo==='Combo'));
   const sample=tipo=>samples.find(r=>r.tipo===tipo);
   assert.deepEqual(c.rasgos.find(r=>r.nombre==='Brillo Solar').contenido.etiquetas,['Hijos del Sol']);
   assert.ok(!sample('Rasgo').datos.some(d=>d.nombre==='Linaje'));

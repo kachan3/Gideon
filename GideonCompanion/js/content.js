@@ -23,7 +23,7 @@ function presentation(c,facts){
  const all=[...c.datos,...facts.map(([nombre,valor])=>({nombre,valor})).filter(visibleFact)]
   .filter((f,i,a)=>a.findIndex(g=>g.nombre===f.nombre&&g.valor===f.valor)===i);
  let texto=c.texto??'';
- const actions=[],badges=[],data=[],classifiers=[];
+ const actions=[],badges=[],data=[],classifiers=[],xpValues=[];
  for(const f of all){
   if(['Flujo','Acceso'].includes(f.nombre)){classifiers.push(f);continue;}
   if(f.nombre==='Acciones'||(f.nombre==='Coste'&&!/^variable$/i.test(f.valor))){
@@ -33,7 +33,10 @@ function presentation(c,facts){
     continue;
    }
   }
-  (summaryLabels.includes(f.nombre)?badges:data).push(f);
+  const isXP=f.nombre==='Adquisición'&&/^\d+(?:[.,]\d+)?\s*XP$/i.test(f.valor);
+  if(isXP)xpValues.push(f.valor);
+  else if(summaryLabels.includes(f.nombre))badges.push(f);
+  else data.push(f);
  }
  const has=(label,value)=>all.some(f=>f.nombre===label&&norm(f.valor)===norm(value));
  function clean(text){
@@ -57,25 +60,28 @@ function presentation(c,facts){
    const parts=cost.split(/ y |, /);
    return parts.every(p=>['Acciones','Coste','Adquisición'].some(k=>has(k,p)))?'':line;
   }).trim();
- return {texto,actions,badges,data,classifiers,clean};
+ return {texto,actions,badges,data,classifiers,xpValues,clean};
 }
 export function contentCard(row,{type,open=false,collapsible=true,classes='',attributes={},facts=[],nameDetail='',status='',body='',footer='',heading=4}={}){
  if(!row)return '';
  const c=contentData(row,{type}),tag=collapsible?'details':'article',attrs=Object.entries(attributes).map(([key,value])=>` ${esc(key)}="${esc(value)}"`).join('');
- const {actions,badges,data,classifiers,texto,clean}=presentation(c,facts);
+ const {actions,badges,data,classifiers,xpValues,texto,clean}=presentation(c,facts);
  const cost=actions.length?`<span class="content-actions">${actions.map(a=>a.icon).join(' ')}</span>`:'';
- const xp=badges.filter(f=>f.nombre==='Adquisición').map(f=>`<span class="content-xp" title="Adquisición">${esc(f.valor)}</span>`).join('');
- const name=esc(c.nombre)+(nameDetail?' <span class="content-status">'+esc(nameDetail)+'</span>':'')+cost+xp;
+ const xp=xpValues.map(value=>`<span class="content-xp" title="Adquisición">${esc(value)}</span>`).join('');
+ const name=esc(c.nombre)+cost+xp;
  const title=collapsible?`<span class="content-name">${name}</span>`:`<h${heading}>${name}</h${heading}>`;
- const summary=badges.filter(f=>f.nombre!=='Adquisición').map(f=>`<span title="${esc(f.nombre)}">${factValue(f)}</span>`).join('');
+ const summary=badges.map(f=>`<span title="${esc(f.nombre)}">${factValue(f)}</span>`).join('');
+ const details=[nameDetail,status].filter(Boolean).map(value=>`<span class="content-status">${esc(value)}</span>`).join('');
  const head=collapsible?'summary':'header';
  const traits=(c.etiquetas??[]).filter(t=>!isActionLabel(t));
  const omitKind=hideCardKind(c.tipo)||traits.includes(c.tipo);
  const kind=['Plegaria','Intervención','Milagro'].includes(c.tipo)?'content-kind content-classifier':'content-kind';
  const labels=classifiers.map(f=>`<span class="content-classifier" title="${esc(f.nombre)}" aria-label="${esc(f.nombre)} · ${esc(f.valor)}">${esc(f.valor)}</span>`).join('');
- const header=`<${head} class="content-heading">${title}${omitKind?'':`<span class="${kind}">${esc(c.tipo)}</span>`}${labels}${status?`<span class="content-status">${esc(status)}</span>`:''}${summary?`<span class="content-summary-facts">${summary}</span>`:''}</${head}>`;
+ const header=`<${head} class="content-heading">${title}${omitKind?'':`<span class="${kind}">${esc(c.tipo)}</span>`}</${head}>`;
+ const meta=labels+details+(summary?`<span class="content-summary-facts">${summary}</span>`:'');
  const text=texto?markup({id:c.id,texto}):'';
  return `<${tag} class="content-card ${esc(classes)}" data-content="${esc(c.id)}" data-content-type="${esc(c.tipo)}"${attrs}${collapsible&&open?' open':''}>${header}<div class="content-body">
+  ${meta?`<div class="content-meta">${meta}</div>`:''}
   ${traits.length?`<div class="content-traits">${traits.map(t=>`<span class="content-trait">${esc(t)}</span>`).join('')}</div>`:''}
   ${data.length?`<dl class="content-facts">${data.map(f=>`<div><dt>${esc(f.nombre)}</dt><dd>${factValue(f)}</dd></div>`).join('')}</dl>`:''}
   ${c.requisitos?.length?`<div class="content-requirements"><strong>Requisitos</strong> ${esc(c.requisitos.join(' · '))}</div>`:''}

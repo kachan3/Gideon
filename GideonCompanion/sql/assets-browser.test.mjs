@@ -22,9 +22,11 @@ try{
  for(const type of ['Acción','Reacción']){
   assert.ok(await p.locator('[data-content-type="'+type+'"] .content-actions .action-icon').count()>0);
  }
- const combo=p.locator('.sample > [data-content-type="Combo"]');
- assert.deepEqual(await combo.locator('.content-trait').allTextContents(),['Combo','Marcial']);
- assert.equal(await combo.locator('.content-kind').count(),0);
+ const feats=p.locator('.sample > [data-content-type="Dote"]');
+ assert.equal(await feats.count(),2);
+ const combo=feats.filter({has:p.getByText('Combo',{exact:true})});
+ assert.deepEqual((await combo.locator('.content-trait').allTextContents()).sort(),['Combo','Marcial']);
+ assert.equal(await combo.locator('.content-kind').innerText().then(t=>t.toLowerCase()),'dote');
  assert.equal(await p.locator('.content-skill .content-facts').getByText('Progresión',{exact:true}).count(),0);
  assert.equal(await p.locator('#action-key .action-choice .action-icon').count(),2);
  assert.ok(await p.locator('.sample .content-heading .content-actions .action-icon').count()>0);
@@ -34,9 +36,9 @@ try{
  assert.equal(await combo.locator('.content-name .content-xp').count(),1);
  assert.equal(await combo.locator('.content-summary-facts').filter({hasText:'XP'}).count(),0);
  assert.ok(await p.locator('.content-skill .content-status').evaluateAll(items=>items.every(item=>getComputedStyle(item).color===getComputedStyle(item.parentElement).color)));
- const labels=await p.locator('.content-skill .content-name').allTextContents();
- assert.equal(labels[0],'Inteligencia Nivel 6 : 63%');
- assert.equal(labels[1],'Medicina Nivel 5 : 50%');
+ assert.equal(await p.locator('.content-heading :is(.content-status,.content-summary-facts,.content-classifier:not(.content-kind))').count(),0);
+ assert.deepEqual(await p.locator('.content-skill .content-name').allTextContents(),['Inteligencia','Medicina']);
+ assert.deepEqual(await p.locator('.content-skill .content-body .content-status').allTextContents(),['Nivel 6 : 63%','Nivel 5 : 50%']);
  for(const width of [1280,876,390,320]){
  await p.setViewportSize({width,height:850});
  assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth),width);

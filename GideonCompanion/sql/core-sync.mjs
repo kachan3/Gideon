@@ -68,6 +68,9 @@ export function synchronizeCore(db) {
       const tag=table==='rasgos'&&row.tipo==='Etiqueta';
       const atomForTag=names.get('etiqueta:'+key('Etiqueta '+name))??(name==='Reacción'?names.get('regla:'+key(name)):undefined);
       let atom=tag?atomForTag:kinds.map(k=>names.get(k+':'+key(name))).find(Boolean);
+      // Older catalogues also stored the classification as a standalone action.
+      if(!atom&&table==='acciones'&&atomForTag&&row.tipo==='Dote'&&
+         !db.prepare('SELECT 1 FROM dotes_acciones WHERE accion_id=?').get(row.id))continue;
       if(table==='dotes')syncDeclaredTags(db,row,atom);
       if(atom&&!tag) atom.aliases.add(row.nombre);
       const miracle=devotionFields.get(table+':'+row.nombre);

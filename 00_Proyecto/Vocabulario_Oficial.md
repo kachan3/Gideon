@@ -13,7 +13,7 @@
 | **General** — cualquier personaje puede comprar el dote en cualquier momento si cumple sus requisitos de obtención y paga su coste en XP | Se conserva como etiqueta propia; no equivale a la ausencia de etiqueta de Senda | Hassan, 2026-11-03 |
 | **Bienaventurado** — nombre provisional para criaturas, poderes, ataques, objetos y efectos vinculados al Bien Mayor | «Bien Mayor» y «Celestial» cuando se usaban como etiquetas; los usos narrativos conservan su significado | Hassan, 2026-11-03 |
 | **Stamina** | ~~Vigor~~ | Core §13.1 — "toda mención a Vigor se lee Stamina" |
-| **Combo** · [Etiqueta de los Combos](../10_Reglas/Combos.md) | | Hassan, 2026-12-22 |
+| **Combo** · [Rasgo de clasificación](../10_Reglas/Combos.md) | Identifica a los Dotes con el Rasgo Combo. | Hassan, 2026-12-22 |
 | **Dotes Marciales**, etiqueta (tag) **`Marcial`** | Incluye Combos y dotes con requisitos de activación; se elimina la categoría rígida «Estilos de Combate» y su regla de un único estilo activo | Hassan, 2026-11-02 — Core §15.0 y §11.10 |
 | **Dual Wielding (DW)** · **Dual Wielding Enthusiast (DWE)** | «Dual Whielding», «Dual Whielder Enthusiast» (grafías de sesión); Ver Core §15.0 para DWE y §11.10 para Golpe Dual | Hassan, 2026-11-02 — Core §15.0 y §11.10 |
 | **Hierofante** | ~~Clérigo~~ (informal), Sacerdote (reservado a cultos endógenos, NO es la senda) | Hassan, resuelve INCONG #70 |

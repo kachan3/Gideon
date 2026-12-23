@@ -7,7 +7,7 @@ export function contentReader(db){
   if(table==='trucos'&&row.accion_id){const action=db.prepare('SELECT * FROM acciones WHERE id=?').get(row.accion_id);if(action)row={...action,...row};}
   const key=table+':'+(row.referencia_id??row.id);
   if(cache.has(key))return {...row,contenido:cache.get(key)};
-  const type=table==='dotes'&&row.tipo==='Combo'?'Combo':table==='acciones'&&['Intervención','Milagro','Combo','Maniobra','Truco'].includes(row.tipo)?row.tipo:table==='all_skills'?row.tipo:kinds[table]??row.tipo;
+  const type=table==='acciones'&&['Intervención','Milagro','Maniobra','Truco'].includes(row.tipo)?row.tipo:table==='all_skills'?row.tipo:kinds[table]??row.tipo;
   const facts=[],tags=[],requirements=[],sections=[];
   const fact=(label,value)=>{if(value!==null&&value!==undefined&&value!=='')facts.push({nombre:label,valor:String(value)});};
   const tag=value=>{if(value&&!tags.includes(value))tags.push(value);};
@@ -34,7 +34,7 @@ export function contentReader(db){
    if(linked.length===1&&linked[0].nombre===row.nombre){
     const action=model('acciones',linked[0]).contenido;
     timing=action.acciones;
-    if(row.tipo==='Combo')for(const f of action.datos)if(f.nombre==='Coste')fact(f.nombre,f.valor);
+    for(const f of action.datos)if(f.nombre==='Coste')fact(f.nombre,f.valor);
     if(timing)fact('Acciones',timing);
    }
   }

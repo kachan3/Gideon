@@ -67,7 +67,8 @@ details.content-card.content-skill{margin:0}
 .content-actions .action-cost{display:inline-flex;align-items:center;gap:.4em;vertical-align:middle}
 .content-actions .action-icon{margin:0;font-size:16px}
 .content-actions .action-icon-outline{font-size:25px}
-.content-card .content-summary-facts{width:auto;margin-left:auto}
+.content-meta{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:8px;color:var(--gold)}
+.content-meta .content-summary-facts{width:auto;color:var(--text)}
 
-.content-heading .content-classifier{font:600 11px/1.45 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.04em;border-radius:4px;border:1px solid #826a50;background:#231f23;padding:2px 6px;color:var(--gold)}
+.content-classifier{font:600 11px/1.45 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.04em;border-radius:4px;border:1px solid #826a50;background:#231f23;padding:2px 6px;color:var(--gold)}
 .content-heading:has(.content-classifier) .content-name{flex:1 1 9em}

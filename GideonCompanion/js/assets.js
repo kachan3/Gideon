@@ -22,12 +22,23 @@ try{
 }
 const categories=['Todo',...new Set(samples.map(s=>s.category))];
 const normalize=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase();
-const key=s=>'gideon.assets.v2.'+s.id+'.'+s.recordId;
+const key=s=>'gideon.assets.v2.'+s.tipo.toLowerCase().replaceAll(' ','-')+'.'+s.recordId;
 let category='Todo',open=true,selected;
 function current(sample){
  const copy={...sample};
  try{
-  const edits=JSON.parse(localStorage.getItem(key(sample)));
+  const storageKey=key(sample);
+  let saved=localStorage.getItem(storageKey);
+  // Migrate edits from the former standalone Combo sample once.
+  if(saved===null&&sample.tipo==='Dote'&&sample.etiquetas.includes('Combo')){
+   const previous='gideon.assets.v2.combo.'+sample.recordId;
+   saved=localStorage.getItem(previous);
+   if(saved!==null){
+    localStorage.setItem(storageKey,saved);
+    localStorage.removeItem(previous);
+   }
+  }
+  const edits=JSON.parse(saved);
   for(const name of ['nombre','texto','datos','tags','req','valor']){
    if(typeof edits?.[name]==='string')copy[name]=edits[name];
   }

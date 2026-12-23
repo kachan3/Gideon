@@ -1,7 +1,7 @@
 import {shadowContent} from './shadow.mjs';
 import {playerText,playerPathDocument} from '../js/player-text.js';
 import {pathContent} from './paths.mjs';
-import {orderContent} from './orders.mjs';
+import {comboDefinitions} from './combos.mjs';
 import {readFileSync, readdirSync} from 'node:fs';
 import {posix} from 'node:path';
 import {rulebook} from './rulebook.mjs';
@@ -225,6 +225,8 @@ export function coreTexts(db) {
       if(local) add('regla',s.name,local,d,[short(s.name)]);
     }
   }
+  const combos=find('Combos');
+  add('etiqueta','Etiqueta Combo',combos.texto.split('\n\n')[1],combos,['Combo']);
   const paths=find('Core_12_Sendas_Mecanicas');
   const tagRule=origins.texto.match(/Las etiquetas de clasificación[^.\n]+\./)?.[0];
   for(const {nombre} of db.prepare('SELECT nombre FROM clases').all()) {
@@ -244,7 +246,6 @@ export function coreTexts(db) {
     ['rasgo','Atributo Honor','Honor_01_Atributo_Honor',/^Mecánica$/],
     ['rasgo','Elegir un Dogma','Hierofante_01_Habilidades_Insignia',/Selección de Dogma/],
     ['accion','Defensa reactiva','Reacciones_Defensivas',/^Requisitos y enfoque$/],
-    ['accion','Combo','Combos',/^Combos/],
     ['estado','Airborne','Combate_Aereo',/^Airborne/],
     ['regla','Veneno','Reglas_de_Venenos_y_Antidotos',/^Contadores de Veneno/],
     ['regla','Ventaja','Modificadores_a_las_Tiradas',/^Ventaja y Desventaja/],
@@ -300,7 +301,7 @@ export function coreTexts(db) {
       add('rasgo',feat.nombre,feat.descripcion,source,[],true);
     }
   }
-  for(const combo of orderContent.combos)add('dote',combo.nombre,'Cada ejecución cuesta 1 Stamina. '+combo.descripcion,{id:combo.fuente},[],true);
+  for(const combo of comboDefinitions)add('dote',combo.nombre,'Cada ejecución cuesta 1 Stamina. '+combo.descripcion,{id:combo.fuente},[],true);
   atoms.delete('dote-conocimiento-tecnico');
   for(const a of atoms.values())a.texto=playerText(a.texto);
   for(const [id,a] of atoms)if(!a.texto)atoms.delete(id);

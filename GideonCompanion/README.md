@@ -47,7 +47,7 @@ La galería consulta `Companion/Assets/samples.json`. El servidor genera esa res
 
 La franja de tags muestra únicamente los vínculos explícitos a registros de tipo `Etiqueta` en SQL (`rasgos_tags`, `dotes_tags` o `rasgo_id`). El valor interno `Capacidad` clasifica un registro y no es un tag del Contenido. Flujo y Acceso se presentan como distintivos en la cabecera y conservan sus campos propios. Plegaria, Intervención y Milagro conservan su tipo. La Senda se muestra como dato separado. Si no hay etiquetas vinculadas, se omite la franja.
 
-La sincronización de Combos obtiene las Etiquetas comunes de `10_Reglas/Combos.md`, registra el tipo Combo en la Dote y su acción y enlaza ambas mediante `dotes_tags`. Las declaraciones de Etiqueta al inicio de una ficha de Dote se separan del efecto cuando existe el registro correspondiente. La acción homónima vinculada por `dotes_acciones` comparte las Etiquetas de la Dote.
+La sincronización de Combos obtiene las Etiquetas comunes de `10_Reglas/Combos.md`, vincula cada Dote con el Rasgo Combo mediante `dotes_tags` y registra su acción con el tipo Dote. El selector de Órdenes consulta esa relación. Assets muestra dos ejemplos del mismo tipo Dote. Las declaraciones de Etiqueta al inicio de una ficha de Dote se separan del efecto cuando existe el registro correspondiente. La acción homónima vinculada por `dotes_acciones` comparte las Etiquetas de la Dote.
 
 La jerarquía visual toma como referencia las entradas de Archives of Nethys PF2; el contenido y las reglas son los de Gideon. El mismo componente se usa en creación, ficha, Spellcasting y referencias emergentes. Las Epifanías contienen tarjetas de sus efectos, Trucos y Místicas, y conservan su texto completo en un desplegable.
 
