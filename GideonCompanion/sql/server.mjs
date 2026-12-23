@@ -1,7 +1,4 @@
-<<<<<<< HEAD
 import {assetSamples} from './asset-samples.mjs';
-=======
->>>>>>> db6edc9596054db82638d858741f56996623ff74
 import {epiphanyCatalogue} from './epiphany-catalogue.mjs';
 import {ensureShadow,shadowState,initializeShadow,changeShadow} from './shadow.mjs';
 import {ensureTechnicalSkills,grantTechnicalKnowledge} from './technical-choices.mjs';
@@ -31,11 +28,7 @@ import {migrateEquipment,migrateArmorProfiles,equipmentCatalogue,inventoryRows,e
 import {damagePreview,chronicIncrease,ZONAS,FUENTES,MEDIOS} from '../js/combat-rules.js';
 import {checkSpend,spendResource,skillRoll,spellOperation,magicState,useTrick} from './magic.mjs';
 import {canWeave} from '../js/magic-rules.js';
-<<<<<<< HEAD
-import {syncLineageTags,migrateLineages,grantLineage,applyLineage,initialLineageXP} from './lineages.mjs';
-=======
 import {migrateLineages,grantLineage,applyLineage,initialLineageXP} from './lineages.mjs';
->>>>>>> db6edc9596054db82638d858741f56996623ff74
 import {lineageBonuses} from '../js/lineage-rules.js';
 import {migratePaths,reconcilePaths,migrateValor,migrateSombra,migrateBerserker} from './paths.mjs';
 import {migrateBackground,validateBackground} from './background.mjs';
@@ -268,10 +261,6 @@ export function openDatabase(path=resolve(SQL,'gideon_companion.db')) {
     ensureOrders(db);
     ensureTechnicalSkills(db);
     ensureShadow(db);
-<<<<<<< HEAD
-    syncLineageTags(db);
-=======
->>>>>>> db6edc9596054db82638d858741f56996623ff74
     ensureDevotion(db);
     synchronizeCore(db);
   });
@@ -596,10 +585,7 @@ export function makeServer(db,{random100,catalogueToken=process.env.GIDEON_CATAL
   const send=(status,data)=>{res.writeHead(status,{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store'});res.end(JSON.stringify(data));};
   try{
     const path=new URL(req.url,'http://localhost').pathname;
-<<<<<<< HEAD
     if(path.toLowerCase()==='/companion/assets/samples.json'&&req.method==='GET')return send(200,assetSamples(db,catalogue(db)));
-=======
->>>>>>> db6edc9596054db82638d858741f56996623ff74
     if(path.startsWith('/api/')){
       let body={};if(['POST','PATCH'].includes(req.method)){let raw='';for await(const c of req){raw+=c;if(raw.length>100000)fail('Petición demasiado grande');}body=JSON.parse(raw||'{}');}
       if(['POST','PATCH'].includes(req.method)&&req.headers.origin){let allowed=false;try{const origin=new URL(req.headers.origin);allowed=['http:','https:'].includes(origin.protocol)&&origin.host===req.headers.host;}catch{}if(!allowed)return send(403,{error:'Origen de solicitud no permitido'});}
@@ -723,12 +709,8 @@ export function makeServer(db,{random100,catalogueToken=process.env.GIDEON_CATAL
       return send(405,{error:'Operación no admitida'});
     }
     if(!['GET','HEAD'].includes(req.method))return send(405,{error:'Operación no admitida'});
-<<<<<<< HEAD
     if(/^\/Companion\/Assets$/i.test(path)){res.writeHead(302,{Location:'/Companion/Assets/'});return res.end();}
     const file=resolve(BASE,'.'+decodeURIComponent(path==='/'?'/index.html':/^\/Companion\/Assets\/$/i.test(path)?'/Companion/Assets/index.html':path));
-=======
-    const file=resolve(BASE,'.'+decodeURIComponent(path==='/'?'/index.html':path));
->>>>>>> db6edc9596054db82638d858741f56996623ff74
     if(!file.startsWith(BASE+sep)||!['.html','.css','.js','.svg','.ico','.xml','.jpg','.jpeg','.png','.webp'].includes(extname(file))||file.startsWith(resolve(BASE,'sql')+sep)||!existsSync(file)||!statSync(file).isFile())return send(404,{error:'Archivo no encontrado'});
     const types={'.html':'text/html','.js':'text/javascript','.css':'text/css','.xml':'application/xml','.svg':'image/svg+xml','.jpg':'image/jpeg','.jpeg':'image/jpeg','.png':'image/png','.webp':'image/webp'};res.writeHead(200,{'Content-Type':(types[extname(file)]??'application/octet-stream')+'; charset=utf-8','Cache-Control':'no-store'});res.end(req.method==='HEAD'?undefined:readFileSync(file));
   }catch(e){send(400,{error:e.message});}

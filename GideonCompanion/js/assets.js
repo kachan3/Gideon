@@ -7,10 +7,16 @@ import {icon} from './icons.js';
 
 const $=id=>document.getElementById(id);
 $('action-key').innerHTML='<strong>Acciones</strong>'+actionKey.map(actionCost).join('');
-const samples=await loadSamples().catch(error=>{
- $('gallery').textContent='No se pudieron cargar los ejemplos. Recargá la página para volver a intentar.';
- throw error;
-});
+let samples=[];
+try{
+ samples=await loadSamples();
+}catch(error){
+ $('gallery').textContent='No se pudieron cargar los ejemplos. '+(error instanceof Error?error.message:'Revisá la conexión con el servidor local.');
+ $('count').textContent='';
+ $('filters').replaceChildren();
+ $('toggle').disabled=true;
+ console.error('Error al cargar Assets',error);
+}
 const categories=['Todo',...new Set(samples.map(s=>s.category))];
 const normalize=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase();
 const key=s=>'gideon.assets.v2.'+s.id+'.'+s.recordId;
