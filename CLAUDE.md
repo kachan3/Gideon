@@ -28,16 +28,6 @@ Las incongruencias se numeran y se listan al final del Core con el emoji 🆕 mi
 Un esqueleto es una pieza de información que Hassan referencia pero que todavía no está explicada o desarrollada. Se marca con [ESQUELETO] en el texto.
 Cuando detecto un esqueleto nuevo, se lo pregunto a Hassan para saber si quiere desarrollarlo en el momento o dejarlo pendiente. No lo relleno yo.
 
-Fuentes y jerarquía
-Cuando hay conflicto entre fuentes, la prioridad es:
-
-X (hoja de cálculo) — mayor autoridad en mecánicas
-Trello — estado actual de desarrollo
-1d100.docx (M) — fuente de lore narrativo
-Lore.docx (L) — fuente de lore narrativo secundario
-Excepciones canonizadas explícitamente por Hassan en sesión (tienen prioridad sobre todo lo anterior cuando Hassan las ratifica)
-
-
 Comportamiento general
 
 Las sugerencias sobre el contenido del proyecto solo se dan si Hassan las pide explícitamente.
