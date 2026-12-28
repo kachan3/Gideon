@@ -38,11 +38,11 @@ Si un minion o una tropa individual tiene sus acciones modificadas —por ejempl
 
 ## Golpes, Heridas Graves y caída
 
-Normalmente, los minions y tropas **caen al recibir un solo golpe**. Los siguientes rasgos modifican su capacidad para seguir luchando. **No se registran partes del cuerpo.**
+Normalmente, los minions y tropas **caen al recibir un solo golpe sin importar cuantas heridas propine**. Los siguientes rasgos modifican su capacidad para seguir luchando. **No se registran partes del cuerpo.**
 
 ### Vigoroso (X)
 
-**X es la cantidad de golpes recibidos que debe alcanzar la unidad para caer.** Por ejemplo, una unidad con Vigoroso (3) cae al recibir su tercer golpe.
+**X es la cantidad de golpes efectivos (que causaron heridas) recibidos que debe alcanzar la unidad para caer.** Por ejemplo, una unidad con Vigoroso (3) cae al recibir su tercer golpe.
 
 Sin embargo, **una Herida Grave la hace caer automáticamente**, salvo que posea el rasgo Duro (X).
 
