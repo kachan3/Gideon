@@ -54,5 +54,3 @@ Si consumes más alcohol estando ya Beodo, debes tirar Metabolismo *superando tu
 - El caos de estar Borracho añade **un dado de Desventaja** a TODAS tus tiradas, excepto las de Coraje.
 - Este estado de penalización dura tantas horas como el **Nivel de Fracaso (NF)** obtenido en el dado.
 - **Colapso:** Si continúas bebiendo y alcanzas el Nivel 4 (ya sea como Beodo o Borracho), caerás **Inconsciente** hasta que el valor se reduzca.
-
-Notas: Hay que mover Beodo y Borracho a estados alterados asi como as las reglas de Coraje liquido, asi mismo hace falta expandir los Momentos Heroicos: Al suceder puedes tirar ti tienes exito reduces 1 el nivel de miedo y si tus NE igualan o superan el valor de la fuente de miedo entonces reduces 2 el nivel de miedo, en ambos casos es posible limpiarse el efecto
